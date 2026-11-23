@@ -191,8 +191,9 @@ def days(code, saints, pick=None):
         else:
             wkdays = _wk_range(dd) if dd else [None]
         # Rank tones ('2.4H mem.', '1.3H soll.') are printed per annum, so they apply in Ordinary
-        # Time only (user ruling 2026-10-20, as LH's OT-OT "in memoriis"); plain psalter stays epoch-less.
-        slug = "OT-OT" if rank else None
+        # Time only (user ruling 2026-10-20, as LH's "in memoriis"); plain psalter stays epoch-less.
+        # Keyed on the season (OT), not the OT-OT subseason: OT-FOL (Christ the King etc.) is its sibling.
+        slug = "OT" if rank else None
         return [one(slug, d, **psal) for d in wkdays]
     m = re.fullmatch(r"(\d)-(\d)P(\d(?:-\d)?)?", code)  # Easter weeks w1..w2, days
     if m:

@@ -1,0 +1,785 @@
+{
+ "book": "GR08",
+ "index_page": "134*",
+ "rows": [
+  {
+   "id": 252,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Desiderium cordis",
+   "page": "[198]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 253,
+   "section_type": "graduale",
+   "mode": 8,
+   "incipit": "Deus exaudi",
+   "page": "134",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 254,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Deus qui praecinxit me",
+   "page": "394",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 255,
+   "section_type": "graduale",
+   "mode": 8,
+   "incipit": "Deus vitam meam",
+   "page": "108",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 256,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Dicite filiae",
+   "page": "[165]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 257,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Diffusa est",
+   "page": "[61]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 258,
+   "section_type": "graduale",
+   "mode": 8,
+   "incipit": "Dilexisti",
+   "page": "[45]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 259,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Dirigatur oratio mea",
+   "page": "90",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 260,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Discerne causam",
+   "page": "136",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 261,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Dispersit",
+   "page": "511",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 262,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Dolorosa",
+   "page": "402",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 263,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Domine Deus virtutum",
+   "page": "14",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 264,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Domine Dominus noster",
+   "page": "292",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 265,
+   "section_type": "graduale",
+   "mode": 4,
+   "incipit": "Domine praevenisti",
+   "page": "[42]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 266,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Domine refugium",
+   "page": "327",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 267,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Domine spes mea",
+   "page": "459",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 268,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Ecce quam bonum",
+   "page": "331",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 269,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Ecce sacerdos",
+   "page": "[29]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 270,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Ego autem",
+   "page": "162",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 271,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Ego dixi",
+   "page": "266",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 272,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Ego sapientia",
+   "page": "[157]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 273,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Egredietur virga",
+   "page": "[187]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 274,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Electi mei",
+   "page": "384",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 275,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Eripe me Domine",
+   "page": "130",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 276,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Esto mihi",
+   "page": "289",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 277,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Evangelizare",
+   "page": "[183]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 278,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Ex Sion species",
+   "page": "4",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 279,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Exaltabo te",
+   "page": "137",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 280,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Exaltent eum",
+   "page": "359",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 281,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Excita Domine",
+   "page": "14",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 282,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Exiit sermo",
+   "page": "36",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 283,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Exsultabunt",
+   "page": "456",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 284,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Exsurge... et intende",
+   "page": "160",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 285,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Exsurge... fer opem",
+   "page": "122",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 286,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Exsurge... non praevaleat",
+   "page": "105",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 287,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Flores apparuerunt",
+   "page": "[128]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 288,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Fuit homo",
+   "page": "462",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 289,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Gloria et honore",
+   "page": "[6]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 290,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Gloriosus Deus",
+   "page": "[20]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 291,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Haec dies. ℣. Benedictus",
+   "page": "216",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 292,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Haec dies. ℣. Confitemini",
+   "page": "203",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 293,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Haec dies. ℣. Dextera",
+   "page": "211",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 294,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Haec dies. ℣. Dicat nunc",
+   "page": "206",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 295,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Haec dies. ℣. Dicant nunc",
+   "page": "208",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 296,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Haec dies. ℣. Lapidem",
+   "page": "214",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 297,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Hic est qui venit",
+   "page": "472",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 298,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Hodie scietis",
+   "page": "23",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 299,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Improperium... simul contristaretur",
+   "page": "440",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 300,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Improperium... simul mecum",
+   "page": "[79]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 301,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "In Deo speravit",
+   "page": "297",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 302,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "In omnem terram",
+   "page": "452",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 303,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "In sole posuit",
+   "page": "13",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 304,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Inveni David",
+   "page": "[3]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 305,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Jacta cogitatum",
+   "page": "278",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 306,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Juravit Dominus",
+   "page": "390",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 307,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Justorum animae",
+   "page": "363",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 308,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Justus cum ceciderit",
+   "page": "[12]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 309,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Justus ut palma",
+   "page": "[38]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 310,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Laetatus sum",
+   "page": "118",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 311,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Laudate Dominum",
+   "page": "[69]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 312,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Liberasti nos",
+   "page": "333",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 313,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Locus iste",
+   "page": "[64]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 314,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Mementote",
+   "page": "[201]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 315,
+   "section_type": "graduale",
+   "mode": 4,
+   "incipit": "Memor fui",
+   "page": "500",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 316,
+   "section_type": "graduale",
+   "mode": 4,
+   "incipit": "Mihi autem",
+   "page": "417",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 317,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Miserere mei Deus",
+   "page": "71",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 318,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Miserere mihi",
+   "page": "112",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 319,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Misit Dominus",
+   "page": "52",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 320,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Ne avertas",
+   "page": "164",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 321,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Nihil inquinatum",
+   "page": "[167]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 322,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Nimis honorati",
+   "page": "337",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 323,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "O vos omnes",
+   "page": "439",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 324,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Oculi omnium",
+   "page": "268",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 325,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Omnes de Saba",
+   "page": "46",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 326,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Omnes gentes",
+   "page": "[191]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 327,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Os justi",
+   "page": "[35]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 328,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Ostende nobis",
+   "page": "11",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 329,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Pacifice loquebantur",
+   "page": "141",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 330,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Pontifex sacerdos",
+   "page": "[92]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 331,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Priusquam",
+   "page": "464",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 332,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Probasti Domine",
+   "page": "513",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 333,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Prope est Dominus",
+   "page": "20",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 334,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Propitius esto",
+   "page": "89",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 335,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Propter fratres meos",
+   "page": "[178]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 336,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Propter veritatem",
+   "page": "518",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 337,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Protector noster",
+   "page": "89",
+   "author_origin": null,
+   "notes": null
+  }
+ ],
+ "context_out": "section graduale (Gradualia) in force; last id 337; last entry complete (not cut off)",
+ "flags": [
+  "'Haec dies' lines 2-6 print dashes for the incipit; written out, with the printed versicle sign"
+ ],
+ "questions": []
+}

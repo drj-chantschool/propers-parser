@@ -22,7 +22,7 @@
 | 2 Structure | partial | `gr08/toc.json`, 679 entries from the PDF outline; only level-1 pages checked against the printed Index generalis; 679 `book_toc` rows loaded; unit count (denominator) still to do |
 | 3 Index parsed | queued | 13 pages, `queues/index-pages.json`; alphabetical index of chants pp. 131*–143*; feasts 144*–149* |
 | 4 Index resolved | ✗ | |
-| 5 Epochs | ✗ | `p_jurisdiction` `EF` added; no EF epochs or calendar rows yet; slug reuse vs. new slugs undecided |
+| 5 Epochs | ✗ | `p_jurisdiction` `EF` added; no EF epochs or calendar rows yet; reuse existing slugs where appropriate |
 | 6 Content | ✗ | |
 | 7 Questions | — | `tools/intake.py list --book GR08 --status open` |
 | 8 Sweep | ✗ | |
@@ -56,5 +56,10 @@ Brief extras per stage:
 - Pages without a printed number (ornamented openers, blanks) take the arithmetic number.
 
 ## Known decisions for this book
+- 2026-12-04 (user): EF reuses existing `lit_epoch` slugs where appropriate (there is a lot of overlap);
+  new slugs only where the day has no equivalent. EF does not transfer feasts such as Epiphany, so EF
+  dates come from its own calendar rows, never copied from UNIVERSAL/US.
+- Phase 5 to check: `proper_of_saints` and `lit_observance_resolved` carry rank per jurisdiction, but
+  `lit_epoch.rank_code` is one value per slug; an EF temporale day with a different rank needs a plan.
 - 2026-12-04 (user): short_code `VE`; full intake including content; calendar under `jurisdiction='EF'`.
 - 2026-12-04 (user): OCM intake waits for this book, as almost all OCM citations are to it.

@@ -1,0 +1,823 @@
+{
+ "book": "GR08",
+ "index_page": "133*",
+ "rows": [
+  {
+   "id": 164,
+   "section_type": "introitus",
+   "mode": 6,
+   "incipit": "Quasi modo",
+   "page": "221",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 165,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Recordare",
+   "page": "[105]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 166,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Redemisti nos",
+   "page": "471",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 167,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Redime me",
+   "page": "96",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 168,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Reliqui domum",
+   "page": "[152]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 169,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Reminiscere",
+   "page": "93",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 170,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Repleatur os",
+   "page": "257",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 171,
+   "section_type": "introitus",
+   "mode": 6,
+   "incipit": "Requiem",
+   "page": "81*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 172,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Respice Domine",
+   "page": "303",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 173,
+   "section_type": "introitus",
+   "mode": 6,
+   "incipit": "Respice in me",
+   "page": "277",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 174,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Resurrexi",
+   "page": "202",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 175,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Rorate... Ps. Benedixisti",
+   "page": "[83]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 176,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Rorate... Ps. Coeli enarrant",
+   "page": "19",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 177,
+   "section_type": "introitus",
+   "mode": 6,
+   "incipit": "Sacerdotes Dei",
+   "page": "[6]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 178,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Sacerdotes ejus",
+   "page": "505",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 179,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Sacerdotes tui",
+   "page": "[32]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 180,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Salus autem",
+   "page": "[26]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 181,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Salus populi",
+   "page": "322",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 182,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Salve sancta Parens",
+   "page": "[87]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 183,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Salvos nos fac",
+   "page": "[95]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 184,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Sancti tui",
+   "page": "[17]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 185,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Sapientiam",
+   "page": "[23]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 186,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Scio cui credidi",
+   "page": "367",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 187,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Sermo meus",
+   "page": "479",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 188,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Si iniquitates",
+   "page": "330",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 189,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Sicut oculi",
+   "page": "82",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 190,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Sitientes",
+   "page": "127",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 191,
+   "section_type": "introitus",
+   "mode": 8,
+   "incipit": "Spiritus... replevit",
+   "page": "[72]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 192,
+   "section_type": "introitus",
+   "mode": 8,
+   "incipit": "Spiritus... replevit... alleluia",
+   "page": "248",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 193,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Spiritus... super me",
+   "page": "499",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 194,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Spiritus... super me... praedicare",
+   "page": "[172]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 195,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Stabant",
+   "page": "401",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 196,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Statuit",
+   "page": "[2]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 197,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Statuit... (Alleluia, alleluia)",
+   "page": "[29]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 198,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Suscepimus",
+   "page": "289",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 198,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Suscepimus",
+   "page": "377",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 199,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Suscitabo",
+   "page": "[91]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 200,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Tenuisti manum",
+   "page": "393",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 201,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Terribilis est",
+   "page": "[63]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 202,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Tibi dixit",
+   "page": "99",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 203,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Timete Dominum",
+   "page": "509",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 204,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Torcular calcavi",
+   "page": "[138]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 205,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Veni et ostende",
+   "page": "12",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 206,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Venite adoremus",
+   "page": "319",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 207,
+   "section_type": "introitus",
+   "mode": 6,
+   "incipit": "Venite audite",
+   "page": "343",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 208,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Venite benedicti",
+   "page": "211",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 209,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Venite filii",
+   "page": "524",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 210,
+   "section_type": "introitus",
+   "mode": 5,
+   "incipit": "Verba mea",
+   "page": "116",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 211,
+   "section_type": "introitus",
+   "mode": 8,
+   "incipit": "Victricem manum",
+   "page": "213",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 212,
+   "section_type": "introitus",
+   "mode": 8,
+   "incipit": "Vidi civitatem",
+   "page": "[128]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 213,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Viri Galilaei",
+   "page": "242",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 214,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Vocem jucunditatis",
+   "page": "229",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 215,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Vultum tuum",
+   "page": "[57]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 216,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "A summo coelo",
+   "page": "12",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 217,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Ab occultis meis",
+   "page": "111",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 218,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Ad Dominum",
+   "page": "276",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 219,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Adhaesi testimoniis",
+   "page": "[125]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 220,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Adjutor in opportunitatibus",
+   "page": "58",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 221,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Adjutor meus",
+   "page": "97",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 222,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Adjuvabit eam",
+   "page": "[50]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 223,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Angelis suis",
+   "page": "77",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 224,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Angelus Domini",
+   "page": "[194]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 225,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Anima nostra",
+   "page": "[24]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 226,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Audi filia",
+   "page": "557",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 227,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Beata gens",
+   "page": "314",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 228,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Beatus vir... cujus",
+   "page": "[195]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 229,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Beatus vir... qui timet",
+   "page": "[9]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 230,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Benedicam Dominum",
+   "page": "300",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 231,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Benedicite Dominum",
+   "page": "536",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 232,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Benedicta es tu",
+   "page": "347",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 233,
+   "section_type": "graduale",
+   "mode": 4,
+   "incipit": "Benedicta et venerabilis",
+   "page": "[88]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 234,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Benedictus Dominus",
+   "page": "49",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 235,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Benedictus es",
+   "page": "263",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 236,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Benedictus qui venit",
+   "page": "28",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 237,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Bonum est confidere",
+   "page": "306",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 238,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Bonum est confiteri",
+   "page": "309",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 239,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Christus factus est",
+   "page": "169",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 240,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Clamaverunt",
+   "page": "[26]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 241,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Communicantes",
+   "page": "447",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 242,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Concupivit rex",
+   "page": "[58]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 243,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Confiteantur Domino",
+   "page": "545",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 244,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Confiteantur tibi",
+   "page": "[204]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 245,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Confitebuntur coeli",
+   "page": "450",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 246,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Constitues eos",
+   "page": "339",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 246,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Constitues eos",
+   "page": "469",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 247,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Convertere Domine",
+   "page": "90",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 248,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Corona aurea",
+   "page": "[143]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 249,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Custodi me",
+   "page": "295",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 250,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Dabo te in sanguinem",
+   "page": "[139]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 251,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Deriventur",
+   "page": "490",
+   "author_origin": null,
+   "notes": null
+  }
+ ],
+ "context_out": "section graduale (Gradualia) in force; last id 251; last entry complete (not cut off)",
+ "flags": [
+  "Introitus ends and Gradualia begins mid right column",
+  "Faint or broken type, checked on enlarged crops: mode 3 of 'Timete Dominum' (p. 509), mode 2 of 'Adjutor meus' (p. 97), page 289 of 'Suscepimus', page 339 of 'Constitues eos'",
+  "'Suscepimus' and 'Constitues eos' each print two pages: two rows with the same id"
+ ],
+ "questions": []
+}

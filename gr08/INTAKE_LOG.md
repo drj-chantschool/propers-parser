@@ -4,3 +4,4 @@ Append-only. Newest at the bottom. `❓ HELD` = waiting on an intake_queue answe
 
 - 2026-12-04 11:03 — batch 1: 131* loaded (73 rows, ids 1-72, all introitus); stage index-pages (named). Reviewed against page image; faint last letter of 'misericordia' (id 39) read as printed.
 - 2026-12-04 11:17 — batch 2: 132* loaded (91 rows, ids 73-163, all introitus). Reviewed against page image; faint letters (Justi epulentur, Miseratio, Omnia quae fecisti, Probasti Domine) read by sense; irregular ellipsis dots normalised to '...'.
+- 2026-12-04 11:32 — batch 3: 133* loaded (90 rows, ids 164-251: introitus 164-215, graduale 216-251). Reviewed against page image; faint mode of Timete Dominum (p. 509) read as 3, agreeing with gregobase 3916.

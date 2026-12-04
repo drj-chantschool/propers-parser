@@ -1,0 +1,9 @@
+{"row_id": 9261, "verdict": "link", "chant_uuid": "gregobase:1407",
+ "evidence": "p19 foot (Dominica IV Adventus): Intr. I. 'Rorate * coeli desuper, et nubes pluant', continuing p20 'justum: aperiatur terra, et germinet Salvatorem. Ps. Coeli enarrant'. gregobase 1407 (Vatican, in, mode 1, source 1 p19, chant_group 1407) matches the full text and psalm; opening (cd)(ixdh!iv)(h) and cadence 'Salvatorem' agree with the engraving by eye. No index misprint.",
+ "rejected": [
+  {"chant_uuid": "gregobase:3226", "why": "same antiphon but Ps. Benedixisti; tied to source 1 p[83] (index row 9260)"},
+  {"chant_uuid": "gregobase:19080", "why": "same introit and psalm label, Solesmes 1974 edition; 1407 is tied to this book"},
+  {"chant_uuid": "gregobase:79", "why": "same introit and psalm label, Solesmes 1961 edition; 1407 is tied to this book"}
+ ],
+ "index_fix": null,
+ "question": null}

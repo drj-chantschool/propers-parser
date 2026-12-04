@@ -1,0 +1,11 @@
+{"row_id": 9234, "verdict": "link", "chant_uuid": "gregobase:359",
+ "evidence": "GR08 p426 (3 May, In Festo Inventionis S. Crucis): Intr. IV 'Nos autem * gloriari oportet ... liberati sumus. T.P. Alleluia, alleluia. Ps. Deus misereatur'. gregobase:359 (mode 4, in, Solesmes, chant_group_id 359, no duplicateof) matches in full text, opening neumes (c4 dfe / ef!gvFDfe / fff), final cadence, the two added alleluias (fd f ef'g g_d, fh gv.fhGF'g egff fe) and the psalm verse. No gregobase source-1 row for it on pp425-427, so it is not tied to this edition; the Solesmes rhythmic signs are the visible difference.",
+ "rejected": [
+  {"chant_uuid": "gregobase:1502", "why": "Vatican, tied to GR08 p168 (Maundy Thursday, already linked by row 9233): no T.P. alleluias, which p426 prints and the index marks '(All., all.)'"},
+  {"chant_uuid": "gregobase:374", "why": "Solesmes, duplicateof 1502: no alleluias; extra ad libitum psalm verses"},
+  {"chant_uuid": "gregobase:18746", "why": "no alleluias; psalm Voce mea, p426 has Deus misereatur"},
+  {"chant_uuid": "gregobase:18803", "why": "no alleluias; psalm Memento Domine David"},
+  {"chant_uuid": "gregobase:7245", "why": "Dominican '(all. all.)' version (duplicateof 1502); different edition with variant neumes"}
+ ],
+ "index_fix": null,
+ "question": null}

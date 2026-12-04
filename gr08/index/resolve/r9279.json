@@ -1,0 +1,7 @@
+{"row_id": 9279, "verdict": "link", "chant_uuid": "gregobase:3577",
+ "evidence": "page [172], 16 June S. Joannis Francisci Regis: Intr. II 'Spiritus Domini * super me: propter quod unxit me: evangelizare pauperibus misit me ... praedicare annum...', Ps. Exsurge Domine Deus. gregobase:3577 (Vatican, in, mode 2, source 1 p[172]) has the same text; opening f e f / hi hg ef and the closing 'retributionis' figures agree with the engraving. Index mode 2 and page are correct. chants row exists (chant_group_id 3577).",
+ "rejected": [{"chant_uuid": "gregobase:806", "why": "Solesmes edition of the same introit (tied to source 2, p57**); the Vatican 3577 is tied to this book's page"},
+              {"chant_uuid": "gregobase:3534", "why": "'Spiritus Domini super me' mode 3 introit, a different melody (index row 9278, p499)"},
+              {"chant_uuid": "gregobase:6022", "why": "Dominican version, mode 1, different melody"}],
+ "index_fix": null,
+ "question": null}

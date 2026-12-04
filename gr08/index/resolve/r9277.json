@@ -1,0 +1,12 @@
+{"row_id": 9277, "verdict": "link",
+ "chant_uuid": "gregobase:7359",
+ "evidence": "page 248: Dominica Pentecostes, Introitus VIII 'Spiritus Domini * replevit orbem terrarum, alleluia: et hoc quod continet omnia, scientiam habet vocis, alleluia, alleluia, alleluia. Ps. Exsurgat Deus'. gregobase:7359 (Solesmes 1974, mode 8, in; chant_group 7359; duplicateof null): same text with all alleluias; opening c4 d fhg gh h ghGFg gf and cadence at 'terrarum, alleluia' match the engraving. No source-1 (this edition) row carries the alleluia form (3546, tied to p[72]/[91], is sine alleluia), so the Mass edition preference (Solesmes 1974 first) applies. Index mode and incipit agree with the page.",
+ "rejected": [
+  {"chant_uuid": "gregobase:1644", "why": "same alleluia form, older Solesmes edition (incipit equals the index's; sources 2 and 3, not this book; group 1644); ranks below Solesmes 1974"},
+  {"chant_uuid": "gregobase:861", "why": "same 'cum Alleluia' form, older Solesmes edition (group 636); ranks below Solesmes 1974"},
+  {"chant_uuid": "gregobase:3546", "why": "Vatican 'sine alleluia' form (p[72], row 9276); p248 prints the alleluias"},
+  {"chant_uuid": "gregobase:636", "why": "Solesmes 'sine Alleluia' form"},
+  {"chant_uuid": "gregobase:4707", "why": "Dominican version"}
+ ],
+ "index_fix": null,
+ "question": null}

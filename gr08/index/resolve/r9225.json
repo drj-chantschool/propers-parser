@@ -1,0 +1,9 @@
+{"row_id": 9225, "verdict": "link", "chant_uuid": "gregobase:1427",
+ "evidence": "Page 134 (Feria Secunda after Passion Sunday): Intr. III 'Miserere mihi * Domine, quoniam conculcavit me homo: tota die bellans tribulavit me', Ps. Conculcaverunt. gregobase 1427 (Vatican, in, mode 3, source 1 p134) matches the text, the opening c4 ef dg h gih and the 'tribulavit me' cadence. Row mode and page agree with the book; the incipit is the index's elided form (no 'mihi').",
+ "rejected": [
+  {"chant_uuid": "gregobase:138", "why": "same chant in the later Solesmes edition (rhythmic signs); not the edition tied to this book"},
+  {"chant_uuid": "gregobase:5012", "why": "Dominican version with different neumes"},
+  {"chant_uuid": "gregobase:1468", "why": "different introit (Miserere mihi... tribulor, mode 5)"}
+ ],
+ "index_fix": null,
+ "question": null}

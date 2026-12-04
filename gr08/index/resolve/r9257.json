@@ -1,0 +1,11 @@
+{"row_id": 9257, "verdict": "link", "chant_uuid": "gregobase:1588",
+ "evidence": "page 303, Dominica XIII post Pentecosten: 'Intr. VII. Respice, * Domine, in testamentum tuum, et animas pauperum tuorum...'; gabc 1588 (Vatican, in, mode 7) c3 (ei)(i)(ikj) Do(kjki), cadence 'in finem' (gihh)(hg) agrees with the engraving; tied to gregobase source 1 p303. Index mode and incipit agree with the page.",
+ "rejected": [
+  {"chant_uuid": "gregobase:691", "why": "same introit, Solesmes edition (group 691); not the edition tied to this book"},
+  {"chant_uuid": "gregobase:16250", "why": "same introit, Triplex edition"},
+  {"chant_uuid": "gregobase:5000", "why": "same introit, Dominican version"},
+  {"chant_uuid": "gregobase:13716", "why": "Palmer & Burgess English adaptation"},
+  {"chant_uuid": "gregobase:1771", "why": "Respice Domine gradual, mode 5, also on p303: different chant (row 9434)"}
+ ],
+ "index_fix": null,
+ "question": null}

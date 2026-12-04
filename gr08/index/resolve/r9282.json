@@ -1,0 +1,8 @@
+{"row_id": 9282, "verdict": "link", "chant_uuid": "gregobase:456",
+ "evidence": "GR08 p[29], Commune Confessoris Pontificis: Intr. I 'Statuit * ei Dominus testamentum pacis ... in aeternum. T.P. Alleluia, alleluia. Ps. Memento Domine David'. gregobase:456 (mode 1, in, Solesmes) matches text and neumes: opening c4 (ixdh!iv) h h, 'ei Dominus' h h hjjh ixihig hg, cadence 'aeternum' ... d!ewfef ed, and the printed T.P. double alleluia (ixhi h hgh fd / fg efghfgvFE d!ewfef ed). Group 456, duplicateof null. It is a Solesmes edition (rhythmic signs) not tied to source 1; the Vatican transcription tied to this book (3416, p[2], linked on row 9281) omits the T.P. alleluias this row names.",
+ "rejected": [{"chant_uuid": "gregobase:3416", "why": "Vatican, same melody and group, but it is the p[2] form (Commune unius Martyris Pontificis) with no T.P. alleluias"},
+              {"chant_uuid": "gregobase:5417", "why": "Dominican version, melodic and divisio differences"},
+              {"chant_uuid": "gregobase:17998", "why": "Triplex edition with adiastematic neumes, lower preference than Solesmes"},
+              {"chant_uuid": "gregobase:13469", "why": "English adaptation (Palmer & Burgess)"}],
+ "index_fix": null,
+ "question": null}

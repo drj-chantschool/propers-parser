@@ -1,0 +1,8 @@
+{"row_id": 9266, "verdict": "link", "chant_uuid": "gregobase:389",
+ "evidence": "GR08 p322, under Dominica XIX post Pentecosten: Intr. IV 'Salus populi * ego sum, dicit Dominus: de quacumque tribulatione...', ending p323 'in perpetuum. Ps. Attendite popule meus'. gregobase:389 (in, mode 4, Solesmes, chant_group_id 389) has the same text and psalm verse; opening (fffd)(ef) g g (ixgih) and cadences 'eos' and 'in perpetuum' agree with the engraving apart from Solesmes rhythmic signs. No gregobase source-1 page tie exists for pp321-323; 389 is the closest edition (Solesmes, GR 1961 p375, LU p1059). Index mode and incipit are correct.",
+ "rejected": [{"chant_uuid": "gregobase:5388", "why": "Dominican version of the introit; different neume readings"},
+  {"chant_uuid": "gregobase:379", "why": "offertory Salus populi, mode 5"},
+  {"chant_uuid": "gregobase:3712", "why": "offertory, mode 5, Vatican (tied to p[193])"},
+  {"chant_uuid": "gregobase:13439", "why": "English adaptation (Palmer & Burgess)"}],
+ "index_fix": null,
+ "question": null}

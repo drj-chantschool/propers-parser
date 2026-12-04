@@ -1,0 +1,8 @@
+{"row_id": 9226, "verdict": "link", "chant_uuid": "gregobase:1468",
+ "evidence": "page 141, Feria VI post Dom. Passionis: Intr. V 'Miserere mihi * Domine, quoniam tribulor: libera me, et eripe me de manibus inimicorum meorum...'; gregobase 1468 (Vatican, mode 5, in, source 1 p141, chant_group 267) gabc c3 f hh ffe fd e f / hhi h h, cadence 'tribulor' matches the engraving. No index misprint.",
+ "rejected": [{"chant_uuid": "gregobase:267", "why": "same melody, Solesmes edition; 1468 is the one tied to this book's page"},
+  {"chant_uuid": "gregobase:5812", "why": "Dominican version, different neumes"},
+  {"chant_uuid": "gregobase:138", "why": "'Miserere mihi... conculcavit', mode 3, different text"},
+  {"chant_uuid": "gregobase:335", "why": "'Miserere mihi... ad te', mode 8, different text"}],
+ "index_fix": null,
+ "question": null}

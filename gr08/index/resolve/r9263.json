@@ -1,0 +1,9 @@
+{"row_id": 9263, "verdict": "link",
+ "chant_uuid": "gregobase:3525",
+ "evidence": "page 505 (S. Stephani I Papae, Martyris): Intr. II 'Sacerdotes ejus * induant salutare, et sancti ejus exsultatione exsultabunt. Ps. Memento Domine David'. gregobase:3525 (in, Vatican, tied to source 1 p505) has the same text and psalm; its neume letters match the engraving at the opening and at the 'exsultabunt' cadence by visual comparison, and it has no T.P. alleluia, as printed. The index mode 2 agrees with the page. Defect in gregobase:3525: it is labelled mode 3 with clef c4, but the page prints mode II with the C clef on the third line (c3). chants row present, group 3525, duplicateof null.",
+ "rejected": [{"chant_uuid": "gregobase:3266", "why": "same melody with correct c3 and mode 2, but adds T.P. alleluias not printed here; version unset, tied to source 4 p448, not to this edition"},
+              {"chant_uuid": "gregobase:605", "why": "'Sacerdotes Sion', different text"},
+              {"chant_uuid": "gregobase:415", "why": "'Sacerdotes ejus' gradual, mode 1"},
+              {"chant_uuid": "gregobase:1281", "why": "'Sacerdotes ejus' tract, mode 8"}],
+ "index_fix": null,
+ "question": null}

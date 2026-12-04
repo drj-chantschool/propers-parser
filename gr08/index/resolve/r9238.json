@@ -1,0 +1,7 @@
+{"row_id": 9238, "verdict": "link", "chant_uuid": "gregobase:1056",
+ "evidence": "GR08 p324 (Dominica XX post Pentecosten), 'Intr. III.' 'Omnia * quae fecisti nobis, Domine, in ve-', continuing on p325 '-ro judicio fecisti, quia peccavimus tibi ... misericordiae tuae', Ps. Beati immaculati. Index mode, incipit and page agree with the page (no misprint). gabc of 1056 (Solesmes, in, mode 3): opening c4 O(gj) j j, quae fe-ci-sti(j j j h) no(jj)bis(g) matches the engraving; full text and Psalm match, and the closing 'tuae' cadence agrees by visual comparison. chant_group_id 1056. No gregobase source 1 row exists for pp322-326, so no edition is tied to this page; Solesmes is the closest. GRADUALE row 4213 is already linked to the same chant.",
+ "rejected": [{"chant_uuid": "gregobase:16254", "why": "Triplex edition (with St Gall/Laon signs) of the same melody, same group 1056; the plain Solesmes edition is preferred"},
+  {"chant_uuid": "gregobase:6970", "why": "Dominican version; differs in neumes (e.g. fecisti, peccavimus, misericordiae)"},
+  {"chant_uuid": "gregobase:13785", "why": "Palmer & Burgess English adaptation"}],
+ "index_fix": null,
+ "question": null}

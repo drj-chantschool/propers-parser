@@ -1,0 +1,7 @@
+{"row_id": 9253, "verdict": "link", "chant_uuid": "gregobase:3489",
+ "evidence": "page [152] (S. Benedicti Josephi Labre, 16 April): Intr. I 'Reliqui * domum meam: dimisi haereditatem meam: inops et pauper ego sum: Dominus autem assumpsit me', T.P. alleluias, Ps. Quemadmodum. gregobase:3489 (Vatican, in, source 1 p[152], chant_group_id 895): c4 opening d d!ffde c / f gh, flat on 'me-am', and cadence 'assumpsit me' match the engraving. INDEX MISPRINT: the index on p133* clearly prints mode 7 (row loaded faithfully), but the chant page prints mode I and gregobase has mode 1; keep the printed 7 and record the misprint in the row notes.",
+ "rejected": [
+  {"chant_uuid": "gregobase:895", "why": "same chant, Solesmes edition (chant_group_id 895); 3489 is the edition tied to this book's page"}
+ ],
+ "index_fix": null,
+ "question": null}

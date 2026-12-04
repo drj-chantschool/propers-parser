@@ -1,0 +1,11 @@
+{"row_id": 9260, "verdict": "link", "chant_uuid": "gregobase:3226",
+ "evidence": "page [83]: 'Missa de Sancta Maria. Ab Adventu usque ad Nativitatem Domini', Intr. I 'Rorate * coeli desuper, et nubes pluant justum: aperiatur terra, et germinet Salvatorem. Ps. Benedixisti Domine terram tuam'. gregobase:3226 (Vatican, mode 1, in; source 1 p[83]; chant_group_id 3226; no duplicateof): c4 opening cd ixdhiv h / hjjh hg and cadence 'Salvatorem' d!ewf ced ded d match the engraving, and the psalm verse is Benedixisti. Index mode and incipit agree with the page.",
+ "rejected": [
+  {"chant_uuid": "gregobase:161", "why": "same introit and psalm, Solesmes edition; not the edition tied to this book"},
+  {"chant_uuid": "gregobase:1407", "why": "Vatican, but psalm verse is Coeli enarrant (index row 9261, p19)"},
+  {"chant_uuid": "gregobase:79", "why": "Solesmes 1961 with Ps. Caeli enarrant"},
+  {"chant_uuid": "gregobase:19080", "why": "Solesmes 1974 with Ps. Caeli enarrant"},
+  {"chant_uuid": "gregobase:5489", "why": "Dominican version, different verse (Et justitia)"}
+ ],
+ "index_fix": null,
+ "question": null}

@@ -8,3 +8,4 @@ Append-only. Newest at the bottom. `❓ HELD` = waiting on an intake_queue answe
 - 2026-12-04 11:46 — batch 4: 134* loaded (86 rows, ids 252-337, all graduale). Reviewed against page image. Note for index-rows: the six 'Haec dies' lines keep the printed versicle sign (e.g. 'Haec dies. ℣. Benedictus').
 - 2026-12-04 12:00 — batch 5: 135* loaded (90 rows, ids 338-425: graduale 338-380, alleluia 381-425). Reviewed against page image; broken middle digit of Sicut lilium page read as [188], agreeing with gregobase 3715.
 - 2026-12-04 12:14 — batch 6: 136* loaded (95 rows, ids 426-516, all alleluia). Reviewed against page image; broken final letter of 'Fac nos innocuam' read as m.
+- 2026-12-04 12:28 — batch 7: 137* loaded (93 rows, ids 517-605, all alleluia). Reviewed against page image. Index misprints kept as printed with a note: id 538 Ostende nobis prints mode 2 (engraved VIII, p. 2); id 563 Repleti fructu prints 8 (engraved I, p. 480). Note for index-rows.

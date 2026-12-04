@@ -12,3 +12,4 @@ Append-only. Newest at the bottom. `❓ HELD` = waiting on an intake_queue answe
 - 2026-12-04 12:43 — batch 8: 138* loaded (85 rows, ids 606-689: alleluia 606-617, sequentia 618-622, tractus 623-689; id 664 has two pages, 91 and 199). Reviewed against page image; blurred last word of 'Meum est consilium' read by sense.
 - 2026-12-04 12:57 — batch 9: 139* loaded (93 rows, ids 690-778: tractus 690-692, offertorium 693-778; two-page ids 705, 723, 729, 739). Reviewed against page image.
 - 2026-12-04 13:12 — batch 10: 140* loaded (90 rows, ids 779-865: offertorium 779-854, communio 855-865; two-page ids 783, 792, 852). Reviewed against page image.
+- 2026-12-04 13:27 — batch 11: 141* loaded (91 rows, ids 866-956, all communio). Reviewed against page image; damaged 'Factus est opprobrium' read by sense, damaged page of 'Domine quinque talenta' read as 342.

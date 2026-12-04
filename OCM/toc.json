@@ -1,0 +1,551 @@
+{
+ "source": "Index generalis, printed pp. 239-242",
+ "pdf_page_rule": "ocm_paged.pdf labels = printed pages",
+ "entries": [
+  [
+   1,
+   "Decreta S. Congregationis pro Cultu Divino",
+   5
+  ],
+  [
+   1,
+   "Praenotanda",
+   7
+  ],
+  [
+   1,
+   "Elenchus cantuum qui translati sunt ab una Missa ad aliam vel qui pluribus Missis assignati",
+   13
+  ],
+  [
+   1,
+   "Proprium de Tempore",
+   29
+  ],
+  [
+   2,
+   "Tempus Adventus (nn. 1-13)",
+   29
+  ],
+  [
+   2,
+   "Tempus Nativitatis (nn. 14-29)",
+   32
+  ],
+  [
+   2,
+   "Tempus Quadragesimae (nn. 30-68)",
+   35
+  ],
+  [
+   2,
+   "Hebdomada sancta (nn. 69-74)",
+   41
+  ],
+  [
+   2,
+   "Triduum paschale (nn. 75-76)",
+   45
+  ],
+  [
+   2,
+   "Tempus paschale (nn. 77-97)",
+   46
+  ],
+  [
+   2,
+   "Tempus per annum (nn. 98-131)",
+   54
+  ],
+  [
+   2,
+   "Sollemnitates Domini tempore per annum occurrentes (nn. 132-135)",
+   61
+  ],
+  [
+   2,
+   "Cantus qui adhibendi sunt in quibusdam dominicis et feriis attenta eorum conexione cum lectionibus Missae (nn. 136-141)",
+   62
+  ],
+  [
+   2,
+   "Antiphonae eucharisticae pro Communione ad libitum adhibendae (n. 142)",
+   74
+  ],
+  [
+   1,
+   "Proprium de Sanctis",
+   77
+  ],
+  [
+   2,
+   "Ianuarius (nn. 143-156)",
+   77
+  ],
+  [
+   2,
+   "Februarius (nn. 157-169)",
+   81
+  ],
+  [
+   2,
+   "Martius (nn. 170-178)",
+   84
+  ],
+  [
+   2,
+   "Aprilis (nn. 179-191)",
+   86
+  ],
+  [
+   2,
+   "Maius (nn. 192-206)",
+   89
+  ],
+  [
+   2,
+   "Iunius (nn. 207-225)",
+   92
+  ],
+  [
+   2,
+   "Iulius (nn. 226-242)",
+   96
+  ],
+  [
+   2,
+   "Augustus (nn. 243-267)",
+   100
+  ],
+  [
+   2,
+   "September (nn. 268-281)",
+   105
+  ],
+  [
+   2,
+   "October (nn. 282-299)",
+   108
+  ],
+  [
+   2,
+   "November (nn. 300-317)",
+   111
+  ],
+  [
+   2,
+   "December (nn. 318-333)",
+   114
+  ],
+  [
+   1,
+   "Communia",
+   119
+  ],
+  [
+   2,
+   "Commune dedicationis ecclesiae (n. 334)",
+   119
+  ],
+  [
+   2,
+   "Commune beatae Mariae Virginis (n. 335)",
+   119
+  ],
+  [
+   2,
+   "Commune apostolorum, extra T. P. (n. 336)",
+   120
+  ],
+  [
+   2,
+   "Commune apostolorum vel martyrum, T. P. (n. 337)",
+   120
+  ],
+  [
+   2,
+   "Commune martyrum, extra T. P. (nn. 338-340)",
+   121
+  ],
+  [
+   2,
+   "Commune pastorum (n. 341)",
+   122
+  ],
+  [
+   2,
+   "Commune doctorum Ecclesiae (n. 342)",
+   123
+  ],
+  [
+   2,
+   "Commune virginum (n. 343)",
+   123
+  ],
+  [
+   2,
+   "Commune Sanctorum et Sanctarum (nn. 344-349)",
+   124
+  ],
+  [
+   1,
+   "Missae rituales",
+   129
+  ],
+  [
+   2,
+   "I. In conferendis sacramentis initiationis christianae",
+   129
+  ],
+  [
+   3,
+   "A. In scrutiniis peragendis (n. 350)",
+   129
+  ],
+  [
+   3,
+   "B. In conferendo Baptismate (n. 351)",
+   129
+  ],
+  [
+   3,
+   "C. In conferenda Confirmatione (n. 352)",
+   129
+  ],
+  [
+   2,
+   "II. In conferendis sacris Ordinibus (n. 353)",
+   130
+  ],
+  [
+   2,
+   "III. Ad ministrandum Viaticum (n. 353 bis)",
+   130
+  ],
+  [
+   2,
+   "IV. Pro sponsis (nn. 354, 485)",
+   130
+  ],
+  [
+   2,
+   "V. In Benedictione abbatis vel abbatissae (n. 355)",
+   130
+  ],
+  [
+   2,
+   "VI. In consecratione virginum et in professione religiosa (n. 356)",
+   131
+  ],
+  [
+   2,
+   "VII. In die dedicationis (n. 356 bis)",
+   131
+  ],
+  [
+   1,
+   "Missae pro variis necessitatibus",
+   132
+  ],
+  [
+   2,
+   "1. Pro Ecclesia (MR. 1) (n. 357)",
+   169
+  ],
+  [
+   2,
+   "1 bis. Pro papa (MR. 2) (n. 357 bis)",
+   132
+  ],
+  [
+   2,
+   "2. Pro episcopo, praesertim in anniversario ordinationis (MR. 3) (n. 358)",
+   132
+  ],
+  [
+   2,
+   "3. Pro eligendo papa vel episcopo (MR. 4) (n. 359)",
+   132
+  ],
+  [
+   2,
+   "4. Pro concilio vel synodo (MR. 5) (n. 360)",
+   132
+  ],
+  [
+   2,
+   "5. Pro sacerdotibus (MR. 6) (n. 361)",
+   133
+  ],
+  [
+   2,
+   "6. Pro vocationibus ad sacros ordines vel ad vitam religiosam (MR. 9 et 11) (n. 362)",
+   133
+  ],
+  [
+   2,
+   "7. Pro unitate christianorum (MR. 13) (n. 363)",
+   133
+  ],
+  [
+   2,
+   "8. Pro evangelizatione populorum (MR. 14) (n. 364)",
+   133
+  ],
+  [
+   2,
+   "9. Pro christianis persecutione vexatis (MR. 15) (n. 365)",
+   134
+  ],
+  [
+   2,
+   "10. Pro conventu spirituali vel pastorali (MR. 16) (n. 366)",
+   134
+  ],
+  [
+   2,
+   "II. Pro rebus publicis",
+   134
+  ],
+  [
+   3,
+   "11. Pro pace et iustitia servanda (MR. 22) (n. 367)",
+   134
+  ],
+  [
+   3,
+   "12. Tempore belli vel eversionis (MR. 23) (n. 368)",
+   134
+  ],
+  [
+   2,
+   "III. In variis circumstantiis publicis",
+   134
+  ],
+  [
+   3,
+   "13. Initio anni civilis (MR. 24) (n. 369)",
+   134
+  ],
+  [
+   3,
+   "14. Pro humano labore sanctificando (MR. 25) (n. 370)",
+   135
+  ],
+  [
+   3,
+   "15. In conserendis agris (MR. 26) (n. 371)",
+   135
+  ],
+  [
+   3,
+   "16. Post collectos fructus terrae (MR. 27) (n. 372)",
+   135
+  ],
+  [
+   3,
+   "17. Tempore famis, vel pro fame laborantibus (MR. 28) (n. 373)",
+   135
+  ],
+  [
+   3,
+   "18. Pro profugis et exsulibus (MR. 29) (n. 374)",
+   135
+  ],
+  [
+   3,
+   "19. Pro infirmis (MR. 32) (n. 375)",
+   135
+  ],
+  [
+   3,
+   "20. Pro quacumque necessitate (MR. 38) (n. 376)",
+   136
+  ],
+  [
+   3,
+   "21. Pro gratiis Deo reddendis (MR. 39) (n. 377)",
+   136
+  ],
+  [
+   2,
+   "IV. Pro quibusdam necessitatibus particularibus",
+   136
+  ],
+  [
+   3,
+   "22. Pro remissione peccatorum (MR. 40) (n. 378)",
+   136
+  ],
+  [
+   3,
+   "23. Ad postulandam gratiam bene moriendi (MR. 46) (n. 379)",
+   136
+  ],
+  [
+   1,
+   "Missae votivae",
+   137
+  ],
+  [
+   2,
+   "1. De Ss.ma Trinitate (n. 380)",
+   137
+  ],
+  [
+   2,
+   "2. De mysterio sanctae Crucis (n. 381)",
+   137
+  ],
+  [
+   2,
+   "3. De Ss.ma Eucharistia (n. 382)",
+   137
+  ],
+  [
+   2,
+   "4. De Ss.mo Nomine Iesu (nn. 383, 479)",
+   137
+  ],
+  [
+   2,
+   "5. De pretiosissimo Sanguine D. N. I. C. (nn. 384, 480)",
+   137
+  ],
+  [
+   2,
+   "6. De sacratissimo Corde Iesu (nn. 385, 481)",
+   137
+  ],
+  [
+   2,
+   "7. De Spiritu Sancto (n. 386)",
+   138
+  ],
+  [
+   2,
+   "8. De beata Maria Virgine (n. 386 bis)",
+   138
+  ],
+  [
+   2,
+   "9. De sanctis Angelis (nn. 387, 482)",
+   139
+  ],
+  [
+   2,
+   "10. De S. Ioseph (nn. 388, 483)",
+   140
+  ],
+  [
+   2,
+   "11. De omnibus sanctis Apostolis (nn. 389, 484)",
+   140
+  ],
+  [
+   2,
+   "12. De Ss. Petro et Paulo Apostolis (n. 389 bis)",
+   140
+  ],
+  [
+   2,
+   "13. De S. Petro apostolo (n. 390)",
+   140
+  ],
+  [
+   2,
+   "14. De S. Paulo apostolo (n. 391)",
+   140
+  ],
+  [
+   2,
+   "15. De uno sancto Apostolo (n. 392)",
+   140
+  ],
+  [
+   2,
+   "16. De omnibus Sanctis (n. 393)",
+   140
+  ],
+  [
+   1,
+   "Liturgia defunctorum",
+   143
+  ],
+  [
+   2,
+   "1. Missae in exsequiis, in anniversario et in diversis commemorationibus (n. 394)",
+   143
+  ],
+  [
+   2,
+   "2. Missa in exsequiis parvuli baptizati (n. 395)",
+   144
+  ],
+  [
+   2,
+   "3. Ordo exsequiarum (n. 395 bis)",
+   144
+  ],
+  [
+   1,
+   "Varia",
+   151
+  ],
+  [
+   2,
+   "Psalmi pro antiphonis ad communionem de Proprio et de Communibus (n. 396)",
+   151
+  ],
+  [
+   2,
+   "Cantus Gradualis Romani (edit. 1908) qui ad libitum servari possunt",
+   157
+  ],
+  [
+   3,
+   "1. Proprium de Tempore (nn. 397-398)",
+   157
+  ],
+  [
+   3,
+   "2. Proprium de Sanctis (nn. 399-477)",
+   157
+  ],
+  [
+   3,
+   "3. Missae votivae (nn. 478-485)",
+   168
+  ],
+  [
+   2,
+   "Cantus in Ordine Missae occurrentes (nn. 487-524)",
+   173
+  ],
+  [
+   2,
+   "Appendix: Litaniae Sanctorum (n. 525)",
+   197
+  ],
+  [
+   1,
+   "Indices",
+   205
+  ],
+  [
+   2,
+   "Index alphabeticus cantuum",
+   205
+  ],
+  [
+   2,
+   "Index alphabeticus celebrationum",
+   232
+  ],
+  [
+   2,
+   "Index generalis",
+   239
+  ]
+ ]
+}

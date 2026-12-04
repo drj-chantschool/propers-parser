@@ -1,0 +1,11 @@
+{
+  "file": "ocm_paged.pdf",
+  "derived_from": "ordo cantus missae.pdf (123 two-page spreads, split left/right)",
+  "rule": "spread n: left = printed 2n-2, right = printed 2n-1",
+  "removed": {
+    "printed 0": "front cover",
+    "printed 4": "CCWatershed advert in place of p4",
+    "printed 245": "back cover"
+  },
+  "pages": 243
+}

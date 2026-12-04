@@ -20,8 +20,8 @@
 | 0 Register | ✓ 2026-12-04 | `SELECT * FROM p_sources WHERE source_code='GR08'` |
 | 1 Page images | ✓ | 940 `books` rows; running heads checked against the mapping (2026-12-04) |
 | 2 Structure | partial | `gr08/toc.json`, 679 entries from the PDF outline; only level-1 pages checked against the printed Index generalis; 679 `book_toc` rows loaded; unit count (denominator) still to do |
-| 3 Index parsed | queued | 13 pages, `queues/index-pages.json`; alphabetical index of chants pp. 131*–143*; feasts 144*–149* |
-| 4 Index resolved | ✗ | |
+| 3 Index parsed | ✓ 2026-12-04 | 1,134 entries, 1,158 `chant_indices` rows (two-page entries make two rows) |
+| 4 Index resolved | queued | 995 linked deterministically; 163 in `queues/index-rows.json` |
 | 5 Epochs | ✗ | `p_jurisdiction` `EF` added; no EF epochs or calendar rows yet; reuse existing slugs where appropriate |
 | 6 Content | ✗ | |
 | 7 Questions | — | `tools/intake.py list --book GR08 --status open` |
@@ -32,6 +32,7 @@
 | Stage | Queue | Producer agent | Output | Validate | Load + verify |
 |---|---|---|---|---|---|
 | index-pages | `gr08/queues/index-pages.json` | `index-page-parser` | `gr08/index/i<page, with * written as s>.json` (e.g. `i131s.json`) | `tools/load_index.py --book GR08 <file> --dry-run` | same without `--dry-run`; re-run dry-run → all unchanged |
+| index-rows | `gr08/queues/index-rows.json` | `index-row-resolver` | `gr08/index/resolve/r<row_id>.json` | director re-checks the evidence against the page | `tools/apply_index_verdict.py <file> --commit` then `--verify` |
 
 Brief extras per stage:
 - index-pages:
@@ -48,6 +49,14 @@ Brief extras per stage:
   - Varia lines have no mode (`null`, no note needed); keep the genre word (Psalmus, Canticum,
     Litaniae) in `notes`.
   - `render_page.py` writes `*` as `s` in PNG names.
+
+- index-rows:
+  - gregobase source 1 is this edition; its pages use the same forms (`[140]`, `93*`).
+  - The index misprints some modes (e.g. ids 538, 563; see `INTAKE_LOG.md` and row `notes`).
+  - `render_page.py` writes `*` as `s` in PNG names.
+
+## Director instructions
+- 2026-12-04 (user): run hot until the 10th (a usage reset expires then): batch 15, 2-minute gap.
 
 ## Layout notes
 

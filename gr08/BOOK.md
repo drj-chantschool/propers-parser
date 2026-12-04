@@ -22,7 +22,7 @@
 | 2 Structure | partial | `gr08/toc.json`, 679 entries from the PDF outline; only level-1 pages checked against the printed Index generalis; 679 `book_toc` rows loaded; unit count (denominator) still to do |
 | 3 Index parsed | ✓ 2026-12-04 | 1,134 entries, 1,158 `chant_indices` rows (two-page entries make two rows) |
 | 4 Index resolved | queued | 995 linked deterministically; 163 in `queues/index-rows.json` |
-| 5 Epochs | ✗ | `p_jurisdiction` `EF` added; no EF epochs or calendar rows yet; reuse existing slugs where appropriate |
+| 5 Epochs | proposed, awaiting user | `gr08/epoch_map.md` (from `build_epoch_map.py`): 256 reuse, 223 new, 62 to decide |
 | 6 Content | ✗ | |
 | 7 Questions | — | `tools/intake.py list --book GR08 --status open` |
 | 8 Sweep | ✗ | |

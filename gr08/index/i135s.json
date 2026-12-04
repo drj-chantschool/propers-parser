@@ -1,0 +1,823 @@
+{
+ "book": "GR08",
+ "index_page": "135*",
+ "rows": [
+  {
+   "id": 338,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Quemadmodum",
+   "page": "445",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 339,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Qui ambulat",
+   "page": "[161]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 340,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Qui operatus est",
+   "page": "368",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 341,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Qui sedes Domine",
+   "page": "7",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 342,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Qui timetis",
+   "page": "398",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 343,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Quis sicut Dominus",
+   "page": "317",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 344,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Reliqui domum",
+   "page": "[181]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 345,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Repleta est",
+   "page": "[136]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 346,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Requiem",
+   "page": "82*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 347,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Respice Domine",
+   "page": "303",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 348,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Rogate",
+   "page": "[95]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 349,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Sacerdotes ejus",
+   "page": "[33]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 350,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Salvos fac nos",
+   "page": "354",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 351,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Salvum fac populum",
+   "page": "101",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 352,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Salvum fac servum",
+   "page": "87",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 353,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Sapientia aedificavit",
+   "page": "344",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 354,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Sapientia hujus mundi",
+   "page": "411",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 355,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Sciant gentes",
+   "page": "62",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 356,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Sederunt principes",
+   "page": "34",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 357,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Si ambulem",
+   "page": "116",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 358,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Sicut lilium",
+   "page": "[188]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 359,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Specie tua",
+   "page": "[53]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 360,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Speciosus forma",
+   "page": "42",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 361,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Suscepimus Deus",
+   "page": "378",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 362,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Tecum principium",
+   "page": "25",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 363,
+   "section_type": "graduale",
+   "mode": 4,
+   "incipit": "Tenuisti manum",
+   "page": "154",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 364,
+   "section_type": "graduale",
+   "mode": 7,
+   "incipit": "Testis mihi",
+   "page": "479",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 365,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Tibi Domine",
+   "page": "128",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 366,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Timebunt gentes",
+   "page": "56",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 367,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Timete Dominum",
+   "page": "551",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 368,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Tollite hostias",
+   "page": "140",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 369,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Tollite portas",
+   "page": "9",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 370,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Tota formosa",
+   "page": "[174]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 371,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Tribulationes cordis",
+   "page": "93",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 372,
+   "section_type": "graduale",
+   "mode": 3,
+   "incipit": "Tu es Deus",
+   "page": "65",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 373,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Unam petii... ℣. Beati",
+   "page": "[120]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 374,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Unam petii... ℣. Ut... protegar",
+   "page": "75",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 375,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Unam petii... ℣. Ut... visitem",
+   "page": "[117]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 376,
+   "section_type": "graduale",
+   "mode": 1,
+   "incipit": "Universi",
+   "page": "2",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 377,
+   "section_type": "graduale",
+   "mode": 2,
+   "incipit": "Uxor tua",
+   "page": "[111]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 378,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Venite filii",
+   "page": "286",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 379,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Viderunt omnes",
+   "page": "31",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 380,
+   "section_type": "graduale",
+   "mode": 5,
+   "incipit": "Vindica Domine",
+   "page": "454",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 381,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "A summo coelo",
+   "page": "[201]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 382,
+   "section_type": "alleluia",
+   "mode": 3,
+   "incipit": "Adducentur",
+   "page": "[46]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 382,
+   "section_type": "alleluia",
+   "mode": 3,
+   "incipit": "Adducentur",
+   "page": "[54]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 383,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Adorabo",
+   "page": "[64]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 384,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Amavit eum",
+   "page": "[35]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 385,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Angelus... apparuit",
+   "page": "[133]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 386,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Angelus... descendit",
+   "page": "207",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 387,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Ascendit Deus",
+   "page": "243",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 388,
+   "section_type": "alleluia",
+   "mode": 5,
+   "incipit": "Assumpta est",
+   "page": "518",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 389,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Audite reges",
+   "page": "[125]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 390,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Auditui meo",
+   "page": "[100]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 391,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Ave Maria",
+   "page": "[84]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 392,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Ave Rex noster",
+   "page": "[80]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 393,
+   "section_type": "alleluia",
+   "mode": 3,
+   "incipit": "Beati qui habitant",
+   "page": "[118]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 394,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Beatus homo",
+   "page": "[122]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 395,
+   "section_type": "alleluia",
+   "mode": 3,
+   "incipit": "Beatus quem elegisti",
+   "page": "459",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 396,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Beatus qui lingua",
+   "page": "[160]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 397,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Beatus vir qui suffert",
+   "page": "[38]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 398,
+   "section_type": "alleluia",
+   "mode": 5,
+   "incipit": "Beatus vir qui timet",
+   "page": "[41]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 399,
+   "section_type": "alleluia",
+   "mode": 5,
+   "incipit": "Beatus vir sanctus Martinus",
+   "page": "554",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 400,
+   "section_type": "alleluia",
+   "mode": 5,
+   "incipit": "Bene fundata est",
+   "page": "[65]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 401,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Benedic anima mea",
+   "page": "[196]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 402,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Benedicamus Patrem",
+   "page": "[68]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 403,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Benedicat vobis",
+   "page": "[113]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 404,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Benedicite Domino",
+   "page": "541",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 405,
+   "section_type": "alleluia",
+   "mode": 3,
+   "incipit": "Benedictus Dominus",
+   "page": "396",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 406,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Benedictus es",
+   "page": "261",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 406,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Benedictus es",
+   "page": "264",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 407,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Candor est",
+   "page": "507",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 408,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Cantate Domino",
+   "page": "312",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 409,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Caro mea",
+   "page": "269",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 410,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Christo confixus",
+   "page": "372",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 411,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Christus passus est",
+   "page": "418",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 412,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Christus resurgens",
+   "page": "228",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 413,
+   "section_type": "alleluia",
+   "mode": 3,
+   "incipit": "Cognoverunt",
+   "page": "223",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 414,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Concaluit cor",
+   "page": "435",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 415,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Concussum est",
+   "page": "537",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 416,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Confiteantur",
+   "page": "361",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 417,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Confitebuntur",
+   "page": "[15]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 418,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Confitemini... et invocate",
+   "page": "323",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 419,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Confitemini... quoniam",
+   "page": "199",
+   "author_origin": null,
+   "notes": "(Sabb. S.)"
+  },
+  {
+   "id": 420,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Confitemini... quoniam",
+   "page": "240",
+   "author_origin": null,
+   "notes": "(In Lit.)"
+  },
+  {
+   "id": 421,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Convertisti",
+   "page": "442",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 422,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Corona aurea",
+   "page": "[145]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 423,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Corona tribulationis",
+   "page": "[146]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 424,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Corpora sanctorum",
+   "page": "[21]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 425,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Crastina die",
+   "page": "24",
+   "author_origin": null,
+   "notes": null
+  }
+ ],
+ "context_out": "section alleluia (Versus alleluiatici) in force; last id 425; last entry complete (not cut off)",
+ "flags": [
+  "Page of 'Sicut lilium' has a broken middle digit in the scan; read as [188], which agrees with gregobase source 1 (chant 3715)",
+  "Printed italic qualifiers '(Sabb. S.)' and '(In Lit.)' on the two 'Confitemini... quoniam' lines are kept in notes",
+  "Running head reads 'Index Versuum Alleluiaticorum'; the left column is still Gradualia, the Versus alleluiatici heading is at the top of the right column"
+ ],
+ "questions": []
+}

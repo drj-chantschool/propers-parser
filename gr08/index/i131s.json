@@ -1,0 +1,668 @@
+{
+ "book": "GR08",
+ "index_page": "131*",
+ "rows": [
+  {
+   "id": 1,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Accipite",
+   "page": "253",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 2,
+   "section_type": "introitus",
+   "mode": 8,
+   "incipit": "Ad te levavi",
+   "page": "1",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 3,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Adjutor",
+   "page": "421",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 4,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Adorate Deum",
+   "page": "55",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 5,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Angelus Domini",
+   "page": "[132]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 6,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Aqua sapientiae",
+   "page": "208",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 7,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Audivit Dominus",
+   "page": "74",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 8,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Benedicite Dominum",
+   "page": "535",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 9,
+   "section_type": "introitus",
+   "mode": 8,
+   "incipit": "Benedicta sit",
+   "page": "263",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 10,
+   "section_type": "introitus",
+   "mode": 6,
+   "incipit": "Cantate Domino",
+   "page": "227",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 11,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Caritas Dei... nostris, alleluia",
+   "page": "259",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 12,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Caritas Dei... nostris per",
+   "page": "434",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 13,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Christo confixus sum",
+   "page": "415",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 14,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Cibavit eos... alleluia",
+   "page": "252",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 14,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Cibavit eos... alleluia",
+   "page": "268",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 15,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Cibavit eos",
+   "page": "[75]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 16,
+   "section_type": "introitus",
+   "mode": 5,
+   "incipit": "Circumdederunt me",
+   "page": "58",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 17,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Clamaverunt justi",
+   "page": "389",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 18,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Cognovi",
+   "page": "[60]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 19,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Confessio",
+   "page": "513",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 20,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Congregate illi",
+   "page": "[176]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 21,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Consummatus",
+   "page": "[197]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 22,
+   "section_type": "introitus",
+   "mode": 5,
+   "incipit": "Cor meum",
+   "page": "[135]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 23,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Da pacem",
+   "page": "320",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 24,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "De necessitatibus",
+   "page": "86",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 25,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "De ventre matris",
+   "page": "463",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 26,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Dedit mihi Dominus",
+   "page": "[160]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 27,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Deus dum egredereris",
+   "page": "255",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 28,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Deus in adjutorium",
+   "page": "299",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 29,
+   "section_type": "introitus",
+   "mode": 5,
+   "incipit": "Deus in loco sancto",
+   "page": "296",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 30,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Deus in nomine tuo",
+   "page": "121",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 31,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Deus Israel",
+   "page": "[111]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 32,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Deus misereatur",
+   "page": "[204]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 33,
+   "section_type": "introitus",
+   "mode": 6,
+   "incipit": "Dicit Dominus: Ego",
+   "page": "332",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 34,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Dicit Dominus Petro",
+   "page": "466",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 35,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Dicit Dominus: Sermones",
+   "page": "558",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 36,
+   "section_type": "introitus",
+   "mode": 8,
+   "incipit": "Dilectio Dei",
+   "page": "531",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 37,
+   "section_type": "introitus",
+   "mode": 8,
+   "incipit": "Dilexisti",
+   "page": "[53]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 38,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Dispersit",
+   "page": "510",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 39,
+   "section_type": "introitus",
+   "mode": 5,
+   "incipit": "Domine in tua misericordia",
+   "page": "265",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 40,
+   "section_type": "introitus",
+   "mode": 8,
+   "incipit": "Domine ne longe",
+   "page": "153",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 41,
+   "section_type": "introitus",
+   "mode": 5,
+   "incipit": "Domine refugium",
+   "page": "83",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 42,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Dominus dixit",
+   "page": "25",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 43,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Dominus fortitudo",
+   "page": "284",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 44,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Dominus illuminatio",
+   "page": "280",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 45,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Dominus secus mare",
+   "page": "336",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 46,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Dum clamarem",
+   "page": "294",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 47,
+   "section_type": "introitus",
+   "mode": 8,
+   "incipit": "Dum medium silentium",
+   "page": "41",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 48,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Dum sanctificatus",
+   "page": "124",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 49,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Ecce advenit",
+   "page": "46",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 50,
+   "section_type": "introitus",
+   "mode": 5,
+   "incipit": "Ecce Deus",
+   "page": "291",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 51,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Ecce oculi",
+   "page": "430",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 52,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Eduxit Dominus",
+   "page": "218",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 53,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Eduxit eos",
+   "page": "216",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 54,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Effusum est",
+   "page": "490",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 55,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Ego autem cum justitia",
+   "page": "102",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 56,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Ego autem in... gaudebo",
+   "page": "398",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 57,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Ego autem in... speravi",
+   "page": "112",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 58,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Ego autem sicut",
+   "page": "[1]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 59,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Ego clamavi",
+   "page": "110",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 60,
+   "section_type": "introitus",
+   "mode": 3,
+   "incipit": "Egredere",
+   "page": "[180]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 61,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Egredimini... in die",
+   "page": "[164]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 62,
+   "section_type": "introitus",
+   "mode": 6,
+   "incipit": "Egredimini... parans",
+   "page": "[142]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 63,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Erit quasi signum",
+   "page": "[200]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 64,
+   "section_type": "introitus",
+   "mode": 6,
+   "incipit": "Esto mihi",
+   "page": "65",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 65,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Etenim sederunt",
+   "page": "33",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 66,
+   "section_type": "introitus",
+   "mode": 2,
+   "incipit": "Ex ore infantium",
+   "page": "37",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 67,
+   "section_type": "introitus",
+   "mode": 5,
+   "incipit": "Exaudi Deus",
+   "page": "122",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 68,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Exaudi Domine... adjutor",
+   "page": "282",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 69,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Exaudi Domine... alleluia",
+   "page": "244",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 70,
+   "section_type": "introitus",
+   "mode": 4,
+   "incipit": "Exaudivit",
+   "page": "239",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 71,
+   "section_type": "introitus",
+   "mode": 1,
+   "incipit": "Exclamaverunt",
+   "page": "424",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 72,
+   "section_type": "introitus",
+   "mode": 7,
+   "incipit": "Exspecta Dominum",
+   "page": "135",
+   "author_origin": null,
+   "notes": null
+  }
+ ],
+ "context_out": "section introitus (Introitus) in force; last id 72; last entry complete (not cut off)",
+ "flags": [
+  "id 39 'Domine in tua misericordia' (right column, p. 265): final 'a' is broken/faint in the scan; read as 'misericordia'"
+ ],
+ "questions": []
+}

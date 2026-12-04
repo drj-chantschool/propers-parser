@@ -12,13 +12,15 @@
   "strict_lanes": true
  },
  "state": {
-  "batch_id": 0,
+  "batch_id": 1,
   "batch_open": false,
-  "batch_started": null,
-  "batch_finished": null,
-  "next_due": null,
+  "batch_started": "2026-12-04T11:02:25",
+  "batch_finished": "2026-12-04T11:03:05",
+  "next_due": "2026-12-04T11:23:05",
   "limit_hits": 0,
-  "batch_units": []
+  "batch_units": [
+   "131*"
+  ]
  },
  "lanes": {
   "index": [
@@ -40,7 +42,16 @@
  "units": {
   "131*": {
    "lane": "index",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 1,
+   "claimed_at": "2026-12-04T11:02:25",
+   "finished_at": "2026-12-04T11:03:05",
+   "summary": {
+    "dry_run": true,
+    "insert": 0,
+    "update": 0,
+    "unchanged": 73
+   }
   },
   "132*": {
    "lane": "index",

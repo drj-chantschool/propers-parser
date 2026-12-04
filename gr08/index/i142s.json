@@ -1,0 +1,837 @@
+{
+ "book": "GR08",
+ "index_page": "142*",
+ "rows": [
+  {
+   "id": 957,
+   "section_type": "communio",
+   "mode": 2,
+   "incipit": "Jerusalem surge",
+   "page": "6",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 958,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Joseph autem",
+   "page": "[148]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 959,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Joseph fili David",
+   "page": "392",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 960,
+   "section_type": "communio",
+   "mode": 3,
+   "incipit": "Justorum animae",
+   "page": "444",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 961,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Justus Dominus",
+   "page": "101",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 962,
+   "section_type": "communio",
+   "mode": 2,
+   "incipit": "Laetabimur",
+   "page": "123",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 963,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Laetabitur justus",
+   "page": "[16]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 964,
+   "section_type": "communio",
+   "mode": 2,
+   "incipit": "Laetare",
+   "page": "[146]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 965,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Laudate Dominum",
+   "page": "[208]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 966,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Lavabo",
+   "page": "139",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 967,
+   "section_type": "communio",
+   "mode": 6,
+   "incipit": "Lutum fecit",
+   "page": "125",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 968,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Lux aeterna",
+   "page": "88*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 969,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Magna est",
+   "page": "[2]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 970,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Manducaverunt",
+   "page": "68",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 971,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Memento verbi tui",
+   "page": "326",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 972,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Mense septimo",
+   "page": "319",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 973,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Mirabantur omnes",
+   "page": "57",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 974,
+   "section_type": "communio",
+   "mode": 6,
+   "incipit": "Mitte manum",
+   "page": "352",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 975,
+   "section_type": "communio",
+   "mode": 6,
+   "incipit": "Mitte manum... alleluia",
+   "page": "222",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 976,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Modicum",
+   "page": "227",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 977,
+   "section_type": "communio",
+   "mode": 2,
+   "incipit": "Multitudo",
+   "page": "365",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 978,
+   "section_type": "communio",
+   "mode": 2,
+   "incipit": "Narrabo omnia",
+   "page": "100",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 979,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Nemo te condemnavit",
+   "page": "117",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 980,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Ne tradideris me",
+   "page": "142",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 981,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Non vos relinquam",
+   "page": "258",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 982,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Notas mihi fecisti",
+   "page": "113",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 983,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Omnes gentes",
+   "page": "357",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 984,
+   "section_type": "communio",
+   "mode": 2,
+   "incipit": "Omnes qui",
+   "page": "220",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 985,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Oportet te fili",
+   "page": "104",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 986,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Optimam partem",
+   "page": "519",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 987,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Pacem meam",
+   "page": "256",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 988,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Pacem relinquo",
+   "page": "[104]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 989,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Panem coeli",
+   "page": "460",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 990,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Panem de coelo",
+   "page": "305",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 991,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Panis quem ego",
+   "page": "311",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 992,
+   "section_type": "communio",
+   "mode": 6,
+   "incipit": "Pascha nostrum",
+   "page": "205",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 993,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Passer invenit",
+   "page": "107",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 994,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Pater cum essem",
+   "page": "246",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 995,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Pater si non potest",
+   "page": "159",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 996,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Per signum crucis",
+   "page": "428",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 997,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Petite",
+   "page": "[100]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 998,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Petite... alleluia",
+   "page": "241",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 999,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Populus acquisitionis",
+   "page": "215",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1000,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Posuerunt",
+   "page": "454",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1001,
+   "section_type": "communio",
+   "mode": 6,
+   "incipit": "Posuisti Domine",
+   "page": "[8]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1002,
+   "section_type": "communio",
+   "mode": 2,
+   "incipit": "Potum meum",
+   "page": "168",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1003,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Primum quaerite",
+   "page": "308",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1004,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Principes",
+   "page": "[60]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1005,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Psallite Domino",
+   "page": "244",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1006,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Quae est ista",
+   "page": "345",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1007,
+   "section_type": "communio",
+   "mode": 3,
+   "incipit": "Quam magna",
+   "page": "446",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1008,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Quam pulchri",
+   "page": "[173]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1009,
+   "section_type": "communio",
+   "mode": 3,
+   "incipit": "Qui biberit",
+   "page": "115",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1010,
+   "section_type": "communio",
+   "mode": 6,
+   "incipit": "Qui manducat",
+   "page": "293",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1011,
+   "section_type": "communio",
+   "mode": 6,
+   "incipit": "Qui me dignatus est",
+   "page": "382",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1012,
+   "section_type": "communio",
+   "mode": 3,
+   "incipit": "Qui meditabitur",
+   "page": "74",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1013,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Qui mihi ministrat",
+   "page": "[13]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1014,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Qui vicerit",
+   "page": "450",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1015,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Qui vult venire",
+   "page": "[11]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1016,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Quicumque fecerit",
+   "page": "390",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1017,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Quinque prudentes",
+   "page": "[57]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1018,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Quis dabit",
+   "page": "110",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1019,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Quod dico vobis",
+   "page": "[28]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1020,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Quotiescumque",
+   "page": "274",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1021,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Redime me",
+   "page": "136",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1022,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Regina mundi",
+   "page": "488",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1023,
+   "section_type": "communio",
+   "mode": 3,
+   "incipit": "Religio munda",
+   "page": "492",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1024,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Reposita est",
+   "page": "413",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1025,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Responsum",
+   "page": "380",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1026,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Revelabitur",
+   "page": "24",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1027,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Sacerdos magnus",
+   "page": "505",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1028,
+   "section_type": "communio",
+   "mode": 3,
+   "incipit": "Scapulis suis",
+   "page": "81",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1029,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Semel juravi",
+   "page": "[5]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1030,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Servite Domino",
+   "page": "76",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1031,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Si consurrexistis",
+   "page": "210",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1032,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Signa eos",
+   "page": "510",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1033,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Simile est",
+   "page": "[59]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1034,
+   "section_type": "communio",
+   "mode": 6,
+   "incipit": "Simon Joannis",
+   "page": "467",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1035,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Sinite parvulos",
+   "page": "524",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1036,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Spiritus qui",
+   "page": "254",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1037,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Spiritus Sanctus",
+   "page": "253",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1038,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Spiritus ubi",
+   "page": "262",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1039,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Sub umbra illius",
+   "page": "[171]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1040,
+   "section_type": "communio",
+   "mode": 6,
+   "incipit": "Surrexit Dominus",
+   "page": "208",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1041,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Tanto tempore",
+   "page": "425",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1042,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Tolle puerum",
+   "page": "43",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1043,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Tollite hostias",
+   "page": "322",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1044,
+   "section_type": "communio",
+   "mode": 3,
+   "incipit": "Tu Domine servabis",
+   "page": "103",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1045,
+   "section_type": "communio",
+   "mode": 6,
+   "incipit": "Tu es Petrus",
+   "page": "362",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1045,
+   "section_type": "communio",
+   "mode": 6,
+   "incipit": "Tu es Petrus",
+   "page": "470",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1046,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Tu mandasti",
+   "page": "324",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1047,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Tu puer",
+   "page": "465",
+   "author_origin": null,
+   "notes": null
+  }
+ ],
+ "context_out": "section communio (Communiones) in force; last entry complete (Tu puer)",
+ "flags": [],
+ "questions": []
+}

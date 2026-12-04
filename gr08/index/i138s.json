@@ -1,0 +1,774 @@
+{
+ "book": "GR08",
+ "index_page": "138*",
+ "rows": [
+  {
+   "id": 606,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Venite exsultemus",
+   "page": "307",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 607,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Verba mea",
+   "page": "267",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 608,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Verbo Domini",
+   "page": "255",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 609,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Vere tu es",
+   "page": "[121]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 610,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Verumtamen",
+   "page": "410",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 611,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Videbitis",
+   "page": "449",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 612,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Video coelos",
+   "page": "34",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 613,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Vidimus stellam",
+   "page": "47",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 614,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Virga Jesse",
+   "page": "[86]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 615,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Vita nostra",
+   "page": "[123]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 616,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Vos estis",
+   "page": "483",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 617,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Vox turturis",
+   "page": "[131]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 618,
+   "section_type": "sequentia",
+   "mode": 1,
+   "incipit": "Dies irae",
+   "page": "83*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 619,
+   "section_type": "sequentia",
+   "mode": 7,
+   "incipit": "Lauda Sion",
+   "page": "270",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 620,
+   "section_type": "sequentia",
+   "mode": 2,
+   "incipit": "Stabat Mater",
+   "page": "404",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 621,
+   "section_type": "sequentia",
+   "mode": 1,
+   "incipit": "Veni Sancte Spiritus",
+   "page": "249",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 622,
+   "section_type": "sequentia",
+   "mode": 1,
+   "incipit": "Victimae paschali",
+   "page": "204",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 623,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Ab ortu solis",
+   "page": "[75]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 624,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Absolve",
+   "page": "82*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 625,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Ad te levavi",
+   "page": "105",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 626,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Adjuva nos",
+   "page": "[102]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 627,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Adoramus te",
+   "page": "[77]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 628,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Angelis suis",
+   "page": "[110]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 629,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Angelus Domini",
+   "page": "[133]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 630,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Annuntiate",
+   "page": "[206]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 631,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Attende coelum",
+   "page": "193",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 632,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Audi filia",
+   "page": "[55]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 633,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Ave Maria",
+   "page": "[149]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 634,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Beatus vir",
+   "page": "[7]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 635,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Benedicite Dominum",
+   "page": "[70]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 636,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Cantemus Domino",
+   "page": "192",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 637,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Christo igitur",
+   "page": "418",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 638,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Commovisti",
+   "page": "63",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 639,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Confitemini",
+   "page": "94",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 640,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "De necessitatibus",
+   "page": "85",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 641,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "De profundis",
+   "page": "59",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 642,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Desiderium",
+   "page": "[4]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 643,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Deus Deus meus",
+   "page": "155",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 644,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Domine audivi",
+   "page": "177",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 645,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Domine Deus",
+   "page": "355",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 646,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Domine exaudi",
+   "page": "165",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 647,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Domine non secundum",
+   "page": "72",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 648,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Ecce sic benedicetur",
+   "page": "[112]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 649,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Effuderunt",
+   "page": "38",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 650,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Ego autem cum",
+   "page": "502",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 651,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Ego autem sum vermis",
+   "page": "441",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 652,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Ego diligentes",
+   "page": "[175]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 653,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Emitte Spiritum",
+   "page": "[73]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 654,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Eripe me",
+   "page": "178",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 655,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Exaudi me",
+   "page": "[136]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 656,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Exspectabam",
+   "page": "[125]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 657,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Fortitudo mea",
+   "page": "399",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 658,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Fundamenta ejus",
+   "page": "348",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 659,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Gaude Maria",
+   "page": "[84]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 660,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Gratificavit nos",
+   "page": "474",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 661,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Hostiam",
+   "page": "[121]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 662,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Induit eum",
+   "page": "[144]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 663,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Jubilate Domino",
+   "page": "66",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 664,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Laudate... omnes gentes",
+   "page": "91",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 664,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Laudate... omnes gentes",
+   "page": "199",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 665,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Laudate... omnes Angeli",
+   "page": "[195]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 666,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Magnificat",
+   "page": "[169]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 667,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Manum suam",
+   "page": "[184]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 668,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Meum est consilium",
+   "page": "[185]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 669,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Miserere mei",
+   "page": "[107]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 670,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Nolite",
+   "page": "[155]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 671,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Non judicavi",
+   "page": "412",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 672,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Notus in Judaea",
+   "page": "[96]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 673,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Nunc dimittis",
+   "page": "379",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 674,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Persequar",
+   "page": "395",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 675,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Qui confidunt",
+   "page": "119",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 676,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Qui gloriatur",
+   "page": "480",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 677,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Qui habitat",
+   "page": "77",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 678,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Qui regis Israel",
+   "page": "18",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 679,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Qui seminant",
+   "page": "[21]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 680,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Saepe expugnaverunt",
+   "page": "131",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 681,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Sicut cervus",
+   "page": "195",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 682,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Si quis putat",
+   "page": "[162]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 683,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Stabat sancta Maria",
+   "page": "403",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 684,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Super me confirmatus",
+   "page": "[140]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 685,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Surge Domine",
+   "page": "[93]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 686,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Te Deum Patrem",
+   "page": "[67]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 687,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Tu es Petrus",
+   "page": "360",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 688,
+   "section_type": "tractus",
+   "mode": 2,
+   "incipit": "Tu es vas",
+   "page": "369",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 689,
+   "section_type": "tractus",
+   "mode": 8,
+   "incipit": "Tu gloria Jerusalem",
+   "page": "[130]",
+   "author_origin": null,
+   "notes": null
+  }
+ ],
+ "context_out": "section tractus (Tractus) in force; last entry complete (Tu gloria Jerusalem)",
+ "flags": [],
+ "questions": []
+}

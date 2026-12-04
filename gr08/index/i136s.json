@@ -1,0 +1,866 @@
+{
+ "book": "GR08",
+ "index_page": "136*",
+ "rows": [
+  {
+   "id": 426,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "De excelso",
+   "page": "435",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 427,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "De profundis",
+   "page": "334",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 428,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "De quacumque",
+   "page": "422",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 429,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Declinabo",
+   "page": "448",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 430,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Dedisti mihi",
+   "page": "396",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 431,
+   "section_type": "alleluia",
+   "mode": 3,
+   "incipit": "Defecit caro",
+   "page": "445",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 432,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Deus autem",
+   "page": "[192]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 433,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Deus judex justus",
+   "page": "279",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 434,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Deus qui sedes",
+   "page": "281",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 435,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Deus virtutum",
+   "page": "[103]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 436,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Dextera Dei",
+   "page": "228",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 437,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Dicite in gentibus",
+   "page": "217",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 437,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Dicite in gentibus",
+   "page": "427",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 438,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Dies sanctificatus",
+   "page": "31",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 439,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Diffusa est",
+   "page": "350",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 440,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Dignus es Domine",
+   "page": "475",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 441,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Dilexit Andream",
+   "page": "339",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 442,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Discite a me",
+   "page": "439",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 443,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Dispersit",
+   "page": "491",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 444,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Domine Deus meus... clamavi",
+   "page": "442",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 445,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Domine Deus meus... in te",
+   "page": "276",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 446,
+   "section_type": "alleluia",
+   "mode": 3,
+   "incipit": "Domine Deus salutis",
+   "page": "300",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 447,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Domine exaudi",
+   "page": "315",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 448,
+   "section_type": "alleluia",
+   "mode": 6,
+   "incipit": "Domine in virtute",
+   "page": "283",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 449,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Domine refugium",
+   "page": "304",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 450,
+   "section_type": "alleluia",
+   "mode": 6,
+   "incipit": "Dominus dabit",
+   "page": "[173]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 451,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Dominus dixit",
+   "page": "26",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 452,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Dominus in Sina",
+   "page": "243",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 453,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Dominus regnavit, decorem",
+   "page": "29",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 454,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Dominus regnavit, exsultet",
+   "page": "56",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 455,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Dominus salvavit",
+   "page": "395",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 456,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Dulce lignum",
+   "page": "427",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 457,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Dum complerentur",
+   "page": "260",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 458,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Ecce concipiet",
+   "page": "[119]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 459,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Ecce quam bonum",
+   "page": "503",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 460,
+   "section_type": "alleluia",
+   "mode": 6,
+   "incipit": "Ecce Virgo",
+   "page": "[187]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 461,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Ego autem cantabo",
+   "page": "400",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 462,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Ego autem sum",
+   "page": "[140]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 463,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Ego dilecto",
+   "page": "[170]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 464,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Ego sum pastor",
+   "page": "41",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 464,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Ego sum pastor",
+   "page": "224",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 465,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Ego vos elegi",
+   "page": "452",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 466,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Emitte Spiritum",
+   "page": "249",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 467,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Eripe me",
+   "page": "293",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 468,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Erit autem sanguis",
+   "page": "475",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 469,
+   "section_type": "alleluia",
+   "mode": 5,
+   "incipit": "Exaltabo te",
+   "page": "356",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 470,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Exaudi orationem",
+   "page": "[154]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 471,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Excita Domine",
+   "page": "8",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 472,
+   "section_type": "alleluia",
+   "mode": 5,
+   "incipit": "Exite de medio",
+   "page": "[185]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 473,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Exivi a Patre",
+   "page": "230",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 474,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Exsultabo",
+   "page": "[99]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 475,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Exsultate Deo",
+   "page": "298",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 476,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Fac nos innocuam",
+   "page": "422",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 477,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Felix es sacra",
+   "page": "478",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 478,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Flores apparuerunt",
+   "page": "[131]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 479,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Franciscus",
+   "page": "531",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 480,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Fulgebunt justi",
+   "page": "509",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 481,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Gaudete justi",
+   "page": "352",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 482,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Gressus meos",
+   "page": "[109]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 483,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Haec dies quam fecit",
+   "page": "219",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 484,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "Haec est vera... quae vicit",
+   "page": "431",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 485,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Haec est virgo",
+   "page": "[51]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 486,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Hic est discipulus",
+   "page": "36",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 487,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Hic est sacerdos",
+   "page": "[7]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 487,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Hic est sacerdos",
+   "page": "[31]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 488,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "In conspectu... adorabo",
+   "page": "[194]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 489,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "In conspectu... Domine Deus",
+   "page": "[70]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 490,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "In Deo speravit",
+   "page": "[108]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 491,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "In die resurrectionis",
+   "page": "221",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 492,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "In exitu Israel",
+   "page": "328",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 493,
+   "section_type": "alleluia",
+   "mode": 8,
+   "incipit": "In multitudine",
+   "page": "[179]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 494,
+   "section_type": "alleluia",
+   "mode": 3,
+   "incipit": "In te Domine",
+   "page": "285",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 495,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Initio cognovi",
+   "page": "[199]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 496,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Intraverunt aquae",
+   "page": "[141]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 497,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Introibo in domum",
+   "page": "[181]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 498,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Inveni David",
+   "page": "44",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 499,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Ipse est directus",
+   "page": "501",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 500,
+   "section_type": "alleluia",
+   "mode": 3,
+   "incipit": "Jubilate Deo",
+   "page": "50",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 501,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Jubilate Deo... introite",
+   "page": "[205]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 502,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Juravit Dominus",
+   "page": "[33]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 503,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Justi epulentur",
+   "page": "[25]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 504,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Justorum animae",
+   "page": "496",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 505,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Justus germinabit",
+   "page": "[36]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 506,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Justus ut palma",
+   "page": "[43]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 507,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Laetamini",
+   "page": "449",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 508,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Laetatus sum",
+   "page": "5",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 509,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Lauda Jerusalem",
+   "page": "[96]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 510,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Laudate Deum",
+   "page": "43",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 511,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Laudate pueri",
+   "page": "38",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 511,
+   "section_type": "alleluia",
+   "mode": 4,
+   "incipit": "Laudate pueri",
+   "page": "219",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 512,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Laudem Domini",
+   "page": "355",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 513,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Levita Laurentius",
+   "page": "514",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 514,
+   "section_type": "alleluia",
+   "mode": 7,
+   "incipit": "Lingua pravorum",
+   "page": "[161]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 515,
+   "section_type": "alleluia",
+   "mode": 1,
+   "incipit": "Loquebantur",
+   "page": "252",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 516,
+   "section_type": "alleluia",
+   "mode": 2,
+   "incipit": "Loquebar",
+   "page": "381",
+   "author_origin": null,
+   "notes": null
+  }
+ ],
+ "context_out": "section alleluia (Versus alleluiatici) in force; last id 516; last entry complete (not cut off)",
+ "flags": [
+  "Final letter of 'Fac nos innocuam' is broken in the scan; read as m"
+ ],
+ "questions": []
+}

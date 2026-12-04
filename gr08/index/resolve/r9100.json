@@ -1,0 +1,9 @@
+{"row_id": 9100, "verdict": "link",
+ "chant_uuid": "gregobase:3463",
+ "evidence": "page [75], Missa de Ss. Eucharistiae Sacramento: Intr. II 'Cibavit eos * ex adipe frumenti: et de petra, melle saturavit eos.' Ps. Exsultate Deo, with no alleluias; gabc (f3) c efe f fhf efe ... and psalm match the engraving; introit mode 2, Vatican, tied to source 1 p[75] (chant_group_id 62). Gregobase titles it 'Cibavit sine Alleluia'.",
+ "rejected": [{"chant_uuid": "gregobase:62", "why": "same text and melody, Solesmes edition; the Vatican 3463 is tied to this book page"},
+  {"chant_uuid": "gregobase:1597", "why": "Vatican paschal form with alleluias, tied to pp. 252 and 268"},
+  {"chant_uuid": "gregobase:715", "why": "Solesmes form with alleluias"},
+  {"chant_uuid": "gregobase:15540", "why": "Nivers edition, different melody, with alleluias"}],
+ "index_fix": null,
+ "question": null}

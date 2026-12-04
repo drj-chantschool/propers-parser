@@ -1,0 +1,10 @@
+{"row_id": 9201, "verdict": "link", "chant_uuid": "gregobase:1284",
+ "evidence": "GR08 p313, Dominica XVII post Pentecosten, Intr. I 'Justus es * Domine, et rectum judicium tuum:' continuing on p314 'fac cum servo tuo secundum misericordiam tuam.' Ps. Beati immaculati. gregobase:1284 (Solesmes, in, mode 1, chant_group 1284) matches text, asterisk position, opening (flat; d h!i h h, Domine h gf f), the 'tuum' h-quilisma cadence and the final cadence on p314. No gregobase source-1 tie on pp312-314; 1284 is cited in sources 2 and 3, preferred over other editions.",
+ "rejected": [
+  {"chant_uuid": "gregobase:10605", "why": "Same melody in chant_group 1284, other edition (source 4); asterisk after 'Domine' unlike this page; not the preferred edition"},
+  {"chant_uuid": "gregobase:4284", "why": "Dominican version (chant_group 1284); differs at 'secundum' and in the final cadence"},
+  {"chant_uuid": "gregobase:13570", "why": "English adaptation (Palmer & Burgess)"},
+  {"chant_uuid": "gregobase:10784", "why": "Verona antiphon 'Iustus es', not the introit"}
+ ],
+ "index_fix": null,
+ "question": null}

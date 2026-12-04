@@ -1,0 +1,12 @@
+{"row_id": 9154,
+ "verdict": "link",
+ "chant_uuid": "gregobase:1689",
+ "evidence": "page 244, Dominica infra Octavam Ascensionis, Intr. I: 'Exaudi, Domine, vocem meam, qua clamavi ad te, alleluia: tibi dixit cor meum...'. gregobase:1689 (Vatican, mode 1, in, source 1 p244, chant_group 990) matches the text; opening (c2 exdde cf f | ghg/hi h h) and the closing 'alleluia' (fg e!fg/hf/gvFE d!ewfef ed) agree with the engraving. Index '... alleluia' marks the incipit's alleluia, distinguishing it from the other Exaudi Domine introit (mode 4, adjutor).",
+ "rejected": [
+  {"chant_uuid": "gregobase:990", "why": "same chant in the Solesmes edition; the Vatican 1689 is tied to this book's page"},
+  {"chant_uuid": "gregobase:4295", "why": "Dominican version"},
+  {"chant_uuid": "gregobase:16244", "why": "Triplex edition, not this book's"},
+  {"chant_uuid": "gregobase:1509", "why": "different chant: 'Exaudi Domine... adjutor', mode 4"}
+ ],
+ "index_fix": null,
+ "question": null}

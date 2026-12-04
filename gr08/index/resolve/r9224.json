@@ -1,0 +1,11 @@
+{"row_id": 9224, "verdict": "link", "chant_uuid": "gregobase:335",
+ "evidence": "page 311: Dominica XVI post Pentecosten, Intr. VIII 'Miserere mihi * Domine, quoniam ad te clamavi tota die' (ends p312 'omnibus invocantibus te', Ps. Inclina). gregobase:335 (Solesmes, mode 8, in; chant_group_id 335): c3 opening e hh f_e fd e f / hhi h h and cadence 'tota die' d!f'h hhhvFE efe e match the engraving. No GR08 (source 1) or Vatican-version row of this chant was found, so the Solesmes edition is the closest.",
+ "rejected": [
+  {"chant_uuid": "gregobase:5620", "why": "same chant in the Dominican version (group 335); Solesmes preferred"},
+  {"chant_uuid": "gregobase:16259", "why": "same chant, Triplex edition with added neumes (group 335); Solesmes preferred"},
+  {"chant_uuid": "gregobase:13992", "why": "English adaptation (Palmer & Burgess)"},
+  {"chant_uuid": "gregobase:138", "why": "'... conculcavit' introit, mode 3, different text"},
+  {"chant_uuid": "gregobase:267", "why": "'... tribulor' introit, mode 5, different text"}
+ ],
+ "index_fix": null,
+ "question": null}

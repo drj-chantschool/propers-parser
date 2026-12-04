@@ -1,0 +1,8 @@
+{"row_id": 9108, "verdict": "link",
+ "chant_uuid": "gregobase:172",
+ "evidence": "page 320 (Dominica XVIII post Pentecosten): Intr. I 'Da pacem, * Dómine, sustinéntibus te ... et plebis tuae Israel', Ps. Laetátus sum. gregobase:172 (Solesmes, in, mode 1, chant_group_id 172) has the same text and psalm; opening (c4) DA(ixdh'!iv) pa(ixhi)cem(h') Dó(hjjh)mi(ixihig)ne(hg..) and final cadence Is(fgF'D)ra(d!ewf_d)el(d.) agree with the engraving. 172 adds a T.P. double alleluia and rhythmic signs not printed here. No gregobase source 1 row on pages 319-321.",
+ "rejected": [{"chant_uuid": "gregobase:4275", "why": "Dominican version of the same chant (group 172); not the closest edition"},
+  {"chant_uuid": "gregobase:13928", "why": "English text (Palmer & Burgess)"},
+  {"chant_uuid": "gregobase:5603", "why": "antiphon 'Da pacem Domine in diebus nostris', different text and office-part"}],
+ "index_fix": null,
+ "question": null}

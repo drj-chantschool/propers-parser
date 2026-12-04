@@ -1,0 +1,26 @@
+{
+ "row_id": 9219,
+ "verdict": "link",
+ "chant_uuid": "gregobase:3702",
+ "evidence": "p530 (17 Sept., Stigmata of S. Francis) Intr. II prints 'Mihi autem * absit gloriari, nisi in cruce Domini nostri Jesu Christi ... et ego mundo. Ps. Voce mea', not 'adhaerere'. gabc 3702 (Vatican, source 1 p530, mode 2, in): f3 e f f hh / ihi ihif opening, same text, final mundo cadence and Ps. Voce mea agree with the engraving. chant_group_id 849. Index p132* itself does print 'Mihi autem adhaerere ... 530', so this is a misprint in the book, not a parsing error. pp529 and 531 carry no other candidate. | director: printed index value kept, misprint recorded in row notes.",
+ "rejected": [
+  {
+   "chant_uuid": "gregobase:849",
+   "why": "same chant and Ps. Voce, Solesmes edition; 3702 is the edition tied to this book's p530"
+  },
+  {
+   "chant_uuid": "gregobase:3368",
+   "why": "Mihi autem absit with Ps. Memento (index p371 row 9218), not Ps. Voce"
+  },
+  {
+   "chant_uuid": "gregobase:1064",
+   "why": "Mihi autem absit with Ps. Virga tua"
+  },
+  {
+   "chant_uuid": "gregobase:102",
+   "why": "the only 'Mihi autem adhaerere' found: offertory, mode 3, different text and melody"
+  }
+ ],
+ "index_fix": null,
+ "question": null
+}

@@ -1,0 +1,6 @@
+{"row_id": 9190, "verdict": "link", "chant_uuid": "gregobase:1165",
+ "evidence": "p308 (Dominica XV post Pentecosten) Intr. I 'Inclina, * Domine, aurem tuam ad me, et exaudi me: salvum fac servum tuum, Deus meus', continuing p309 'sperantem in te ... tota die. Ps. Laetifica'. gregobase:1165 (Solesmes, mode 1, in, group 1165, duplicateof null) matches text and neumes: IN(cd) cli(ixdh!iv) Do(hjjh); salvum df!gh; Deus meus with quilisma; cadence 'tota die' d fff / dv c ecd / ded d. 1165 is not tied to gregobase source 1 (its sources are 2 and 3); no source-1 chant is listed on p307-309.",
+ "rejected": [{"chant_uuid": "gregobase:4285", "why": "Dominican version, same group 1165; extra full bar after 'Inclina' and 'meus' lacks the quilisma printed on p308"},
+  {"chant_uuid": "gregobase:13923", "why": "English adaptation (Palmer & Burgess, 'Bow down')"}],
+ "index_fix": null,
+ "question": null}

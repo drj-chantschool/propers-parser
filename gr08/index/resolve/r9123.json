@@ -1,0 +1,10 @@
+{"row_id": 9123, "verdict": "link",
+ "chant_uuid": "gregobase:544",
+ "evidence": "page 510, '9. In Vigilia S. Laurentii Martyris', Intr. III: 'Dispersit, * dedit pauperibus: justitia ejus manet in saeculum saeculi: cornu ejus exaltabitur in gloria.' gregobase:544 (Solesmes, in, mode 3, chant_group 544) has the same text; opening g gjHG j j, 'pauperibus' cadence, 'justitia' ef-gvFE-fgh and final 'gloria' neumes match the engraving. No source-1 entry for this introit at pages 509-511 (only the mode 2 gradual Dispersit, id 3526, p511), so the closest edition is used; 544 is in gregobase source 2 (Solesmes GR 1961) p576 and source 3 p1607.",
+ "rejected": [{"chant_uuid": "gregobase:11280", "why": "same melody, but duplicateof 544 and no version stated"},
+  {"chant_uuid": "gregobase:6304", "why": "Dominican version, different neumes in places (justitia, ejus, final cadences)"},
+  {"chant_uuid": "gregobase:2419", "why": "mode 8 antiphon, different melody and office-part"},
+  {"chant_uuid": "gregobase:13177", "why": "mode 8 antiphon, different melody and office-part"},
+  {"chant_uuid": "gregobase:3526", "why": "mode 2 gradual, not the introit"}],
+ "index_fix": null,
+ "question": null}

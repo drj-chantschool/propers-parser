@@ -1,0 +1,5 @@
+{"row_id": 9160, "verdict": "link", "chant_uuid": "gregobase:1323",
+ "evidence": "page 316: 'Feria IV. Quatuor Temp. Septembris', Intr. VI, 'Exsultate Deo * adjutori nostro: jubilate Deo Jacob', continuing to p317 (Ps. Testimonium in Joseph). gregobase:1323 (Solesmes 1961, source 2 p368, mode 6, office-part in, chant_group_id 1323) has the same text, and its c2 opening d dbc dc/fffg f / fg f and the cadences on 'nostro' and 'Jacob' agree with the engraving. No candidate is tied to source 1 on pp315-317. GRADUALE row 4155 already links 1323.",
+ "rejected": [{"chant_uuid": "gregobase:6539", "why": "Dominican version (duplicateof 1323); the Solesmes edition is preferred"}],
+ "index_fix": null,
+ "question": null}

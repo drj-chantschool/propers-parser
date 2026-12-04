@@ -1,0 +1,7 @@
+{"row_id": 9089, "verdict": "link", "chant_uuid": "gregobase:69",
+ "evidence": "Page [132], '17. Fugae D. N. J. C. in Aegyptum', Intr. III: 'Angelus Domini * apparuit in somnis Joseph, dicens: Surge ... et fuge in Aegyptum. Ps. Ecce elongavi fugiens'. gregobase:69 (mode 3, in, Solesmes, chant_group_id 69, not a duplicate) has the same text and psalm verse; opening c3 eh h h gh h h, appa(hhh) ru(fe) it(e) and the Aegyptum cadence (dfEDevDC c) match the engraving, apart from Solesmes rhythmic signs. No source-1 chant for it on [131]-[133]; its only source row is GR 1961 p. 7**.",
+ "rejected": [{"chant_uuid": "gregobase:17594", "why": "antiphon (Sandhofe), not the introit"},
+  {"chant_uuid": "gregobase:15277", "why": "Simplex introit, mode 1, different text (nuntiavit Mariae)"},
+  {"chant_uuid": "gregobase:19134", "why": "responsory, not the introit"}],
+ "index_fix": null,
+ "question": null}

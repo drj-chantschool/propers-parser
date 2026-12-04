@@ -53,6 +53,8 @@ Brief extras per stage:
 - index-rows:
   - gregobase source 1 is this edition; its pages use the same forms (`[140]`, `93*`).
   - The index misprints some modes (e.g. ids 538, 563; see `INTAKE_LOG.md` and row `notes`).
+  - Index misprint (mode or incipit): keep the printed value; verdict `link`/`unmatched` (not
+    `index_error`), and record the misprint in the row's `notes` via the index page JSON.
   - `render_page.py` writes `*` as `s` in PNG names.
 
 ## Director instructions

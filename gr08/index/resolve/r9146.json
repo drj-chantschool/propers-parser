@@ -1,0 +1,26 @@
+{
+ "row_id": 9146,
+ "verdict": "unmatched",
+ "chant_uuid": null,
+ "evidence": "page [164]-[165]: Intr. VI (not II) 'Egredimini, * et videte, filiae Sion, regem Salomonem in diademate, quo coronavit eum mater sua in die desponsationis ejus, et in die laetitiae cordis ejus. T.P. Alleluia' (Ss. Cordis Jesu, pro Dioecesi Venetiarum); page number and incipit are right. Printed index p131* itself reads '2 Egredimini... in die [164]' and '6 Egredimini... parans [142]', while [142] prints Intr. II: the two modes are swapped in the book's index (not a parser error). No gregobase chant found with this text: unmatched. | director: printed index value kept, misprint recorded in row notes.",
+ "rejected": [
+  {
+   "chant_uuid": "gregobase:3499",
+   "why": "Vatican mode 2 introit on [142] ('...mater sua, parans crucem Salvatori suo'); different ending and melody; belongs to row 9147"
+  },
+  {
+   "chant_uuid": "gregobase:1283",
+   "why": "Solesmes version of the same [142] mode 2 introit"
+  },
+  {
+   "chant_uuid": "gregobase:17775",
+   "why": "closest: mode 6 'Egredimini' for S. Rita, apparently the same melody type, but different words (Ritam ... coronavit eam Christus); text substitution, not this chant"
+  },
+  {
+   "chant_uuid": "gregobase:3279",
+   "why": "Franciscan 1951 mode 2, different text (Reginam vestram)"
+  }
+ ],
+ "index_fix": null,
+ "question": null
+}

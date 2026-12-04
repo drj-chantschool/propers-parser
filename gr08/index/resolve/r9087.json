@@ -1,0 +1,7 @@
+{"row_id": 9087, "verdict": "link",
+ "chant_uuid": "gregobase:385",
+ "evidence": "page 421 (In Festo Patrocinii S. Joseph), Intr. VII 'Adjutor * et protector noster est Dominus ... speravimus, alleluia, alleluia', Ps. 'Qui regis Israel' ending 'Joseph' on p422. gregobase:385 (Adjutor et protector, in, mode 7, Solesmes) has the same text, psalm and doxology; its opening and the 'nostrum' and 'alleluia' cadences agree with the engraving by visual comparison. Solesmes adds rhythmic signs, marks the alleluias 'T.P.' and uses its own clef notation in gabc; no Vatican-version transcription of this introit exists in gregobase and none is tied to source 1 at p420-422. chants row present, group 385, duplicateof null.",
+ "rejected": [{"chant_uuid": "gregobase:5757", "why": "Dominican melody, mode 3"},
+              {"chant_uuid": "gregobase:13843", "why": "English-text adaptation (Palmer & Burgess), not the Latin chant"}],
+ "index_fix": null,
+ "question": null}

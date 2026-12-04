@@ -1,0 +1,22 @@
+{
+ "row_id": 9147,
+ "verdict": "link",
+ "chant_uuid": "gregobase:3499",
+ "evidence": "page [142] foot: 'Intr. II. EGREDIMINI * et vidéte, fíliae Sion', Ss. Spineae Coronae; [143] continues '...mater sua, parans crucem Salvatóri suo' (Ps. Glória et honóre). gregobase:3499 (Vatican, in, mode 2, source 1 p[142], chant_group 1283) matches text, opening neumes and the 'suo' cadence. The printed index (131*) does read '6 Egredimini... parans [142]', so the row is transcribed faithfully: the book's index has swapped the modes with the line above ('2 Egredimini... in die [164]'; page [164] engraves VI and [165] reads 'in die desponsationis'). | director: printed index value kept, misprint recorded in row notes.",
+ "rejected": [
+  {
+   "chant_uuid": "gregobase:1283",
+   "why": "same text and melody (Solesmes edition, tied to source 2 p14**), not this book's edition"
+  },
+  {
+   "chant_uuid": "gregobase:3279",
+   "why": "Graduale Romano-Seraphicum 'Reginam vestram', different text"
+  },
+  {
+   "chant_uuid": "gregobase:17775",
+   "why": "mode 6 'Egredimini' for S. Rita, an antiphon with a different text ('Ritam ... Christus')"
+  }
+ ],
+ "index_fix": null,
+ "question": null
+}

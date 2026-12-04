@@ -2,11 +2,11 @@
 
 | | |
 |---|---|
-| Book code | `GR08` (**not yet registered** in `p_sources`) |
+| Book code | `GR08` (`p_sources` short_code `VE`; also `p_assignment_authority`) |
 | Master PDF | `gr08/graduale_vaticana_1908.pdf` (gitignored; a copy of `Dropbox/Chant/!References/Graduale Vaticana 1908.pdf`, CMAA scan, 948 pages) |
 | Printed-page rule | `gr08/page_offsets.json` (made by `gr08/build_pages_and_toc.py`): pdf 1–8 skipped; I–XVI; 1–560; [1]–[208]; 1*–156*. Do **not** use `--labels`: the PDF labels are wrong for the front matter and write `[1`, `*1` |
 | gregobase source | `gregobase_sources.id` = 1 (Graduale Romanum 1908): 1086 page rows, 1061 chants; its page forms (`12`, `[140]`, `93*`) match ours |
-| Assignment authority | undecided (depends on scope) |
+| Assignment authority | `GR08`; calendar under `jurisdiction='EF'` |
 | Text layer | yes, OCR (good for running text, garbage over music) |
 | Unit model | not decided |
 | Contract README | `gr08/specs/README.md` (not written) |
@@ -17,26 +17,37 @@
 
 | Phase | State | Evidence (re-check with) |
 |---|---|---|
-| 0 Register | ✗ waiting on user | `SELECT * FROM p_sources WHERE source_code='GR08'` |
-| 1 Page images | prepared, not seeded | 940 pages to seed; running heads checked against the mapping (2026-12-04) |
-| 2 Structure | partial | `gr08/toc.json`, 679 entries from the PDF outline; only level-1 pages checked against the printed Index generalis; not loaded |
-| 3 Index parsed | ✗ | alphabetical index of chants pp. 131*–143*; feasts 144*–149* |
+| 0 Register | ✓ 2026-12-04 | `SELECT * FROM p_sources WHERE source_code='GR08'` |
+| 1 Page images | ✓ | 940 `books` rows; running heads checked against the mapping (2026-12-04) |
+| 2 Structure | partial | `gr08/toc.json`, 679 entries from the PDF outline; only level-1 pages checked against the printed Index generalis; 679 `book_toc` rows loaded; unit count (denominator) still to do |
+| 3 Index parsed | queued | 13 pages, `queues/index-pages.json`; alphabetical index of chants pp. 131*–143*; feasts 144*–149* |
 | 4 Index resolved | ✗ | |
-| 5 Epochs | ✗ | pre-1970 calendar; `lit_epoch` appears to have no slugs for it |
+| 5 Epochs | ✗ | `p_jurisdiction` `EF` added; no EF epochs or calendar rows yet; slug reuse vs. new slugs undecided |
 | 6 Content | ✗ | |
 | 7 Questions | — | `tools/intake.py list --book GR08 --status open` |
 | 8 Sweep | ✗ | |
 
 ## Stages (read by /book-batch)
 
-No queues yet.
-
 | Stage | Queue | Producer agent | Output | Validate | Load + verify |
 |---|---|---|---|---|---|
+| index-pages | `gr08/queues/index-pages.json` | `index-page-parser` | `gr08/index/i<page, with * written as s>.json` (e.g. `i131s.json`) | `tools/load_index.py --book GR08 <file> --dry-run` | same without `--dry-run`; re-run dry-run → all unchanged |
 
-Next, once registered:
-`python tools/seed_books.py --book GR08 --pdf gr08/graduale_vaticana_1908.pdf --mapping gr08/page_offsets.json`
-then `python tools/load_toc.py --book GR08 gr08/toc.json`.
+Brief extras per stage:
+- index-pages:
+  - Two columns, left then right. A line is `mode incipit . . . page`. No author, no printed entry
+    numbers: `id` is the running ordinal from 1 on p131*.
+  - Headings → `section_type`: Introitus `introitus`, Gradualia `graduale`, Versus alleluiatici
+    `alleluia`, Sequentiae `sequentia`, Tractus `tractus`, Offertoria `offertorium`, Communiones
+    `communio`, Antiphonae `antiphona`, Hymni `hymnus`, Responsoria `responsorium`, Varia `varia`.
+    A heading can start mid-column.
+  - Pages are strings exactly as `books` has them: `12`, `[132]`, `93*`. Brackets and asterisks matter.
+  - Two target pages (`252, 268`) → two rows with the same `id`.
+  - `— —` repeats the incipit above: write it out. Keep `(alter tonus)`, `(ad lib.)`,
+    `(sec. mor. Rom.)` in `notes`, and printed `...` in the incipit.
+  - Varia lines have no mode (`null`, no note needed); keep the genre word (Psalmus, Canticum,
+    Litaniae) in `notes`.
+  - `render_page.py` writes `*` as `s` in PNG names.
 
 ## Layout notes
 
@@ -45,4 +56,5 @@ then `python tools/load_toc.py --book GR08 gr08/toc.json`.
 - Pages without a printed number (ornamented openers, blanks) take the arithmetic number.
 
 ## Known decisions for this book
+- 2026-12-04 (user): short_code `VE`; full intake including content; calendar under `jurisdiction='EF'`.
 - 2026-12-04 (user): OCM intake waits for this book, as almost all OCM citations are to it.

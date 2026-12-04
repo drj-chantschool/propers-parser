@@ -33,14 +33,15 @@ with engine().connect() as c:
         if b is None:
             print(f"p{p}: no such {a.book} page")
             continue
+        name = p.replace("*", "s")  # '*' (starred page labels) is illegal in Windows filenames
         im = Image.open(io.BytesIO(b))
         if a.zoom:
             w, h = im.size
             im = im.crop((0, 0, w, int(h * .55)) if a.zoom == "top" else (0, int(h * .45), w, h))
-            path = os.path.join(out, f"p{p}_{a.zoom}.png")
+            path = os.path.join(out, f"p{name}_{a.zoom}.png")
         else:
             if not a.full:
                 im.thumbnail((1100, 1600))
-            path = os.path.join(out, f"p{p}.png")
+            path = os.path.join(out, f"p{name}.png")
         im.save(path)
         print(os.path.abspath(path))

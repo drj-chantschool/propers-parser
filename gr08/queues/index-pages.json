@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "book": "GR08",
+  "stage": "index-pages",
+  "created": "2026-12-04T10:59:34",
+  "log": "gr08/INTAKE_LOG.md"
+ },
+ "config": {
+  "wait_minutes": 20,
+  "batch_size": 3,
+  "stale_minutes": 60,
+  "strict_lanes": true
+ },
+ "state": {
+  "batch_id": 0,
+  "batch_open": false,
+  "batch_started": null,
+  "batch_finished": null,
+  "next_due": null,
+  "limit_hits": 0,
+  "batch_units": []
+ },
+ "lanes": {
+  "index": [
+   "131*",
+   "132*",
+   "133*",
+   "134*",
+   "135*",
+   "136*",
+   "137*",
+   "138*",
+   "139*",
+   "140*",
+   "141*",
+   "142*",
+   "143*"
+  ]
+ },
+ "units": {
+  "131*": {
+   "lane": "index",
+   "status": "pending"
+  },
+  "132*": {
+   "lane": "index",
+   "status": "pending"
+  },
+  "133*": {
+   "lane": "index",
+   "status": "pending"
+  },
+  "134*": {
+   "lane": "index",
+   "status": "pending"
+  },
+  "135*": {
+   "lane": "index",
+   "status": "pending"
+  },
+  "136*": {
+   "lane": "index",
+   "status": "pending"
+  },
+  "137*": {
+   "lane": "index",
+   "status": "pending"
+  },
+  "138*": {
+   "lane": "index",
+   "status": "pending"
+  },
+  "139*": {
+   "lane": "index",
+   "status": "pending"
+  },
+  "140*": {
+   "lane": "index",
+   "status": "pending"
+  },
+  "141*": {
+   "lane": "index",
+   "status": "pending"
+  },
+  "142*": {
+   "lane": "index",
+   "status": "pending"
+  },
+  "143*": {
+   "lane": "index",
+   "status": "pending"
+  }
+ }
+}

@@ -1,0 +1,819 @@
+{
+ "book": "GR08",
+ "index_page": "140*",
+ "rows": [
+  {
+   "id": 779,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "In conspectu Angelorum",
+   "page": "482",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 780,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "In die solemnitatis",
+   "page": "215",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 781,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "In me gratia",
+   "page": "540",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 782,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "In omnem terram",
+   "page": "352",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 783,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "In te speravi",
+   "page": "305",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 783,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "In te speravi",
+   "page": "[114]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 784,
+   "section_type": "offertorium",
+   "mode": 6,
+   "incipit": "In virtute tua",
+   "page": "[41]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 785,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "Inclinet Dominus",
+   "page": "[186]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 786,
+   "section_type": "offertorium",
+   "mode": 6,
+   "incipit": "Ingressus Aaron",
+   "page": "[148]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 787,
+   "section_type": "offertorium",
+   "mode": 5,
+   "incipit": "Insurrexerunt",
+   "page": "[82]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 788,
+   "section_type": "offertorium",
+   "mode": 5,
+   "incipit": "Intende voci",
+   "page": "115",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 789,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Intonuit de coelo",
+   "page": "210",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 790,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Introibo ad altare",
+   "page": "[199]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 791,
+   "section_type": "offertorium",
+   "mode": 5,
+   "incipit": "Introibo in domum",
+   "page": "[118]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 792,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Inveni David",
+   "page": "[8]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 792,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Inveni David",
+   "page": "[31]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 793,
+   "section_type": "offertorium",
+   "mode": 6,
+   "incipit": "Invocavit",
+   "page": "401",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 794,
+   "section_type": "offertorium",
+   "mode": 5,
+   "incipit": "Jubilate Deo omnis",
+   "page": "50",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 795,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "Jubilate Deo universa",
+   "page": "54",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 796,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Justitia indutus",
+   "page": "547",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 797,
+   "section_type": "offertorium",
+   "mode": 6,
+   "incipit": "Justitiae Domini",
+   "page": "107",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 798,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "Justorum animae",
+   "page": "[28]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 799,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Justus ut palma",
+   "page": "[37]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 800,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "Laetamini",
+   "page": "365",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 801,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "Laetamini... alleluia",
+   "page": "[18]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 802,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Laetentur coeli",
+   "page": "27",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 803,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Lauda anima",
+   "page": "258",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 804,
+   "section_type": "offertorium",
+   "mode": 3,
+   "incipit": "Lauda Jerusalem",
+   "page": "423",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 805,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "Laudate Dominum",
+   "page": "120",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 806,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Levabo oculos",
+   "page": "82",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 807,
+   "section_type": "offertorium",
+   "mode": 6,
+   "incipit": "Lignum habet",
+   "page": "397",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 808,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "Majorem caritatem",
+   "page": "556",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 809,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "Meditabor",
+   "page": "95",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 810,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "Meditabor... alleluia",
+   "page": "256",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 811,
+   "section_type": "offertorium",
+   "mode": 3,
+   "incipit": "Mihi autem",
+   "page": "340",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 812,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Mirabilis Deus",
+   "page": "[22]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 813,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Miserere mihi",
+   "page": "99",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 814,
+   "section_type": "offertorium",
+   "mode": 7,
+   "incipit": "Non duplices",
+   "page": "[163]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 815,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Non enim judicavi",
+   "page": "413",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 816,
+   "section_type": "offertorium",
+   "mode": 6,
+   "incipit": "Non habemus hic",
+   "page": "[156]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 817,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Non participentur",
+   "page": "[94]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 818,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Oratio mea",
+   "page": "512",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 819,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Oravi Deum",
+   "page": "315",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 820,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Perfice gressus",
+   "page": "64",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 821,
+   "section_type": "offertorium",
+   "mode": 5,
+   "incipit": "Populum humilem",
+   "page": "291",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 822,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Portas coeli",
+   "page": "212",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 823,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Post partum",
+   "page": "[190]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 824,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Posuisti",
+   "page": "[13]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 825,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Precatus est",
+   "page": "301",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 826,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "Protege Domine",
+   "page": "528",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 827,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "Quando orabas",
+   "page": "491",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 828,
+   "section_type": "offertorium",
+   "mode": 7,
+   "incipit": "Quia fecisti",
+   "page": "[171]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 829,
+   "section_type": "offertorium",
+   "mode": 3,
+   "incipit": "Quis ascendet",
+   "page": "460",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 830,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "Recordare mei",
+   "page": "332",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 831,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "Recordare Virgo",
+   "page": "407",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 832,
+   "section_type": "offertorium",
+   "mode": 5,
+   "incipit": "Reges Tharsis",
+   "page": "48",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 833,
+   "section_type": "offertorium",
+   "mode": 7,
+   "incipit": "Regina",
+   "page": "[126]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 834,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "Revertere",
+   "page": "[182]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 835,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Sacerdotes Domini",
+   "page": "274",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 836,
+   "section_type": "offertorium",
+   "mode": 5,
+   "incipit": "Salus populi",
+   "page": "[193]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 837,
+   "section_type": "offertorium",
+   "mode": 3,
+   "incipit": "Salvum me fac",
+   "page": "[137]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 838,
+   "section_type": "offertorium",
+   "mode": 5,
+   "incipit": "Sanctificavit",
+   "page": "321",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 839,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Scapulis suis",
+   "page": "81",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 840,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Si ambulavero",
+   "page": "323",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 841,
+   "section_type": "offertorium",
+   "mode": 5,
+   "incipit": "Sicut in holocausto",
+   "page": "288",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 842,
+   "section_type": "offertorium",
+   "mode": 3,
+   "incipit": "Sperent in te",
+   "page": "279",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 843,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "Stetit Angelus",
+   "page": "538",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 844,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "Stetit pontifex",
+   "page": "[106]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 845,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "Super flumina",
+   "page": "326",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 846,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Terra tremuit",
+   "page": "205",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 847,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "Tollite portas",
+   "page": "24",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 848,
+   "section_type": "offertorium",
+   "mode": 1,
+   "incipit": "Tu es Petrus",
+   "page": "362",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 849,
+   "section_type": "offertorium",
+   "mode": 3,
+   "incipit": "Tuam coronam",
+   "page": "[146]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 850,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Tui sunt coeli",
+   "page": "32",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 851,
+   "section_type": "offertorium",
+   "mode": 4,
+   "incipit": "Tulerunt Jesum",
+   "page": "[123]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 852,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "Veritas mea",
+   "page": "[5]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 852,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "Veritas mea",
+   "page": "[39]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 853,
+   "section_type": "offertorium",
+   "mode": 8,
+   "incipit": "Viam mandatorum",
+   "page": "435",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 854,
+   "section_type": "offertorium",
+   "mode": 2,
+   "incipit": "Vir erat",
+   "page": "329",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 855,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Ab occultis meis",
+   "page": "121",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 856,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Acceptabis",
+   "page": "296",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 857,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Adversum me",
+   "page": "163",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 858,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Amen dico vobis quidquid",
+   "page": "335",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 859,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Amen dico vobis quod uni",
+   "page": "83",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 860,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Amen dico vobis quod vos",
+   "page": "[42]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 861,
+   "section_type": "communio",
+   "mode": 2,
+   "incipit": "Angeli Archangeli",
+   "page": "[71]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 862,
+   "section_type": "communio",
+   "mode": 2,
+   "incipit": "Aufer a me",
+   "page": "318",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 863,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Beata viscera",
+   "page": "[90]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 864,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Beati mundo corde",
+   "page": "552",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 865,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Beati pauperes",
+   "page": "[156]",
+   "author_origin": null,
+   "notes": null
+  }
+ ],
+ "context_out": "section communio (Communiones) in force; last entry complete (Beati pauperes)",
+ "flags": [],
+ "questions": []
+}

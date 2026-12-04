@@ -1,0 +1,810 @@
+{
+ "book": "GR08",
+ "index_page": "143*",
+ "rows": [
+  {
+   "id": 1048,
+   "section_type": "communio",
+   "mode": 5,
+   "incipit": "Ultimo festivitatis",
+   "page": "247",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1049,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Unam petii",
+   "page": "284",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1050,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Unus panis",
+   "page": "[98]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1051,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Venite post me",
+   "page": "340",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1052,
+   "section_type": "communio",
+   "mode": 6,
+   "incipit": "Veritas mea",
+   "page": "[177]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1053,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Veste sancta",
+   "page": "[94]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1054,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Videbunt",
+   "page": "[147]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1055,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Videns Dominus",
+   "page": "127",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1056,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Video coelos",
+   "page": "35",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1057,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Viderunt omnes",
+   "page": "33",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1058,
+   "section_type": "communio",
+   "mode": 8,
+   "incipit": "Videte",
+   "page": "[180]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1059,
+   "section_type": "communio",
+   "mode": 4,
+   "incipit": "Vidimus stellam",
+   "page": "48",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1060,
+   "section_type": "communio",
+   "mode": 3,
+   "incipit": "Vigilate",
+   "page": "[137]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1061,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Visionem",
+   "page": "508",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1062,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Visitasti terram",
+   "page": "[132]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1063,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Volavit ad me",
+   "page": "[164]",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1064,
+   "section_type": "communio",
+   "mode": 1,
+   "incipit": "Vos qui secuti",
+   "page": "388",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1065,
+   "section_type": "communio",
+   "mode": 2,
+   "incipit": "Vos qui secuti... dicit",
+   "page": "523",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1066,
+   "section_type": "communio",
+   "mode": 2,
+   "incipit": "Vovete",
+   "page": "316",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1067,
+   "section_type": "communio",
+   "mode": 7,
+   "incipit": "Vox in Rama",
+   "page": "39",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1068,
+   "section_type": "antiphona",
+   "mode": 6,
+   "incipit": "Adorna",
+   "page": "375",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1069,
+   "section_type": "antiphona",
+   "mode": 6,
+   "incipit": "Alleluia",
+   "page": "200",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1070,
+   "section_type": "antiphona",
+   "mode": 8,
+   "incipit": "Ante sex dies",
+   "page": "149",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1071,
+   "section_type": "antiphona",
+   "mode": 7,
+   "incipit": "Asperges me",
+   "page": "1*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1072,
+   "section_type": "antiphona",
+   "mode": 7,
+   "incipit": "Asperges me",
+   "page": "3*",
+   "author_origin": null,
+   "notes": "(ad lib.)"
+  },
+  {
+   "id": 1073,
+   "section_type": "antiphona",
+   "mode": 4,
+   "incipit": "Asperges me",
+   "page": "3*",
+   "author_origin": null,
+   "notes": "(ad lib.)"
+  },
+  {
+   "id": 1074,
+   "section_type": "antiphona",
+   "mode": 2,
+   "incipit": "Benedicta sit",
+   "page": "174",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1075,
+   "section_type": "antiphona",
+   "mode": 4,
+   "incipit": "Crucem tuam",
+   "page": "186",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1076,
+   "section_type": "antiphona",
+   "mode": 7,
+   "incipit": "Cum Angelis",
+   "page": "150",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1077,
+   "section_type": "antiphona",
+   "mode": 7,
+   "incipit": "Cum appropinquaret",
+   "page": "146",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1078,
+   "section_type": "antiphona",
+   "mode": 5,
+   "incipit": "Cum audisset",
+   "page": "148",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1079,
+   "section_type": "antiphona",
+   "mode": 5,
+   "incipit": "Domine, tu mihi",
+   "page": "172",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1080,
+   "section_type": "antiphona",
+   "mode": 2,
+   "incipit": "Dominus Jesus",
+   "page": "172",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1081,
+   "section_type": "antiphona",
+   "mode": 6,
+   "incipit": "Ecce lignum Crucis",
+   "page": "182",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1082,
+   "section_type": "antiphona",
+   "mode": 2,
+   "incipit": "Ego sum resurrectio",
+   "page": "93*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1083,
+   "section_type": "antiphona",
+   "mode": 7,
+   "incipit": "Exaudi nos Domine",
+   "page": "68",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1084,
+   "section_type": "antiphona",
+   "mode": 2,
+   "incipit": "Exsurge Domine",
+   "page": "232",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1084,
+   "section_type": "antiphona",
+   "mode": 2,
+   "incipit": "Exsurge Domine",
+   "page": "374",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1085,
+   "section_type": "antiphona",
+   "mode": 7,
+   "incipit": "Hosanna filio David",
+   "page": "174",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1086,
+   "section_type": "antiphona",
+   "mode": 1,
+   "incipit": "Immutemur habitu",
+   "page": "69",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1087,
+   "section_type": "antiphona",
+   "mode": 7,
+   "incipit": "In hoc cognoscent",
+   "page": "143",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1088,
+   "section_type": "antiphona",
+   "mode": 7,
+   "incipit": "In paradisum",
+   "page": "92*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1089,
+   "section_type": "antiphona",
+   "mode": 4,
+   "incipit": "Juxta vestibulum",
+   "page": "69",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1090,
+   "section_type": "antiphona",
+   "mode": 8,
+   "incipit": "Lumen ad revelationem",
+   "page": "373",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1091,
+   "section_type": "antiphona",
+   "mode": 3,
+   "incipit": "Mandatum novum",
+   "page": "171",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1092,
+   "section_type": "antiphona",
+   "mode": 7,
+   "incipit": "Maneant in vobis",
+   "page": "174",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1093,
+   "section_type": "antiphona",
+   "mode": 8,
+   "incipit": "Occurrunt turbae",
+   "page": "150",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1094,
+   "section_type": "antiphona",
+   "mode": 4,
+   "incipit": "Postquam surrexit",
+   "page": "171",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1095,
+   "section_type": "antiphona",
+   "mode": 1,
+   "incipit": "Pueri... portantes",
+   "page": "145",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1096,
+   "section_type": "antiphona",
+   "mode": 7,
+   "incipit": "Pueri... vestimenta",
+   "page": "146",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1097,
+   "section_type": "antiphona",
+   "mode": 2,
+   "incipit": "Responsum accepit",
+   "page": "375",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1098,
+   "section_type": "antiphona",
+   "mode": 4,
+   "incipit": "Si ego Dominus",
+   "page": "173",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1099,
+   "section_type": "antiphona",
+   "mode": 4,
+   "incipit": "Turba multa",
+   "page": "150",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1100,
+   "section_type": "antiphona",
+   "mode": 6,
+   "incipit": "Ubi caritas",
+   "page": "175",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1101,
+   "section_type": "antiphona",
+   "mode": 8,
+   "incipit": "Vespere autem",
+   "page": "200",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1102,
+   "section_type": "antiphona",
+   "mode": 8,
+   "incipit": "Vidi aquam",
+   "page": "2*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1103,
+   "section_type": "hymnus",
+   "mode": 8,
+   "incipit": "Aeterne Rex",
+   "page": "127*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1104,
+   "section_type": "hymnus",
+   "mode": 7,
+   "incipit": "Benedictus es",
+   "page": "15",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1105,
+   "section_type": "hymnus",
+   "mode": 1,
+   "incipit": "Crux fidelis",
+   "page": "187",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1106,
+   "section_type": "hymnus",
+   "mode": 1,
+   "incipit": "Gloria laus",
+   "page": "151",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1107,
+   "section_type": "hymnus",
+   "mode": 4,
+   "incipit": "Jesu nostra",
+   "page": "126*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1108,
+   "section_type": "hymnus",
+   "mode": 3,
+   "incipit": "Pange lingua.. Corporis",
+   "page": "123*",
+   "author_origin": null,
+   "notes": "printed with two dots"
+  },
+  {
+   "id": 1109,
+   "section_type": "hymnus",
+   "mode": 1,
+   "incipit": "Pange lingua.. Corporis",
+   "page": "124*",
+   "author_origin": null,
+   "notes": "(alter tonus)"
+  },
+  {
+   "id": 1110,
+   "section_type": "hymnus",
+   "mode": 7,
+   "incipit": "Pange lingua... praelium",
+   "page": "187",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1111,
+   "section_type": "hymnus",
+   "mode": 4,
+   "incipit": "Sacris solemniis",
+   "page": "124*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1112,
+   "section_type": "hymnus",
+   "mode": 1,
+   "incipit": "Sacris solemniis",
+   "page": "125*",
+   "author_origin": null,
+   "notes": "(alter tonus)"
+  },
+  {
+   "id": 1113,
+   "section_type": "hymnus",
+   "mode": 4,
+   "incipit": "Salutis humanae",
+   "page": "127*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1114,
+   "section_type": "hymnus",
+   "mode": 3,
+   "incipit": "Te Deum",
+   "page": "115*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1115,
+   "section_type": "hymnus",
+   "mode": null,
+   "incipit": "Te Deum",
+   "page": "118*",
+   "author_origin": null,
+   "notes": "(sec. mor. Rom.); no mode printed"
+  },
+  {
+   "id": 1116,
+   "section_type": "hymnus",
+   "mode": 8,
+   "incipit": "Veni Creator",
+   "page": "121*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1117,
+   "section_type": "hymnus",
+   "mode": 8,
+   "incipit": "Verbum supernum",
+   "page": "125*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1118,
+   "section_type": "hymnus",
+   "mode": 1,
+   "incipit": "Vexilla Regis",
+   "page": "191",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1119,
+   "section_type": "responsorium",
+   "mode": 2,
+   "incipit": "Collegerunt",
+   "page": "143",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1120,
+   "section_type": "responsorium",
+   "mode": 2,
+   "incipit": "Emendemus",
+   "page": "70",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1121,
+   "section_type": "responsorium",
+   "mode": 8,
+   "incipit": "In monte Oliveti",
+   "page": "144",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1122,
+   "section_type": "responsorium",
+   "mode": 2,
+   "incipit": "Ingrediente Domino",
+   "page": "152",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1123,
+   "section_type": "responsorium",
+   "mode": 1,
+   "incipit": "Libera me",
+   "page": "88*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1124,
+   "section_type": "responsorium",
+   "mode": 2,
+   "incipit": "Obtulerunt",
+   "page": "376",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1125,
+   "section_type": "responsorium",
+   "mode": 4,
+   "incipit": "Subvenite",
+   "page": "91*",
+   "author_origin": null,
+   "notes": null
+  },
+  {
+   "id": 1126,
+   "section_type": "varia",
+   "mode": null,
+   "incipit": "Deus in adjutorium",
+   "page": "237",
+   "author_origin": null,
+   "notes": "Psalmus"
+  },
+  {
+   "id": 1127,
+   "section_type": "varia",
+   "mode": null,
+   "incipit": "Laudate Dominum",
+   "page": "200",
+   "author_origin": null,
+   "notes": "Psalmus"
+  },
+  {
+   "id": 1128,
+   "section_type": "varia",
+   "mode": null,
+   "incipit": "Benedictus",
+   "page": "93*",
+   "author_origin": null,
+   "notes": "Canticum"
+  },
+  {
+   "id": 1128,
+   "section_type": "varia",
+   "mode": null,
+   "incipit": "Benedictus",
+   "page": "128*",
+   "author_origin": null,
+   "notes": "Canticum"
+  },
+  {
+   "id": 1129,
+   "section_type": "varia",
+   "mode": null,
+   "incipit": "Magnificat",
+   "page": "201",
+   "author_origin": null,
+   "notes": "Canticum"
+  },
+  {
+   "id": 1130,
+   "section_type": "varia",
+   "mode": null,
+   "incipit": "Nunc dimittis",
+   "page": "373",
+   "author_origin": null,
+   "notes": "Canticum"
+  },
+  {
+   "id": 1131,
+   "section_type": "varia",
+   "mode": null,
+   "incipit": "Popule meus, etc.",
+   "page": "182",
+   "author_origin": null,
+   "notes": "Improperia"
+  },
+  {
+   "id": 1132,
+   "section_type": "varia",
+   "mode": null,
+   "incipit": "Litaniae",
+   "page": "196",
+   "author_origin": null,
+   "notes": "Litaniae (Sabb. sancto)"
+  },
+  {
+   "id": 1133,
+   "section_type": "varia",
+   "mode": null,
+   "incipit": "Litaniae",
+   "page": "233",
+   "author_origin": null,
+   "notes": "Litaniae (in Rogationibus)"
+  },
+  {
+   "id": 1134,
+   "section_type": "varia",
+   "mode": null,
+   "incipit": "Sanctus, Sanctus",
+   "page": "145",
+   "author_origin": null,
+   "notes": "(in Ramis Palm.)"
+  }
+ ],
+ "context_out": "section varia; last entry complete (Sanctus, Sanctus); end of the chant index (closing rule printed)",
+ "flags": [],
+ "questions": []
+}

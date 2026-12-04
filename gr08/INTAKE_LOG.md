@@ -14,3 +14,4 @@ Append-only. Newest at the bottom. `❓ HELD` = waiting on an intake_queue answe
 - 2026-12-04 13:12 — batch 10: 140* loaded (90 rows, ids 779-865: offertorium 779-854, communio 855-865; two-page ids 783, 792, 852). Reviewed against page image.
 - 2026-12-04 13:27 — batch 11: 141* loaded (91 rows, ids 866-956, all communio). Reviewed against page image; damaged 'Factus est opprobrium' read by sense, damaged page of 'Domine quinque talenta' read as 342.
 - 2026-12-04 13:43 — batch 12: 142* loaded (92 rows, ids 957-1047, all communio; two-page id 1045). Reviewed against page image; re-run dry-run all unchanged.
+- 2026-12-04 13:58 — batch 13: 143* loaded (89 rows, ids 1048-1134: communio 1048-1067, antiphona 1068-1102, hymnus 1103-1118, responsorium 1119-1125, varia 1126-1134; two-page ids 1084, 1128). Reviewed against page image; re-run dry-run all unchanged. Alphabetical index of chants ends on this page.

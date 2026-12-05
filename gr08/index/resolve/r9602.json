@@ -1,0 +1,22 @@
+{
+ "row_id": 9602,
+ "verdict": "link",
+ "chant_uuid": "gregobase:1544",
+ "evidence": "p43 has no Laudate Deum (only the end of the gradual, a cue 'Alleluia. V. Dominus regnavit. 29' and Comm. Tolle puerum). p53 (Dom. II post Epiph.) prints IV. 'Alleluia. V. Laudate Deum omnes Angeli ejus: laudate eum omnes virtutes ejus'; opening and cadence agree with the gabc of 1544 (c4 fd efg hgh ixhiHGgf). 1544 is Vatican, mode 4, alleluia, tied to source 1 p53. Index p136* really does print '43', so this is a printed misprint for 53. Director: printed page 43 kept (as intake #60 precedent), recorded in row notes.",
+ "rejected": [
+  {
+   "chant_uuid": "gregobase:538",
+   "why": "same chant in the Solesmes edition (added rhythmic signs), not tied to this book"
+  },
+  {
+   "chant_uuid": "gregobase:13584",
+   "why": "Palmer & Burgess English adaptation"
+  },
+  {
+   "chant_uuid": "gregobase:6780",
+   "why": "Dominican version, different melodic readings"
+  }
+ ],
+ "index_fix": null,
+ "question": null
+}

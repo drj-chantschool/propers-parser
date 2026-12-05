@@ -1,0 +1,10 @@
+{"row_id": 9474, "verdict": "link",
+ "chant_uuid": "gregobase:1505",
+ "evidence": "page 207: mode VIII Alleluia (Feria II post Pascha), V/. 'Angelus Domini descendit de coelo: et accedens revolvit lapidem, et sedebat * super eum.'; gregobase:1505 (Vatican, al, mode 8, source 1 p207, chant_group_id 377) has the same text, and its opening (c4 gf~ d!ef/ghg fg~ g) and closing melisma agree with the engraving",
+ "rejected": [{"chant_uuid": "gregobase:377", "why": "Solesmes edition of the same chant (group 377); 1505 is the edition tied to this book's page"},
+   {"chant_uuid": "gregobase:6824", "why": "Dominican version, different neumes"},
+   {"chant_uuid": "gregobase:13626", "why": "Palmer & Burgess English adaptation"},
+   {"chant_uuid": "gregobase:18027", "why": "Triplex edition of the same chant; not this book's edition"},
+   {"chant_uuid": "gregobase:1618", "why": "offertory on the same page, not the alleluia"}],
+ "index_fix": null,
+ "question": null}

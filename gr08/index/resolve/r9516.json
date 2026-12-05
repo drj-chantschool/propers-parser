@@ -1,0 +1,9 @@
+{"row_id": 9516, "verdict": "link",
+ "chant_uuid": "gregobase:3829",
+ "evidence": "page 334 (Dominica XXIII post Pentecosten): VII. 'Alleluia. * ij. V. De profundis clamavi ad te, Domine: Domine exaudi * vocem meam.' gregobase:3829 (Vatican, mode 7, al) is tied to source 1 p334; its c2 opening AL(cd)le(c)lu(cfe/gh)ia(g), jubilus and verse opening De(cd) pro(c)fun(cfe/gh)dis(g) match the engraving; chant_group_id 331",
+ "rejected": [{"chant_uuid": "gregobase:331", "why": "same melody, Solesmes edition with rhythmic signs, tied to sources 2 and 3; not this edition"},
+              {"chant_uuid": "gregobase:6472", "why": "Dominican version"},
+              {"chant_uuid": "gregobase:13940", "why": "Palmer & Burgess English text ('Out of the deep')"},
+              {"chant_uuid": "gregobase:16307", "why": "Triplex edition with added neumes; not this edition"}],
+ "index_fix": null,
+ "question": null}

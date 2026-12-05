@@ -1,0 +1,6 @@
+{"row_id": 9473, "verdict": "link",
+ "chant_uuid": "gregobase:51",
+ "evidence": "page [133]: mode I Alleluia, V. 'Angelus Domini apparuit in somnis Joseph, dicens: Surge... et fuge in Aegyptum'; gregobase 51 (al, mode 1, Solesmes, chant_group_id 51, no duplicateof) has the same full text; gabc opening c4 AL(cd)le(d)lu(dc/ee d), verse 'An(c)ge(cd)lus(d) Do(...)', and the final Aegyptum melisma match the engraving. Only mode-1 alleluia with this text; not tied to source 1 (its only source row is source 2 p8**).",
+ "rejected": [{"chant_uuid": "gregobase:1505", "why": "'Angelus Domini descendit', mode 8, different text (the target of the other index entry 'Angelus... descendit', p207)"}],
+ "index_fix": null,
+ "question": null}

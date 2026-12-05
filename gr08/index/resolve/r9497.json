@@ -1,0 +1,8 @@
+{"row_id": 9497, "verdict": "link",
+ "chant_uuid": "gregobase:1077",
+ "evidence": "page p312 (Dom. XVI post Pent.): mode I Alleluia, V/. 'Cantate Domino canticum novum: quia mirabilia fecit * Dominus.'; gregobase:1077 (Solesmes, al, mode 1, group 1077) has the same text and asterisk; opening d / ff / Alleluia melisma and jubilus, and the 'fecit Dominus' cadence, match the engraving. No source-1 gregobase row exists for pp. 311-313.",
+ "rejected": [{"chant_uuid": "gregobase:7668", "why": "'altera melodia': different, shorter mode I melody (AL(dh) le(hvGFgvFEDd)), does not match the engraving"},
+  {"chant_uuid": "gregobase:16304", "why": "Triplex edition of the same melody (group 1077); Solesmes 1077 preferred"},
+  {"chant_uuid": "gregobase:13994", "why": "Palmer & Burgess English adaptation of the melody"}],
+ "index_fix": null,
+ "question": null}

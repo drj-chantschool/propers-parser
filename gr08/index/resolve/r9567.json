@@ -1,0 +1,7 @@
+{"row_id": 9567, "verdict": "link",
+ "chant_uuid": "gregobase:213",
+ "evidence": "GR08 p422 (Patrocinii S. Joseph), margin VIII: 'Alleluia. V. Fac nos innocuam, Joseph, decurrere vitam: sitque tuo semper tuta * patrocinio' (ends p423). gregobase:213 (mode 8, al, Solesmes, chant_group 213) has the same text; its opening (c4 ef!gh g egFE e d, jubilus g/hihhf/ghg), the verse neumes on 'Fac nos innocuam, Joseph' and the 'patrocinio' cadence with repeated jubilus agree with the engraving. Not tied to source 1 (tied to sources 2 and 3); no source-1 chant for this text.",
+ "rejected": [{"chant_uuid": "gregobase:4830", "why": "Dominican, mode 1, different melody"},
+              {"chant_uuid": "gregobase:13625", "why": "Palmer & Burgess English adaptation (Grant us, O Joseph); not the Latin text"}],
+ "index_fix": null,
+ "question": null}

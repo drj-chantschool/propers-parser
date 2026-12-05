@@ -1,0 +1,6 @@
+{"row_id": 9550, "verdict": "link", "chant_uuid": "gregobase:3490",
+ "evidence": "Chant is at the top of p[188], not the indexed p[187] (which ends with the Maternitas gradual Egredietur virga): 'VI. Alleluia. V/. Ecce Virgo concipiet, et pariet filium, et vocabitur nomen ejus * Emmanuel.' gregobase 3490 (al, mode 6, Vatican, source 1 p[188]) has the same text; opening Alleluia (dff, dcf, gfh h) and the closing Emmanuel melisma match the engraving. The index (p136*) does print '6 Ecce Virgo [187]', so this is a misprint or off-by-one in the book, not a parse error. Printed value kept; record the page discrepancy in the row's notes via gr08/index/i136s.json (id 460).",
+ "rejected": [{"chant_uuid": "gregobase:3572", "why": "Ecce concipiet, mode 1 alleluia: different text and melody"},
+              {"chant_uuid": "gregobase:1736", "why": "Ecce virgo communion, mode 1: different office-part and melody"},
+              {"chant_uuid": "gregobase:1372", "why": "Ecce Virgo introit, mode 3: different office-part and melody"}],
+ "index_fix": null, "question": null}

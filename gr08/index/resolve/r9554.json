@@ -1,0 +1,10 @@
+{"row_id": 9554, "verdict": "link",
+ "chant_uuid": "gregobase:1765",
+ "evidence": "page 41: mode I 'Alleluia * ij. V. Ego sum pastor bonus: et cognosco oves meas, et cognoscunt me meae'; gregobase:1765 (Vatican al, mode 1, source 1 p41 and p224) gabc c4 d!ewfe ddc fg..h opening, verse 'Ego sum' and closing 'meae' cadence agree with the engraving by visual comparison; chant_group_id 1220, duplicateof null",
+ "rejected": [
+  {"chant_uuid": "gregobase:1220", "why": "same melody in a Solesmes edition with rhythmic signs, not tied to source 1; 1765 is this edition"},
+  {"chant_uuid": "gregobase:7120", "why": "Dominican version, different clef and neumes"},
+  {"chant_uuid": "gregobase:1549", "why": "communion 'Ego sum pastor' mode 2 on the same page, wrong office-part"}
+ ],
+ "index_fix": null,
+ "question": null}

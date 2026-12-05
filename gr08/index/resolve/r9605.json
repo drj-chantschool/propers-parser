@@ -1,0 +1,6 @@
+{"row_id": 9605, "verdict": "link",
+ "chant_uuid": "gregobase:1",
+ "evidence": "page 355 (Ss. Nominis Jesu): mode I Alleluia, V. 'Laudem Domini loquetur os meum, et benedicat omnis caro nomen sanctum ejus'; gregobase:1 (al, mode 1, Solesmes, chant_group 1) has the same text; its c4 opening 'dc c e'gFEC d / dc fg hvGF g g' and the closing 'ejus' melisma and jubilus agree with the engraving. Not tied to source 1 (its sources are 2 p52 and 3 p448); no Vatican-version transcription found by incipit or text search. Index mode and incipit agree with the page.",
+ "rejected": [{"chant_uuid": "gregobase:13401", "why": "Palmer & Burgess English adaptation ('My mouth shall speak the praise of the Lord'): same melody, different words"}],
+ "index_fix": null,
+ "question": null}

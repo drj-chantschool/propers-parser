@@ -1,0 +1,11 @@
+{"row_id": 9475, "verdict": "link", "chant_uuid": "gregobase:1386",
+ "evidence": "p243 (In Ascensione Domini), mode IV: 'Alleluia. ij. V/. Ascéndit Deus in jubilatióne, et Dóminus in voce tubae'. gregobase:1386 (Vatican, al, mode 4, source 1 p243, chant_group_id 17, duplicateof empty): opening c4 fd~ e!fg hgh ixhiHGgf, verse 'Ascendit Deus' h h g ghGE fgfg and cadence on 'tubae' agree with the engraving. Printed index mode and incipit are correct.",
+ "rejected": [
+  {"chant_uuid": "gregobase:17", "why": "same melody and group (17), Solesmes edition; 1386 is the edition tied to this book's page"},
+  {"chant_uuid": "gregobase:7354", "why": "same group, Solesmes edition, not tied to this book"},
+  {"chant_uuid": "gregobase:5352", "why": "Dominican version, different neumes/divisions"},
+  {"chant_uuid": "gregobase:13976", "why": "English adaptation (Palmer & Burgess)"},
+  {"chant_uuid": "gregobase:1448", "why": "offertory Ascendit Deus, mode 1, also on p243; different genre and melody"}
+ ],
+ "index_fix": null,
+ "question": null}

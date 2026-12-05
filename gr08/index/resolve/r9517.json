@@ -1,0 +1,6 @@
+{"row_id": 9517, "verdict": "link", "chant_uuid": "gregobase:1324",
+ "evidence": "page p422 (Patrocinii S. Joseph): mode I 'Alleluia. * ij. V/. De quacúmque tribulatióne clamáverint ad me, exáudiam eos, et ero protéctor eórum * semper.'; gregobase:1324 (Solesmes, mode 1, al, chant_group 1324) has the same full text; opening c4 c e ghi hv ghg, verse h hvGE gh h hg e fe de, and the closing jubilus on 'semper' agree with the engraving. No gregobase source-1 link exists for p422, so this is the closest edition.",
+ "rejected": [{"chant_uuid": "gregobase:6599", "why": "Dominican melody, different neumes (c4 cd dv...)"},
+              {"chant_uuid": "gregobase:14091", "why": "English-text adaptation (Palmer & Burgess), different words"}],
+ "index_fix": null,
+ "question": null}

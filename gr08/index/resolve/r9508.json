@@ -1,0 +1,8 @@
+{"row_id": 9508, "verdict": "link", "chant_uuid": "gregobase:507",
+ "evidence": "page 199 (Sabbato Sancto): VIII Alleluia (sung three times), then V. 'Confitemini Domino, quoniam bonus: quoniam in saeculum misericordia ejus', Alleluia not repeated. gabc of 507 (Solesmes, al, mode 8, chant_group_id 507) matches the engraving by visual comparison: opening Alleluia (e gg higg g h_g, gg hig, ggh gjh ihhg), verse opening g g j j jjjvHG, 'bonus' cadence hk kj kjji, final 'ejus' melisma. 507 is not tied to source 1; no gregobase edition of this melody is tied to p199. It is the chant GRADUALE rows 4412/4413 already link.",
+ "rejected": [{"chant_uuid": "gregobase:1535", "why": "In Litaniis melody printed on p240 (row 9509): different Alleluia (f g h!jjj) and different 'quoniam bonus'"},
+  {"chant_uuid": "gregobase:19036", "why": "Rogation Mass melody (Solesmes 1954), same family as 1535"},
+  {"chant_uuid": "gregobase:5407", "why": "Dominican version of the Holy Saturday chant, different neumes and edition"},
+  {"chant_uuid": "gregobase:13638", "why": "English adaptation (Palmer & Burgess)"}],
+ "index_fix": null,
+ "question": null}

@@ -1,0 +1,7 @@
+{"row_id": 9507, "verdict": "link",
+ "chant_uuid": "gregobase:1192",
+ "evidence": "GR08 p323 (Dom. XIX post Pent.): mode II. 'Alleluia. V. Confitemini Domino, et invocate nomen ejus: annuntiate inter gentes opera ejus.' Gabc of 1192 (c3, mode 2, al) matches the opening 'ef f hf-hh-ih-hi' and the 'nomen ejus' cadence. Solesmes edition; gregobase source 1 has no page tie for p322-324. chant_group_id 1192.",
+ "rejected": [{"chant_uuid": "gregobase:5157", "why": "Dominican version (f3 clef, variant neumes); same chant group 1192"},
+              {"chant_uuid": "gregobase:13789", "why": "Palmer & Burgess English adaptation"}],
+ "index_fix": null,
+ "question": null}

@@ -1,0 +1,7 @@
+{"row_id": 10077, "verdict": "link",
+ "chant_uuid": "gregobase:20481",
+ "evidence": "page 319 foot (Sabbato Quatuor Temp. Septembris), running onto 320: Comm. VIII 'Mense septimo * festa celebrabitis, cum in tabernaculis habitare fecerim filios Israel, cum educerem eos de terra Aegypti, ego Dominus Deus vester.' gregobase:20481 (Solesmes, GR 1974 p. 274, co, mode VIII, chant_group_id 1149) has the same text; opening c3 h fh h f-gw-h h and the cadences on 'celebrabitis', 'Israel' and 'Deus vester' agree with the engraving. Chosen over 1149 by the edition preference (Solesmes 1974 > 1961). No gregobase source 1 row on pages 318-320. Index mode, incipit and page are correct.",
+ "rejected": [{"chant_uuid": "gregobase:1149", "why": "same melody and group (1149), Solesmes 1961 (GR 1961 p. 372, LU p. 1055); ranks below the 1974 edition"},
+  {"chant_uuid": "gregobase:6792", "why": "Dominican version, mode 2, different melody readings (group 6792)"}],
+ "index_fix": null,
+ "question": null}

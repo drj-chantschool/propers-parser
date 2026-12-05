@@ -1,0 +1,8 @@
+{"row_id": 10133, "verdict": "link",
+ "chant_uuid": "gregobase:1723",
+ "evidence": "GR08 p81 (Dom. I in Quadragesima): Comm. III 'Scapulis suis * obumbrabit tibi, et sub pennis ejus sperabis: scuto circumdabit te veritas ejus.' gregobase 1723 (Vatican, co, mode 3, source 1 p81, chant_group 1100): c4 opening (gh/ji)(j)(j)(jvvIH)(ih) and final cadence on 'ejus' (egff)(fe) agree with the engraving.",
+ "rejected": [{"chant_uuid": "gregobase:1100", "why": "same melody and group, Solesmes edition; 1723 is tied to this book's page"},
+              {"chant_uuid": "gregobase:1482", "why": "mode 8 offertory printed above on the same page"},
+              {"chant_uuid": "gregobase:6971", "why": "Dominican communion, mode 4, different edition"}],
+ "index_fix": null,
+ "question": null}

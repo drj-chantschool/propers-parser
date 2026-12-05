@@ -1,0 +1,13 @@
+{"row_id": 10148, "verdict": "link",
+ "chant_uuid": "gregobase:404",
+ "evidence": "GR08 p322: 'Comm. IV. Tollite hostias, * et introite in atria ejus: adorate Dominum in aula sancta ejus.' Clef c3; gregobase:404 (Solesmes, co, mode 4, chant_group_id 404) opening i h g, ho(ijij) sti(hi) as(i g) and final cadence au la sancta ejus match the engraving. No gregobase source-1 tie on p321-323; 404 is tied to sources 2 (p374) and 3 (p1058).",
+ "rejected": [{"chant_uuid": "gregobase:282", "why": "mode 5 gradual with the same opening words, different melody"},
+   {"chant_uuid": "gregobase:1476", "why": "mode 5 gradual (Vatican), tied to GR08 p140; different part and melody"},
+   {"chant_uuid": "gregobase:4639", "why": "mode 5 abridged gradual"},
+   {"chant_uuid": "gregobase:6741", "why": "Dominican responsory, mode 5"},
+   {"chant_uuid": "gregobase:7153", "why": "Dominican version of the communion; variant neumes, not this edition"},
+   {"chant_uuid": "gregobase:16388", "why": "Graduale Triplex edition of the same melody; Solesmes 404 preferred"},
+   {"chant_uuid": "gregobase:13995", "why": "English text (Palmer & Burgess)"},
+   {"chant_uuid": "gregobase:19055", "why": "English adaptation"}],
+ "index_fix": null,
+ "question": null}

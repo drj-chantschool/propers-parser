@@ -1,0 +1,10 @@
+{"row_id": 10172, "verdict": "link",
+ "chant_uuid": "gregobase:10606",
+ "evidence": "page 316: Comm. II 'Vovete, * et reddite Domino Deo vestro, omnes qui in circuitu ejus affertis munera: terribili ... apud omnes reges terrae.' gregobase 10606 (co, mode 2, Solesmes 1974, source 4 p335; chant_group_id 1134; duplicateof null) has the same full text; its f3 gabc opening (ef'g f f, et ef'h) and the closing cadence on 'terrae' agree with the engraving by visual comparison, apart from Solesmes rhythmic signs. No source-1 (GR 1908) chant is listed on pp315-317 and no Vovete is tied to source 1, so the Mass edition preference (Solesmes 1974 first) applies. Index page, mode and incipit agree with the page.",
+ "rejected": [{"chant_uuid": "gregobase:1134", "why": "same chant and group, Solesmes 1961 (sources 2 p368, 3 p1050); ranks below the 1974 edition in the preference order"},
+  {"chant_uuid": "gregobase:4748", "why": "Dominican version, different neumes"},
+  {"chant_uuid": "gregobase:10769", "why": "Verona antiphon with a short different text and melody"},
+  {"chant_uuid": "gregobase:13967", "why": "English text (Palmer & Burgess)"},
+  {"chant_uuid": "gregobase:19054", "why": "English adaptation"}],
+ "index_fix": null,
+ "question": null}

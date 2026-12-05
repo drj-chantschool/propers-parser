@@ -12,28 +12,28 @@
   "strict_lanes": false
  },
  "state": {
-  "batch_id": 9,
+  "batch_id": 10,
   "batch_open": false,
-  "batch_started": "2026-12-05T07:16:54",
-  "batch_finished": "2026-12-05T07:19:06",
-  "next_due": "2026-12-05T07:21:06",
+  "batch_started": "2026-12-05T09:47:44",
+  "batch_finished": "2026-12-05T09:50:03",
+  "next_due": "2026-12-05T09:52:03",
   "limit_hits": 0,
   "batch_units": [
-   "r9949",
-   "r9952",
-   "r9954",
-   "r9958",
-   "r9967",
-   "r9983",
-   "r9985",
-   "r9988",
-   "r10004",
-   "r10018",
-   "r10027",
-   "r10029",
-   "r10036",
-   "r10039",
-   "r10040"
+   "r10060",
+   "r10076",
+   "r10077",
+   "r10095",
+   "r10096",
+   "r10101",
+   "r10108",
+   "r10133",
+   "r10146",
+   "r10148",
+   "r10150",
+   "r10152",
+   "r10153",
+   "r10172",
+   "r10174"
   ]
  },
  "lanes": {
@@ -1571,63 +1571,153 @@
   },
   "r10060": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:38",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10076": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:39",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10077": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:41",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10095": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:42",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10096": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:44",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10101": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:45",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10108": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:46",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10133": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:48",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10146": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:49",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10148": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:51",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10150": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:52",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10152": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:54",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10153": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:55",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10172": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:57",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10174": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 10,
+   "claimed_at": "2026-12-05T09:47:44",
+   "finished_at": "2026-12-05T09:49:58",
+   "summary": {
+    "rows": 1
+   }
   },
   "r10175": {
    "lane": "A",

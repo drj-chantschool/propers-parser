@@ -1,0 +1,7 @@
+{"row_id": 10076, "verdict": "link",
+ "chant_uuid": "gregobase:696",
+ "evidence": "page 326 (Dom. XX post Pent.): Comm. IV 'Memento * verbi tui servo tuo, Domine, in quo mihi spem dedisti: haec me consolata est in humilitate mea.' gregobase 696 (mode 4, co, Solesmes) has the same text; gabc opening c4 f gh hg h hg h hf g gd f f and final cadence efg f egff fe match the engraving. No Memento verbi row is tied to source 1; 696 is the closest edition. chant_group_id 696, duplicateof null. Index mode, incipit and page are correct.",
+ "rejected": [{"chant_uuid": "gregobase:17993", "why": "same melody in a Triplex edition with adiastematic neumes; less close than the plain Solesmes 696"},
+  {"chant_uuid": "gregobase:13669", "why": "English adaptation (Palmer & Burgess), different words"}],
+ "index_fix": null,
+ "question": null}

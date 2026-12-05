@@ -1,0 +1,7 @@
+{"row_id": 10108, "verdict": "link", "chant_uuid": "gregobase:868",
+ "evidence": "GR08 p308: Comm. VIII 'PRIMUM quaerite * regnum Dei, et omnia adjicientur vobis, dicit Dominus.' (Dom. XIV post Pent., preceding the Dom. XV heading). 868 (Solesmes, mode 8, co, chant_group 868) has the same full text; opening c4 ggh g g fef d and cadence di(geed/geg)cit Do(g)mi(ghg)nus(g) agree with the engraving. No gregobase source-1 entry exists for pp307-309.",
+ "rejected": [{"chant_uuid": "gregobase:5473", "why": "Dominican version, not the closest edition"},
+  {"chant_uuid": "gregobase:16385", "why": "Triplex edition of the same melody; Solesmes 868 preferred"},
+  {"chant_uuid": "gregobase:13527", "why": "English text (Palmer & Burgess)"}],
+ "index_fix": null,
+ "question": null}

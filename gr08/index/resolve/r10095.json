@@ -1,0 +1,9 @@
+{"row_id": 10095, "verdict": "link",
+ "chant_uuid": "gregobase:1507",
+ "evidence": "page 305 (Dom. XIII post Pent.): Comm. V 'PANEM de coelo * dedisti nobis, Domine, habentem omne delectamentum, et omnem saporem suavitatis'; gregobase 1507 (Vatican, co, mode 5, tied to source 1 p305) opening and final cadence agree with the engraving on visual comparison; chant_group_id 388. Index page, mode and incipit are correct (gregobase spells 'caelo').",
+ "rejected": [{"chant_uuid": "gregobase:388", "why": "Solesmes edition of the same melody, with rhythmic signs; 1507 is tied to this book's page"},
+  {"chant_uuid": "gregobase:6151", "why": "Dominican edition, different neume readings"},
+  {"chant_uuid": "gregobase:13578", "why": "English text (Palmer & Burgess)"},
+  {"chant_uuid": "gregobase:19049", "why": "English adaptation"}],
+ "index_fix": null,
+ "question": null}

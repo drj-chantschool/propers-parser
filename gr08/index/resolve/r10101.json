@@ -1,0 +1,11 @@
+{"row_id": 10101, "verdict": "link",
+ "chant_uuid": "gregobase:346",
+ "evidence": "page 428: Comm. IV, 'Per signum Crucis * de inimicis nostris libera nos, Deus noster. T. P. Alleluia.' gregobase:346 (Solesmes, mode 4, co, c3) matches text; opening e / gih g / ef efED, final cadence on 'noster' and the T.P. alleluia agree with the engraving by visual comparison. Not tied to source 1 (its sources are 2 p491 and 3).",
+ "rejected": [
+   {"chant_uuid": "gregobase:7913", "why": "Dominican version (same chant group 346), variant neumes and no T.P. alleluia in the gabc excerpt"},
+   {"chant_uuid": "gregobase:15429", "why": "Simplex, mode 8, different melody"},
+   {"chant_uuid": "gregobase:2868", "why": "antiphon, mode 8, different melody"},
+   {"chant_uuid": "gregobase:13472", "why": "English adaptation (Palmer & Burgess)"}
+ ],
+ "index_fix": null,
+ "question": null}

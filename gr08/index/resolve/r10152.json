@@ -1,0 +1,14 @@
+{
+ "row_id": 10152,
+ "verdict": "link",
+ "chant_uuid": "gregobase:479",
+ "evidence": "page 324: Comm. V 'Tu mandasti * mandata tua custodiri nimis: utinam dirigantur viae meae, ad custodiendas justificationes tuas.' gregobase:19552 (Vatican, co, mode 5, chant_group 479, no duplicateof) has the same text; its c3 opening (h hf~ hi h, fe~ gxfgf e) and closing 'tuas' figure agree with the engraving (visual comparison). It is not tied to any source (no source-1 entry for pp323-325), but it is a Vatican-version transcription without rhythmic signs, matching this Vatican edition. Index page and mode agree with the page. Director: switched 19552 -> 479 (same melody; neither is tied to source 1, so Solesmes is preferred).",
+ "rejected": [
+  {
+   "chant_uuid": "gregobase:19552",
+   "why": "Vatican transcription not tied to source 1; Solesmes preferred"
+  }
+ ],
+ "index_fix": null,
+ "question": null
+}

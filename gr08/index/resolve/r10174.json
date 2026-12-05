@@ -1,0 +1,13 @@
+{"row_id": 10174, "verdict": "link",
+ "chant_uuid": "gregobase:1311",
+ "evidence": "page p375: 'Ant. VI. Ad-orna * thalamum tuum, Sion, et suscipe Regem Christum: amplectere Mariam...' (processional antiphon, 2 Feb). Gregobase 1311 'Adorna thalamum' (mode 6, an, Solesmes) c3 AD(df) or(hhi) na(h.) matches the engraved opening and the final 'mundi' cadence; full text agrees. No Adorna chant is tied to source 1; 1311 is the closest edition (sources 2 and 3). chant_group_id 1311. Index mode, incipit and page are correct.",
+ "rejected": [{"chant_uuid": "gregobase:9667", "why": "Rossini simplified recitation-tone setting, different melody"},
+  {"chant_uuid": "gregobase:16354", "why": "Triplex (neumed) edition of the same chant, chant_group_id 1311; later edition"},
+  {"chant_uuid": "gregobase:13688", "why": "English adaptation (Palmer & Burgess)"},
+  {"chant_uuid": "gregobase:19656", "why": "English adaptation"},
+  {"chant_uuid": "gregobase:9561", "why": "responsory 'Adorna thalamum tuum', mode 8, different chant"},
+  {"chant_uuid": "gregobase:16970", "why": "responsory, mode 8"},
+  {"chant_uuid": "gregobase:16985", "why": "mode 8 responsory-form melody, different chant"},
+  {"chant_uuid": "gregobase:8254", "why": "hymn 'Adorna Sion thalamum', mode 4"}],
+ "index_fix": null,
+ "question": null}

@@ -1,0 +1,22 @@
+{
+ "row_id": 10153,
+ "verdict": "link",
+ "chant_uuid": "gregobase:3878",
+ "evidence": "GR08 p465: 'Comm. II.' 'Tu, puer, * prophéta Altíssimi vocáberis: praeíbis enim ante fáciem Dómini paráre vias ejus.'; gregobase:3878 (Vatican, co, mode 2, source 1 p465, chant_group 133) has the same text and f3 opening f hi / jijh / hhh and closing cadence as engraved. Index mode 1 disagrees with the printed II. Director: index p142* does print 1 (misprint); kept as printed, noted on the row.",
+ "rejected": [
+  {
+   "chant_uuid": "gregobase:133",
+   "why": "same communion, Solesmes edition with rhythmic signs; not the edition tied to this book"
+  },
+  {
+   "chant_uuid": "gregobase:5886",
+   "why": "Dominican version"
+  },
+  {
+   "chant_uuid": "gregobase:3570",
+   "why": "alleluia (p464), different chant"
+  }
+ ],
+ "index_fix": null,
+ "question": null
+}

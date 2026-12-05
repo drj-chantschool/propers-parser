@@ -1,0 +1,11 @@
+{"row_id": 10096, "verdict": "link",
+ "chant_uuid": "gregobase:782",
+ "evidence": "GR08 p311: Comm. I. 'Panis, * quem ego dedero, caro mea est pro saeculi vita.' (end of Dominica XV post Pentecosten). gregobase:782 (Solesmes, mode 1, co, group 782) has the same text and melody: c4 flat, Pa(d g hih) quem e(...)go de(...)de-ro; cadence vi(...)ta ending (ed) matches the engraving. No source-1 tie on pp310-312. Index mode and incipit agree with the page.",
+ "rejected": [
+  {"chant_uuid": "gregobase:19198", "why": "(T.P.) form with added alleluia; page prints none"},
+  {"chant_uuid": "gregobase:5825", "why": "Dominican version, different neumes"},
+  {"chant_uuid": "gregobase:14026", "why": "English text (Palmer & Burgess)"},
+  {"chant_uuid": "gregobase:19050", "why": "English adaptation"}
+ ],
+ "index_fix": null,
+ "question": null}

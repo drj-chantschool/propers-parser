@@ -1,0 +1,7 @@
+{"row_id": 10150, "verdict": "link",
+ "chant_uuid": "gregobase:3922",
+ "evidence": "GR08 p362 'Comm. VI. Tu es Petrus, * et super hanc petram aedificabo Ecclesiam meam.' (no alleluia). gregobase:3922 (Vatican, mode 6, co, tied to source 1 p362 and p470) matches: c4 TU f es df Pe fgff trus cdc opening and fg!hvGFg / gf close on 'meam'. chant_group_id 666, duplicateof NULL. Index mode and page are correct.",
+ "rejected": [{"chant_uuid": "gregobase:666", "why": "Solesmes edition of the same melody (adds rhythmic signs); the Vatican edition tied to this book's page is preferred"},
+              {"chant_uuid": "gregobase:509", "why": "Solesmes version with T.P. alleluia, which p362 does not print"}],
+ "index_fix": null,
+ "question": null}

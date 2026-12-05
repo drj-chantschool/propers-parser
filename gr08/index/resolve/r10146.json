@@ -1,0 +1,9 @@
+{"row_id": 10146, "verdict": "link", "chant_uuid": "gregobase:921",
+ "evidence": "Page p425: 'Comm. IV. Tanto tempore * vobíscum sum, et non cognovístis me? Philíppe, qui videt me, videt et Patrem, allelúia: non credis ... allelúia, allelúia.' gregobase 921 (co, mode 4, Solesmes, chant_group_id 921) has the same full text; by visual comparison its c4 opening (d fd f f ...) and final alleluia cadence agree with the engraving. Not tied to source 1 in gregobase. Index page and mode are correct.",
+ "rejected": [
+  {"chant_uuid": "gregobase:6774", "why": "Dominican version of the same communion (chant_group_id 921); this book's closer edition is Solesmes 921"},
+  {"chant_uuid": "gregobase:1101", "why": "Alleluia verse, mode 8 (the other chant on p425)"},
+  {"chant_uuid": "gregobase:13575", "why": "Palmer & Burgess English-text communion"},
+  {"chant_uuid": "gregobase:5194", "why": "Dominican responsory, not the communion"}
+ ],
+ "index_fix": null, "question": null}

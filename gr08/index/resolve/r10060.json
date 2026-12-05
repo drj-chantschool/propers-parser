@@ -1,0 +1,6 @@
+{"row_id": 10060, "verdict": "link", "chant_uuid": "gregobase:534",
+ "evidence": "page 423 (ending on 424): Comm. VIII 'Jacob autem * genuit Joseph virum Mariae, de qua natus est Jesus, qui vocatur Christus, alleluia...'; gregobase:534 (co, mode 8, Solesmes, chant_group_id 534) has the same text; opening h gh f fe / hh h hi i hgh and the cadence on 'Mariae' match the engraving, as does the 'Extra T.P. Christus' alternative on p424. Not tied to source 1 in gregobase (its sources are 2 and 3), so it is the closest edition. Index mode and incipit agree with the page.",
+ "rejected": [{"chant_uuid": "gregobase:7212", "why": "Dominican melody, mode 1, different neumes"},
+              {"chant_uuid": "gregobase:14050", "why": "English adaptation (Palmer & Burgess), not the Latin text"}],
+ "index_fix": null,
+ "question": null}

@@ -1,0 +1,22 @@
+{
+ "row_id": 9842,
+ "verdict": "link",
+ "chant_uuid": "gregobase:448",
+ "evidence": "page 428: Offert. II 'Dextera Domini * fecit virtutem ... narrabo opera Domini, alleluia.' gregobase:448 (of, mode 2, 'Dextera Domini... alleluia', chant_group 448) has the same full text including the closing alleluia; opening neumes (c4 e gh hiHG g ggg hihi) and the alleluia melisma (hi / g jjjj kJ G h jjj h jkjk / hih h) agree with the engraving. 448 is a Solesmes transcription (sources 2 and 3, not source 1), so rhythmic signs differ from this 1908 print. No index mode/incipit misprint seen.",
+ "rejected": [
+  {
+   "chant_uuid": "gregobase:1397",
+   "why": "Vatican, tied to source 1 pp57 and 170: ends at 'opera Domini' without the alleluia printed on p428"
+  },
+  {
+   "chant_uuid": "gregobase:47",
+   "why": "Solesmes form without the closing alleluia"
+  },
+  {
+   "chant_uuid": "gregobase:14203",
+   "why": "Offertoriale 1935 entry in the group of the form without alleluia (chant_group 47)"
+  }
+ ],
+ "index_fix": null,
+ "question": null
+}

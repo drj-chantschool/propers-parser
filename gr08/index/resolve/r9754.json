@@ -1,0 +1,8 @@
+{"row_id": 9754, "verdict": "link", "chant_uuid": "gregobase:250",
+ "evidence": "page p399 (running head Festa Martii 28): 'Tract. VIII. Fortitudo mea, * et laus mea Dominus, et factus est mihi in salutem: iste Deus meus, et glorificabo eum. V. Dominus quasi vir pugnator... V. Dominus conterens bella...'. gregobase:250 (Solesmes, tr, mode 8) has the same text and verses; opening d f fg ge fg D C d and cadence on 'eum' (ij hg, bx jj H G hi G F) agree with the engraving by visual comparison. Index mode 8, incipit and page are correct. chants row exists (chant_group_id 250). 250 is tied to source 2 (Graduale 1961, p468), not to source 1; no source-1 chant for this tract is listed on pp398-400.",
+ "rejected": [{"chant_uuid": "gregobase:4870", "why": "Dominican alleluia, mode 1, different melody"},
+              {"chant_uuid": "gregobase:7873", "why": "short responsory (rb), different genre and melody"},
+              {"chant_uuid": "gregobase:6353", "why": "Dominican antiphon 'Fortitudo mea et laus', mode 4, short text"},
+              {"chant_uuid": "gregobase:4920", "why": "Dominican antiphon, mode 6"}],
+ "index_fix": null,
+ "question": null}

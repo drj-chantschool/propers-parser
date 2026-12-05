@@ -12,28 +12,28 @@
   "strict_lanes": false
  },
  "state": {
-  "batch_id": 6,
+  "batch_id": 7,
   "batch_open": false,
-  "batch_started": "2026-12-04T23:49:06",
-  "batch_finished": "2026-12-04T23:51:44",
-  "next_due": "2026-12-04T23:53:44",
+  "batch_started": "2026-12-05T02:17:58",
+  "batch_finished": "2026-12-05T02:21:06",
+  "next_due": "2026-12-05T02:23:06",
   "limit_hits": 0,
   "batch_units": [
-   "r9615",
-   "r9631",
-   "r9632",
-   "r9639",
-   "r9654",
-   "r9657",
-   "r9680",
-   "r9687",
-   "r9692",
-   "r9693",
-   "r9694",
-   "r9701",
-   "r9703",
-   "r9704",
-   "r9718"
+   "r9726",
+   "r9732",
+   "r9748",
+   "r9754",
+   "r9766",
+   "r9781",
+   "r9785",
+   "r9795",
+   "r9799",
+   "r9806",
+   "r9807",
+   "r9818",
+   "r9833",
+   "r9842",
+   "r9855"
   ]
  },
  "lanes": {
@@ -1061,63 +1061,153 @@
   },
   "r9726": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:04",
+   "summary": {
+    "row_id": 9726
+   }
   },
   "r9732": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:04",
+   "summary": {
+    "row_id": 9732
+   }
   },
   "r9748": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:04",
+   "summary": {
+    "row_id": 9748
+   }
   },
   "r9754": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:04",
+   "summary": {
+    "row_id": 9754
+   }
   },
   "r9766": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:04",
+   "summary": {
+    "row_id": 9766
+   }
   },
   "r9781": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:04",
+   "summary": {
+    "row_id": 9781
+   }
   },
   "r9785": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:04",
+   "summary": {
+    "row_id": 9785
+   }
   },
   "r9795": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:04",
+   "summary": {
+    "row_id": 9795
+   }
   },
   "r9799": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:05",
+   "summary": {
+    "row_id": 9799
+   }
   },
   "r9806": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:05",
+   "summary": {
+    "row_id": 9806
+   }
   },
   "r9807": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:05",
+   "summary": {
+    "row_id": 9807
+   }
   },
   "r9818": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:05",
+   "summary": {
+    "row_id": 9818
+   }
   },
   "r9833": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:05",
+   "summary": {
+    "row_id": 9833
+   }
   },
   "r9842": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:05",
+   "summary": {
+    "row_id": 9842
+   }
   },
   "r9855": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 7,
+   "claimed_at": "2026-12-05T02:17:58",
+   "finished_at": "2026-12-05T02:21:05",
+   "summary": {
+    "row_id": 9855
+   }
   },
   "r9862": {
    "lane": "A",

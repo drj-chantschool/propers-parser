@@ -1,0 +1,13 @@
+{
+ "row_id": 9818,
+ "verdict": "link",
+ "chant_uuid": "gregobase:3580",
+ "evidence": "p476: 'Offert. IV. Calix * benedictionis, cui benedicimus, nonne communicatio sanguinis Christi est? Et panis quem frangimus, nonne participatio corporis Domini est?'; gregobase:3580 (Vatican, mode 4, of, source 1 p476, chant_group_id 320) has the same text, and its opening neumes match the engraving. Index p139* really prints mode 1 for 'Calix benedictionis'; the music page prints IV, so this is an index misprint. Keep the printed mode 1 on the row and record the misprint in notes (gr08/index/i139s.json, id 719).",
+ "rejected": [
+  {"chant_uuid": "gregobase:320", "why": "Same chant in the Solesmes version (mode 4, same chant group); the Vatican 3580 is tied to this edition's p476"},
+  {"chant_uuid": "gregobase:4955", "why": "Dominican, mode 3, different melody"},
+  {"chant_uuid": "gregobase:13650", "why": "Palmer & Burgess English adaptation"}
+ ],
+ "index_fix": null,
+ "question": null
+}

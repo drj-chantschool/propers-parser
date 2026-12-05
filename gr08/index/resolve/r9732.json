@@ -1,0 +1,6 @@
+{"row_id": 9732, "verdict": "link", "chant_uuid": "gregobase:3704",
+ "evidence": "p[70]: Tract. II 'Benedicite * Dominum, omnes Angeli ejus: potentes virtute,' continuing to p[71] (three verses, ends 'benedic anima mea * Domino'). gregobase:3704 (Vatican, tr, mode 2, source 1 p[70]) matches text; opening neumes f f f efEC efe/fgf and the 'Domi-num' melisma agree with the engraving. gregobase incipit is misspelled 'Benedicte Dominum' (its gabc reads BENEDICITE).",
+ "rejected": [{"chant_uuid": "gregobase:949", "why": "same tract in the Solesmes edition (GR 1961 p.[87] / LU p.1276, with rhythmic signs); the Vatican transcription tied to this book is preferred"},
+              {"chant_uuid": "gregobase:13771", "why": "Palmer & Burgess English adaptation"}],
+ "index_fix": null,
+ "question": null}

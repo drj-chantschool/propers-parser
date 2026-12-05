@@ -1,0 +1,7 @@
+{"row_id": 9748, "verdict": "link",
+ "chant_uuid": "gregobase:3573",
+ "evidence": "page 441: Tract. II 'Ego autem * sum vermis, et non homo: ... plebis. V. Omnes vidéntes me ... V. Sicut aqua ... in médio ventris * mei.' (SS. Cordis Jesu). gregobase 3573 (Vatican, tr, mode 2, source 1 p441) has the same full text and both verses; opening (f3) E(f)GO(efEC) au(efef)tem(gf) and the 'plebis' cadence agree with the engraving. gregobase incipit is stored as 'Ego autem cum', but its gabc reads 'Ego autem, sum vermis'.",
+ "rejected": [{"chant_uuid": "gregobase:3227", "why": "same opening words but an Alleluia verse (office-part al, 'Alleluia. V. Ego autem sum vermis'), different genre and melody"},
+              {"chant_uuid": "gregobase:3661", "why": "tract 'Ego autem cum mihi molesti essent', mode 8, different text"}],
+ "index_fix": null,
+ "question": null}

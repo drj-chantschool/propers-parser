@@ -1,0 +1,9 @@
+{"row_id": 9785, "verdict": "link", "chant_uuid": "gregobase:3926",
+ "evidence": "p360 'Tract. II' T drop-cap, 'Tu es * Petrus, et super hanc petram aedificabo Ecclesiam meam', continuing to 'et in coelis' on p361; index mode 2 and page 360 agree. gregobase:3926 (Vatican, tr, mode 2, source 1 p360; chant_group_id 1029) matches on text, its four versicles, and the opening neumes and first cadence as engraved.",
+ "rejected": [
+  {"chant_uuid": "gregobase:1029", "why": "Same tract in the Solesmes edition (same group); 3926 is the edition tied to this book's page"},
+  {"chant_uuid": "gregobase:7023", "why": "Dominican version, different neumes (plain opening 'Tu es' on f)"},
+  {"chant_uuid": "gregobase:3657", "why": "Alleluia 'Tu es Petrus' at the top of p360, not the tract"}
+ ],
+ "index_fix": null,
+ "question": null}

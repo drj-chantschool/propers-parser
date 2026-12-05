@@ -1,0 +1,13 @@
+{
+  "row_id": 9855,
+  "verdict": "link",
+  "chant_uuid": "gregobase:993",
+  "evidence": "p312-313: Offert. VI 'Domine, * in auxilium meum respice: confundantur et revereantur, qui quaerunt animam meam, ut auferant eam: Domine, in auxilium meum respice.' gregobase 993 (Solesmes, mode 6, of) has the same full text including the repeat; opening f fff cd / c d ff gf fg and the 'me-um' figure match the engraving. Mode and incipit agree with the index. 993 has no gregobase source 1 page row (sources 2 and 3 only); chant_group_id 993.",
+  "rejected": [
+    {"chant_uuid": "gregobase:18128", "why": "Solesmes 1935 Offertoriale form with added verses 1-2, which p312-313 does not print (same group 993)"},
+    {"chant_uuid": "gregobase:13685", "why": "English adaptation ('Look down, O Lord', Palmer & Burgess)"},
+    {"chant_uuid": "gregobase:6744", "why": "Dominican, mode 2, different melody"}
+  ],
+  "index_fix": null,
+  "question": null
+}

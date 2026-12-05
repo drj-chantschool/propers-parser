@@ -1,0 +1,12 @@
+{"row_id": 9807, "verdict": "unmatched",
+ "chant_uuid": null,
+ "evidence": "page 443: 'Offert. VIII. Benedic * ánima mea Dómino, et noli oblivísci omnes retributiónes ejus, qui replet in bonis desidérium † tuum, allelúia. † Post Sept. tuum.' Index mode 8, incipit and page agree. Source 1 has only Improperium (3604) on p443; no gregobase chant with this text matches in mode 8.",
+ "rejected": [
+  {"chant_uuid": "gregobase:18183", "why": "Cistercian 'Benedic anima mea... qui replet', mode 5, opening BE(d)ne(f)dic(hh) unlike the engraved opening melisma; no alleluia"},
+  {"chant_uuid": "gregobase:1359", "why": "Solesmes 'Benedic anima mea', mode 5, different text (... et renovabitur sicut aquilae juventus tua)"},
+  {"chant_uuid": "gregobase:4303", "why": "Dominican variant of the mode 5 'et renovabitur' offertory"},
+  {"chant_uuid": "gregobase:1815", "why": "Vatican p87 'Benedic... et renovabitur', mode 5, different text"},
+  {"chant_uuid": "gregobase:17672", "why": "Offertoriale 1935 'et renovabitur', mode 5, different text"}
+ ],
+ "index_fix": null,
+ "question": null}

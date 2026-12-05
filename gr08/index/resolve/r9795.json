@@ -1,0 +1,7 @@
+{"row_id": 9795, "verdict": "link",
+ "chant_uuid": "gregobase:3494",
+ "evidence": "page [207] (Missa votiva pro Fidei Propagatione): Offert. V. 'Afferte * Domino, patriae gentium, afferte Domino gloriam et honorem... in atrio sancto ejus'; mode, office-part (of) and text match the index; gregobase:3494 (Vatican, mode 5, group 1277) gabc opening h fh hhh hv hhh / Domino f!hhhjvIH and the ending on d match the engraving. gregobase source 1 lists it at [206], but on this scan the drop cap is on [207] (the top of [207] is the end of the preceding alleluia).",
+ "rejected": [{"chant_uuid": "gregobase:1277", "why": "same melody, Solesmes edition (sources 2 and 3), not this book's Vatican form"},
+              {"chant_uuid": "gregobase:6547", "why": "Dominican version"}],
+ "index_fix": null,
+ "question": null}

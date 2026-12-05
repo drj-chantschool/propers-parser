@@ -1,0 +1,8 @@
+{"row_id": 9806, "verdict": "link",
+ "chant_uuid": "gregobase:1815",
+ "evidence": "p87 (Feria VI Quatuor Temporum Quadragesimae), Offert. V: 'Benedic * anima mea Domino, et noli oblivisci omnes retributiones ejus: et renovabi-', continuing on p88 'tur, sicut aquilae, juventus tua'. gregobase:1815 (Vatican, of, mode 5, source 1 p87) opening c3 d f hh, * hihi... and cadence at 'ejus' match the engraving. Index misprint: p139* prints mode 4 for this entry (id 707) but p87 engraves V; keep printed 4 and add a note to the row.",
+ "rejected": [{"chant_uuid": "gregobase:17672", "why": "same chant group, but Offertoriale 1935 edition; 1815 is this edition and page"},
+  {"chant_uuid": "gregobase:1359", "why": "'Benedic anima mea' Solesmes, not tied to this edition; separate chant group"},
+  {"chant_uuid": "gregobase:18183", "why": "Cistercian '... qui replet', different text continuation"}],
+ "index_fix": null,
+ "question": null}

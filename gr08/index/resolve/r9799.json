@@ -1,0 +1,10 @@
+{"row_id": 9799, "verdict": "link", "chant_uuid": "gregobase:1448",
+ "evidence": "p243 (In Ascensione Domini): Offert. I. 'Ascendit * Deus in jubilatione, Dominus in voce tu-' (continues overleaf); opening dcd d-ew-f gh and the (:) cadence on 'jubilatione' agree with the engraving; gregobase 1448 is Vatican, of, mode 1, tied to source 1 p243, chant_group_id 211. Index mode and incipit agree with the page.",
+ "rejected": [
+  {"chant_uuid": "gregobase:211", "why": "same chant in the Solesmes edition (group 211), not tied to this book's page"},
+  {"chant_uuid": "gregobase:19280", "why": "Offertoriale 1935 edition with added verses"},
+  {"chant_uuid": "gregobase:6403", "why": "Dominican version; reads 'et Dominus' with different neumes"},
+  {"chant_uuid": "gregobase:1386", "why": "Alleluia mode 4 on the same page, a different chant"}
+ ],
+ "index_fix": null,
+ "question": null}

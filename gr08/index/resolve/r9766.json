@@ -1,0 +1,14 @@
+{
+ "row_id": 9766,
+ "verdict": "link",
+ "chant_uuid": "gregobase:3611",
+ "evidence": "INDEX PAGE MISPRINT: p138* prints '8 Meum est consilium ... [185]' (row parsed correctly; keep printed), but [185] has no such tract (July 19 propers: end of a gradual V. 'Jucundus homo' and an Alleluia). The chant is on [158]-[159] (Pro aliq. locis, April 26): 'Tract. VIII. Meum est * consilium, et aequitas, mea est prudentia, mea est fortitudo' with VV. 'Ego diligentes me', 'In viis justitiae', 'Ut ditem'. gregobase:3611 (Vatican, mode 8, tr, source 1 p[158], chant_group_id 412) has the same text; opening g g hih g hhg and the ending 'repleam' agree with the engraving. Record the page misprint in row notes via gr08/index/i138s.json (id 668).",
+ "rejected": [
+  {
+   "chant_uuid": "gregobase:412",
+   "why": "same chant in the Solesmes edition (source 2 p29**); 3611 is the edition tied to this book"
+  }
+ ],
+ "index_fix": null,
+ "question": null
+}

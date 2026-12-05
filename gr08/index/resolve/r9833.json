@@ -1,0 +1,7 @@
+{"row_id": 9833, "verdict": "link", "chant_uuid": "gregobase:3471",
+ "evidence": "p334 (Dom. XXIII post Pentecosten) prints Offert. II 'De profundis * clamavi ad te, Domine: Domine exaudi orationem meam:' (continues past the page foot); gregobase:3471 is Vatican, mode 2, of, source 1 p334; same text, and its f3-clef opening (c, e, fhf/hhh on '-fun-') agrees with the engraving. chants row present, group 986. No index misprint: mode, incipit and page agree with the page.",
+ "rejected": [{"chant_uuid": "gregobase:986", "why": "Solesmes edition of the same offertory (adds rhythmic signs); 3471 is this book's own edition and page"},
+              {"chant_uuid": "gregobase:6740", "why": "Dominican version, variant melody"},
+              {"chant_uuid": "gregobase:3829", "why": "mode 7 Alleluia V. De profundis, also on p334; wrong part and mode (index row 9516)"}],
+ "index_fix": null,
+ "question": null}

@@ -1,0 +1,30 @@
+{
+ "row_id": 9353,
+ "verdict": "link",
+ "chant_uuid": "gregobase:1108",
+ "evidence": "GR08 p327 (cont. p328), Dom. XXI post Pent.: Grad. II 'Domine, * refugium factus es nobis' V. 'Priusquam montes fierent'. gabc 1108 (Solesmes, mode 2, gr, group 1108) matches opening c3 egf f f, the verse underlay (long melisma on 'fi-', recitation 'e-rent, aut formaretur' on i), 'ter-ra et orbis' (hh h h) and final 'Deus'. No source-1 edition of this gradual exists in gregobase.",
+ "rejected": [
+  {
+   "chant_uuid": "gregobase:20552",
+   "why": "Solesmes 1974 (group 20570): same chant, but verse differs from the print: 'fi-e-rent' melisma moved onto 'aut', 'terra et orbis' underlaid differently. Preferred 1108 as closest edition despite the usual 1974 preference."
+  },
+  {
+   "chant_uuid": "gregobase:16146",
+   "why": "Triplex adiastematic-annotated edition; not preferred"
+  },
+  {
+   "chant_uuid": "gregobase:16270",
+   "why": "Triplex edition; not preferred"
+  },
+  {
+   "chant_uuid": "gregobase:14029",
+   "why": "English adaptation (Palmer & Burgess)"
+  },
+  {
+   "chant_uuid": "gregobase:6881",
+   "why": "Dominican responsory, not the Roman gradual"
+  }
+ ],
+ "index_fix": null,
+ "question": null
+}

@@ -1,0 +1,10 @@
+{"row_id": 9434, "verdict": "link",
+ "chant_uuid": "gregobase:1771",
+ "evidence": "page 303 (Dom. XIII post Pent.): 'Grad. V.' 'Respice, * Domine, in testamentum tu-um', continuing p304 'et animas pauperum tuorum ne obliviscaris in finem. V. Exsurge Domine'. gregobase 1771 (Vatican, mode 5, gr, source 1 p303, chant_group 1232): c4 opening RE(ff) SPI(f) CE(gh), Do(h)mi(fg)ne and 'in finem' cadence agree with the engraving; mode and part match the index row",
+ "rejected": [{"chant_uuid": "gregobase:1232", "why": "same gradual in the Solesmes edition; 1771 is the edition tied to this book's page"},
+   {"chant_uuid": "gregobase:1588", "why": "introit Respice Domine, mode 7 (the other chant on p303, index row 9257)"},
+   {"chant_uuid": "gregobase:5270", "why": "Dominican responsory, different book and part"},
+   {"chant_uuid": "gregobase:16285", "why": "Triplex edition of the same gradual"},
+   {"chant_uuid": "gregobase:13479", "why": "English adaptation (Palmer & Burgess)"}],
+ "index_fix": null,
+ "question": null}

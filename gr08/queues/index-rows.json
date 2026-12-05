@@ -12,28 +12,28 @@
   "strict_lanes": false
  },
  "state": {
-  "batch_id": 2,
+  "batch_id": 3,
   "batch_open": false,
-  "batch_started": "2026-12-04T16:52:11",
-  "batch_finished": "2026-12-04T16:54:50",
-  "next_due": "2026-12-04T16:56:50",
+  "batch_started": "2026-12-04T19:10:24",
+  "batch_finished": "2026-12-04T19:12:59",
+  "next_due": "2026-12-04T19:14:59",
   "limit_hits": 0,
   "batch_units": [
-   "r9225",
-   "r9226",
-   "r9234",
-   "r9238",
-   "r9253",
-   "r9257",
-   "r9260",
-   "r9261",
-   "r9263",
-   "r9266",
-   "r9276",
-   "r9277",
-   "r9278",
-   "r9279",
-   "r9282"
+   "r9292",
+   "r9311",
+   "r9313",
+   "r9314",
+   "r9323",
+   "r9324",
+   "r9349",
+   "r9353",
+   "r9386",
+   "r9393",
+   "r9394",
+   "r9430",
+   "r9431",
+   "r9434",
+   "r9447"
   ]
  },
  "lanes": {
@@ -566,63 +566,168 @@
   },
   "r9292": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:23",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9311": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:25",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9313": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:26",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9314": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:27",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9323": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:29",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9324": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:30",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9349": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:31",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9353": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:33",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9386": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:34",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9393": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:35",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9394": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:37",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9430": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:38",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9431": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:39",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9434": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:41",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9447": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 3,
+   "claimed_at": "2026-12-04T19:10:24",
+   "finished_at": "2026-12-04T19:12:42",
+   "summary": {
+    "rows": 1,
+    "verdict": "link"
+   }
   },
   "r9473": {
    "lane": "A",

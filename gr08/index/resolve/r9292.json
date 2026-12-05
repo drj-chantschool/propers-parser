@@ -1,0 +1,6 @@
+{"row_id": 9292, "verdict": "link", "chant_uuid": "gregobase:450",
+ "evidence": "page p319 (Sabbato Quatuor Temp. Septembris): Intr. II 'Venite, * adoremus Deum, et procidamus ante Dominum...' Ps. Venite exsultemus; gabc 450 (Solesmes, in, mode 2) opening c3 h hi efd | e f hhi h hjIH and cadence 'nos: e.' match the engraving; same text. No gregobase source 1 row on pp318-320, so the Solesmes edition is linked. chant_group_id 450.",
+ "rejected": [{"chant_uuid": "gregobase:5307", "why": "Dominican version (duplicateof 450), different neumes and clef"},
+              {"chant_uuid": "gregobase:10936", "why": "Simplex 'Venite adoremus eum', mode 8, different text and melody"}],
+ "index_fix": null,
+ "question": null}

@@ -1,0 +1,26 @@
+{
+ "row_id": 9447,
+ "verdict": "link",
+ "chant_uuid": "gregobase:1797",
+ "evidence": "page p42: Grad. III 'Speciosus * forma prae filiis hominum ... in labiis tuis. V. Eructavit cor meum' (Dom. infra Oct. Nativitatis); gabc 1797 c3 e fhg h h opening and 'tuis' cadence match the engraving; mode 3, gr; Vatican, tied to source 1 p42; chant_group_id 1308",
+ "rejected": [
+  {
+   "chant_uuid": "gregobase:1354",
+   "why": "Speciosus with the verse Filiae regum; this page prints the verse Eructavit"
+  },
+  {
+   "chant_uuid": "gregobase:1308",
+   "why": "same chant, Solesmes edition; the source 1 Vatican edition is preferred"
+  },
+  {
+   "chant_uuid": "gregobase:6753",
+   "why": "Dominican responsory, mode 2"
+  },
+  {
+   "chant_uuid": "gregobase:8186",
+   "why": "antiphon, mode 1, different melody"
+  }
+ ],
+ "index_fix": null,
+ "question": null
+}

@@ -1,0 +1,7 @@
+{"row_id": 9323, "verdict": "link", "chant_uuid": "gregobase:547",
+ "evidence": "page p306: Grad. V 'Bonum est * confidere in Domino, quam confidere in homine', V/. 'Bonum est sperare in Domino, quam sperare * in principibus' (p307). gregobase 547 (mode 5, gr, Solesmes, chant_group_id 547, duplicateof null) has the same text; opening c4 ff fg fef, con(f) fi(bflat) ... and cadence hó-mi-ne g gff dec agree with the engraving. No source-1 edition of this chant on pp305-307, so the Solesmes one is linked.",
+ "rejected": [{"chant_uuid": "gregobase:7119", "why": "Dominican version of the same gradual; melodic variants, not this edition's family"},
+   {"chant_uuid": "gregobase:13594", "why": "Palmer & Burgess English adaptation"},
+   {"chant_uuid": "gregobase:1338", "why": "different text: Bonum est confiteri"}],
+ "index_fix": null,
+ "question": null}

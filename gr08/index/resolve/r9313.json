@@ -1,0 +1,8 @@
+{"row_id": 9313, "verdict": "link",
+ "chant_uuid": "gregobase:1044",
+ "evidence": "GR08 p314: Grad. I 'Beata gens, * cujus est Dominus Deus eorum', V. 'Verbo Domini coeli firmati sunt', ending on p315 'virtus * eorum'. gabc 1044 (mode 1, gr, Solesmes; GR 1961 p366, LU p1048) has the same text; opening (c4 d ff gffe fhG'Fg d) and the 'sibi' cadence match the engraving. Source 1 has no Beata gens tied to pp313-315.",
+ "rejected": [{"chant_uuid": "gregobase:7138", "why": "Dominican version (office-part re), its own melodic readings"},
+              {"chant_uuid": "gregobase:13598", "why": "Palmer & Burgess English text adaptation"},
+              {"chant_uuid": "gregobase:16265", "why": "Triplex edition in the same chant group 1044; Solesmes 1044 preferred"}],
+ "index_fix": null,
+ "question": null}

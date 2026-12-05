@@ -1,0 +1,8 @@
+{"row_id": 9324, "verdict": "link",
+ "chant_uuid": "gregobase:1338",
+ "evidence": "page 309 (Dom. XV post Pent.): Grad. V 'Bonum est * confiteri Domino: et psallere nomini tuo, Altissime. V. Ad annuntiandum mane misericordiam tuam, et veritatem [p310] tuam per noctem.' gabc 1338 (Solesmes, mode 5, gr) has the same text; opening c4 ff fg ff d ff ... and 'confiteri' f h jh jjj agree with the engraving, as does the 'per noctem' close on p310 (visual comparison). No source-1 edition on pp308-310, so Solesmes linked.",
+ "rejected": [{"chant_uuid": "gregobase:19779", "why": "Liber Gradualis edition of the same chant (chant group 1338); Solesmes preferred"},
+              {"chant_uuid": "gregobase:13441", "why": "Palmer & Burgess English adaptation ('It is good to give thanks')"},
+              {"chant_uuid": "gregobase:547", "why": "different text: 'Bonum est confidere'"}],
+ "index_fix": null,
+ "question": null}

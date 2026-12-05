@@ -1,0 +1,18 @@
+{
+ "row_id": 9314,
+ "verdict": "link",
+ "chant_uuid": "gregobase:3762",
+ "evidence": "The index (p133*) does print '5 Beatus vir... cujus [195]', but the chant is not there: [195] has the end of an alleluia and the tract 'Laudate Dominum omnes Angeli' (S. Raphael), and [194]/[196] do not have it either. It begins at the foot of p. [153] (Festa Aprilis 16, 'Extra Tempus Paschale', Grad. V, 'BEATUS vir, * cujus est nomen Domini') and continues on [154] ('spes ejus ... falsas. V. Ego autem mendicus sum ... Adjutor meus ... tu es'). gregobase:3762 (Vatican, gr, mode 5) is tied to source 1 at [153]; its c4 opening d ff ge fd gef and the cadences at 'falsas' and 'tu es' agree with the engraving by visual comparison. chants row present, group 1327, duplicateof null. | director: printed page [195] kept (misprint for [153]), noted on index row 228.",
+ "rejected": [
+  {
+   "chant_uuid": "gregobase:1327",
+   "why": "same chant in the Solesmes edition (same group 1327), tied to source 2; the Vatican edition tied to this book's page is preferred"
+  },
+  {
+   "chant_uuid": "gregobase:3735",
+   "why": "'Beatus vir qui timet', different text (index row 229)"
+  }
+ ],
+ "index_fix": null,
+ "question": null
+}

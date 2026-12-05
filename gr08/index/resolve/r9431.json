@@ -1,0 +1,7 @@
+{"row_id": 9431, "verdict": "link",
+ "chant_uuid": "gregobase:3917",
+ "evidence": "page [181]: Grad. V 'Reliqui * domum meam, dimisi haereditatem meam. V. Quia bonum mihi est adhaerere Deo: ponere in Domino Deo * spem meam'. gregobase:3917 (gr, mode 5, Vatican) is tied to source 1 p[181] and has the same text; opening d / ffg / f, f gh~ and the 'meam' cadence ending ed, plus the verse start in c3 (d d fe eh), agree with the engraving. Its incipit field reads 'Relinqui domum' (gregobase typo; the gabc text itself reads RE-LI-QUI). chants row present, group 3917, duplicateof null.",
+ "rejected": [{"chant_uuid": "gregobase:3489", "why": "introit, mode 1, same incipit but different chant"},
+              {"chant_uuid": "gregobase:895", "why": "Solesmes edition of that mode 1 introit"}],
+ "index_fix": null,
+ "question": null}

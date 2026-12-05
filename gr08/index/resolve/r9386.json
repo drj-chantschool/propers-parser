@@ -1,0 +1,7 @@
+{"row_id": 9386, "verdict": "link", "chant_uuid": "gregobase:3946",
+ "evidence": "page 440: rubric 'In Missis votivis post Septuagesimam', Grad. V. 'Improperium * exspectavit cor meum, et miseriam. V/. Et sustinui qui simul contristaretur ... et non inveni'. gabc 3946 (c3, Vatican, gr, source 1 p440, group 3946) matches text, opening (dd d, flat, dc e-fg) and final cadence on 'inveni'. Printed mode V agrees with the index and the F final; gregobase's mode field says 2, which appears wrong.",
+ "rejected": [{"chant_uuid": "gregobase:3647", "why": "mode 2 melody (f3 clef), text 'qui simul mecum contristaretur' with V/. Dederunt; not what p440 prints, although source 1 lists it at p440 as well as p[79]"},
+  {"chant_uuid": "gregobase:780", "why": "Solesmes edition of the same chant as 3647"},
+  {"chant_uuid": "gregobase:5089", "why": "Dominican offertory, mode 8"}],
+ "index_fix": null,
+ "question": null}

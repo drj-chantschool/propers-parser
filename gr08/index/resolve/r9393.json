@@ -1,0 +1,10 @@
+{"row_id": 9393, "verdict": "link", "chant_uuid": "gregobase:8287",
+ "evidence": "GR08 p390 (S. Gregorii I, 12 Mar), Grad. III 'Juravit * Dominus, et non paenitebit eum: Tu es sacerdos in aeternum,' continuing p391 'secundum ordinem Melchisedech. V. Dixit Dominus Domino meo: Sede a dextris meis.' gregobase:8287 (gr, mode 3, Solesmes; source 4 p486; chant_group_id 8287) has the same text; opening (c4 fv.ffff_c d!ewf_e fffd/fff) and the first cadence on 'Dominus' match the engraving. No source-1 edition of this chant on p389-391.",
+ "rejected": [
+  {"chant_uuid": "gregobase:13503", "why": "Palmer & Burgess English adaptation ('The Lord hath sworn'), not the Latin chant"},
+  {"chant_uuid": "gregobase:6123", "why": "Dominican responsory, different office-part and melodic version"},
+  {"chant_uuid": "gregobase:1187", "why": "alleluia (mode 1), not the gradual"},
+  {"chant_uuid": "gregobase:684", "why": "introit (mode 7), not the gradual"}
+ ],
+ "index_fix": null,
+ "question": null}

@@ -1,0 +1,34 @@
+{
+ "row_id": 9394,
+ "verdict": "link",
+ "chant_uuid": "gregobase:3823",
+ "evidence": "GR08 p363 (SS. Marii, Marthae, Audifacis et Abachum): Grad. V 'Justorum * animae in manu Dei sunt: et non tanget illos tormentum malitiae. V/. Visi sunt oculis insipientium'. gregobase:3823 (Vatican, mode 5, gr, source 1 p363, chant_group_id 3823) matches in text and mode; opening c4 d ff fh ixhiHG hggfg and verse melisma on 'sunt' agree with the engraving.",
+ "rejected": [
+  {
+   "chant_uuid": "gregobase:98",
+   "why": "Solesmes edition of the same Gradual (group 3823); the Vatican edition tied to this book's page is preferred"
+  },
+  {
+   "chant_uuid": "gregobase:13920",
+   "why": "Palmer & Burgess English adaptation"
+  },
+  {
+   "chant_uuid": "gregobase:9870",
+   "why": "Dominican responsory, different edition and use"
+  },
+  {
+   "chant_uuid": "gregobase:836",
+   "why": "Alleluia, mode 1"
+  },
+  {
+   "chant_uuid": "gregobase:835",
+   "why": "Offertory, mode 1"
+  },
+  {
+   "chant_uuid": "gregobase:209",
+   "why": "Communion, mode 3"
+  }
+ ],
+ "index_fix": null,
+ "question": null
+}

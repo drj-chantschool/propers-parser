@@ -1,0 +1,8 @@
+{"row_id": 9430, "verdict": "link",
+ "chant_uuid": "gregobase:472",
+ "evidence": "page p317: 'Grad. V.' Quis sicut Dóminus * Deus noster, qui in altis hábitat (Feria IV Q.T. Septembris, Post Lectionem), V. Súscitans, ending 'pauperem' on p318. gregobase:472 (Solesmes, gr, mode 5, group 472) opens c4 QUis(d) sic(ff) ut(gh) Dó(hfgFED gefg) mi(f) nus(f) De(fgh) us(hghg) no(fghGFg) ster(gf), matching the engraving, with the c3 change at the verse as printed. No source-1 (this edition) entry on pp316-318, so the Solesmes edition is used (source 2 p369).",
+ "rejected": [{"chant_uuid": "gregobase:5616", "why": "Dominican version (office-part re), different neumes; Solesmes preferred"},
+              {"chant_uuid": "gregobase:430", "why": "alleluia, mode 3, different chant"},
+              {"chant_uuid": "gregobase:3583", "why": "alleluia, mode 3, different chant"}],
+ "index_fix": null,
+ "question": null}

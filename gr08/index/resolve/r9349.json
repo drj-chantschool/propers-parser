@@ -1,0 +1,7 @@
+{"row_id": 9349, "verdict": "link", "chant_uuid": "gregobase:3824",
+ "evidence": "page 402: 'Grad. IV. DOLOROSA * et lacrimábilis es, Virgo María...' under Septem Dolorum B.M.V.; gabc c4 fe fg g gv.ff/ded and the 'Redemptóris' cadence agree with the engraving; 3824 is Vatican, gr, mode 4, tied to source 1 p402. Index p134* prints mode 1 (checked on the image) while the chant page prints IV: index misprint, printed value kept; record it in the row's notes via gr08/index/i134s.json (id 262).",
+ "rejected": [{"chant_uuid": "gregobase:1383", "why": "Solesmes edition of the same chant (same group 1383); the Vatican edition tied to this page is preferred"},
+              {"chant_uuid": "gregobase:5248", "why": "Dominican version, mode 1, variant neumes and cadence; not this book's edition"},
+              {"chant_uuid": "gregobase:13878", "why": "English adaptation (Palmer & Burgess)"}],
+ "index_fix": null,
+ "question": null}

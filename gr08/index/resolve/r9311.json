@@ -1,0 +1,10 @@
+{"row_id": 9311, "verdict": "link",
+ "chant_uuid": "gregobase:3483",
+ "evidence": "page [24]: Grad. V 'Anima nostra, * sicut passer, erepta est de laqueo venantium. V/. Laqueus contritus est...', ending 'terram' on [25]; gregobase 3483 (Vatican, gr, mode 5, source 1 p[24]) matches text, opening neumes (c3 dd d d ded//dd ...) and final cadence on [25]; chants row exists, chant_group_id 432",
+ "rejected": [{"chant_uuid": "gregobase:432", "why": "Solesmes edition of the same gradual; the source-1 edition 3483 is preferred"},
+  {"chant_uuid": "gregobase:1287", "why": "different gradual (Anima... sustinet)"},
+  {"chant_uuid": "gregobase:13683", "why": "Palmer & Burgess English adaptation (also 13738)"},
+  {"chant_uuid": "gregobase:1699", "why": "offertory, mode 2"},
+  {"chant_uuid": "gregobase:4948", "why": "Dominican responsory-type version"}],
+ "index_fix": null,
+ "question": null}

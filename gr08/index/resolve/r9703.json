@@ -1,0 +1,7 @@
+{"row_id": 9703, "verdict": "link",
+ "chant_uuid": "gregobase:1246",
+ "evidence": "page 307 (Dominica XIV post Pentecosten): mode VII Alleluia, V. 'Venite, exsultemus Domino: jubilemus Deo salutari * nostro.'; gregobase:1246 (al, mode 7, Solesmes, chant_group 1246, no duplicateof) has the same text; its c2 opening, the 'Ve-ni-te' and 'Domino' figures and the closing jubilus cadence '(fffvD'Cd_eddc.)' agree with the engraving (visual comparison of figures, not every neume). Not tied to source 1 (its sources are 2 p358 and 3 p1038); no Vatican-version transcription found by incipit or text search. Index page, mode and incipit agree with the page.",
+ "rejected": [{"chant_uuid": "gregobase:5068", "why": "Dominican version: same text, different melody (c3, 'Al(e)le(e)lu(ehg//ij)ia')"},
+              {"chant_uuid": "gregobase:13776", "why": "Palmer & Burgess English adaptation ('O come, let us sing unto the Lord'): different words"}],
+ "index_fix": null,
+ "question": null}

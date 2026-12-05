@@ -1,0 +1,5 @@
+{"row_id": 9657, "verdict": "link", "chant_uuid": "gregobase:3924",
+ "evidence": "page 480: Alleluia marked I., V. 'Repleti fructu justitiae per Jesum Christum, in gloriam et laudem * Dei.' gregobase:3924 (Vatican, mode 1, office-part al, tied to source 1 p480, chant_group_id 96) has the same full text; its c4 opening (c!df f/gvEDfv//efd) and final melisma on 'Dei' agree with the engraving. The index's printed mode 8 is a misprint for 1; the row keeps the printed value.",
+ "rejected": [{"chant_uuid": "gregobase:96", "why": "Solesmes edition of the same melody (same chant_group_id 96); 3924 is the edition tied to this book's page"}, {"chant_uuid": "gregobase:6558", "why": "Dominican version, mode 4, different melody"}],
+ "index_fix": null,
+ "question": null}

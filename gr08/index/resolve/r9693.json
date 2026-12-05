@@ -1,0 +1,10 @@
+{"row_id": 9693, "verdict": "link",
+ "chant_uuid": "gregobase:3608",
+ "evidence": "p347 foot: mode I Alleluia (Festa Decembris 8); p348: V. 'Tota pulchra es, Maria: et macula originalis non est in te.' gregobase 3608 (Vatican, al, mode 1, source 1 p347, chant_group_id 1057) matches text, opening neumes (c4 d ff gf, ed) and the verse opening and final 'te' melisma. Index p137* itself prints 'pulcra' (body p348 has 'pulchra'); printed index spelling kept.",
+ "rejected": [
+  {"chant_uuid": "gregobase:1057", "why": "same chant, Solesmes edition (group 1057); the Vatican 3608 is tied to this book's p347"},
+  {"chant_uuid": "gregobase:4982", "why": "Dominican melody, different neumes"},
+  {"chant_uuid": "gregobase:14041", "why": "English adaptation (Palmer & Burgess), different words"}
+ ],
+ "index_fix": null,
+ "question": null}

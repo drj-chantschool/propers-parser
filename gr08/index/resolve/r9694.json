@@ -1,0 +1,9 @@
+{"row_id": 9694, "verdict": "link",
+ "chant_uuid": "gregobase:3657",
+ "evidence": "page 360 (Festa Januarii 18): mode II 'Alleluia. * ij. V/. Tu es Petrus, et super hanc petram aedificabo Ecclesiam * meam.', followed by the post-Septuagesima Tract. gregobase:3657 (Vatican, al, mode 2, tied to source 1 pp. 360 and 469; chant_group 228; duplicateof null): same text; visual comparison of alleluia opening, jubilus, verse opening and closing 'meam' cadence with the engraving agrees. Index page, mode and incipit are correct.",
+ "rejected": [{"chant_uuid": "gregobase:228", "why": "same melody in the Solesmes edition; 3657 is this book's own edition"},
+              {"chant_uuid": "gregobase:13743", "why": "English-text adaptation (Palmer & Burgess)"},
+              {"chant_uuid": "gregobase:6296", "why": "Dominican melody, mode 8"},
+              {"chant_uuid": "gregobase:3926", "why": "the Tract printed below on p. 360, not the alleluia (index row 9785)"}],
+ "index_fix": null,
+ "question": null}

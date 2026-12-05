@@ -1,0 +1,10 @@
+{"row_id": 9718, "verdict": "link",
+ "chant_uuid": "gregobase:1402",
+ "evidence": "page 249 (Dominica Pentecostes), 'Sequent. I.' 'VENI Sancte Spiritus, Et emitte coelitus Lucis tuae' continuing on p250 'radium'. gregobase:1402 (Veni Sancte Spiritus et emitte, se, mode 1, Vatican) is tied to source 1 p249; its opening (c d e f ed c d / f g h ixi hvGF g h) and the 'radium' cadence and p250 strophes agree with the engraving by visual comparison. chants row present, group 68, duplicateof null. Index page and mode correct.",
+ "rejected": [{"chant_uuid": "gregobase:68", "why": "same sequence in the Solesmes edition; 1402 is the edition tied to this book"},
+              {"chant_uuid": "gregobase:7360", "why": "same sequence, another Solesmes transcription; not tied to source 1"},
+              {"chant_uuid": "gregobase:4213", "why": "Dominican version, different neumes"},
+              {"chant_uuid": "gregobase:11192", "why": "Graduale Simplex entry, not this edition"},
+              {"chant_uuid": "gregobase:1442", "why": "the Pentecost alleluia of the same name (mode 2, row 9701), not the sequence"}],
+ "index_fix": null,
+ "question": null}

@@ -1,0 +1,7 @@
+{"row_id": 9639, "verdict": "link",
+ "chant_uuid": "gregobase:3950",
+ "evidence": "page [15] (De uno Martyre T.P.): mode I Alleluia, V. 'Posuisti, Domine, super caput ejus coronam de lapide pretioso', closing jubilus on [16]. Opening cd fg ... and the 'ejus' cadence match gabc 3950 (Vatican, source 1, tied to [10]); the [15] engraving is the same melody and text as [10], differing in that no 'ij.' is printed after the Alleluia. chant_group_id 1249. Sibling row 9638 (same index id 545, p [10]) already links gregobase:3950. Index page, mode and incipit are correct.",
+ "rejected": [{"chant_uuid": "gregobase:1249", "why": "same chant in a Solesmes edition (sources 2 and 3); the Vatican edition 3950 tied to this book is preferred"},
+              {"chant_uuid": "gregobase:4966", "why": "Dominican version, different divisions and notation of the melody"}],
+ "index_fix": null,
+ "question": null}

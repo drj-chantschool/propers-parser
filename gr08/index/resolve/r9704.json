@@ -1,0 +1,10 @@
+{"row_id": 9704, "verdict": "link",
+ "chant_uuid": "gregobase:1416",
+ "evidence": "GR08 p267 (Dom. I post Pentecosten): margin 'II.', 'Alleluia. * ij. V/. Verba mea auribus percipe, Domine: intellige * clamorem meum.'; gregobase:1416 (Vatican, mode 2, al, source 1 p267, chant_group 103) f3 AL(ef) LE(f) LU(ef) IA(f/ggf) opening and final clamorem cadence agree with the engraving. Index p138* really prints mode '1' (parse is faithful); the chant page prints II, so this is an index misprint: row mode kept at 1.",
+ "rejected": [{"chant_uuid": "gregobase:103", "why": "same melody and group, Solesmes edition; the Vatican edition tied to this book's page is preferred"},
+              {"chant_uuid": "gregobase:13768", "why": "Palmer & Burgess English adaptation"},
+              {"chant_uuid": "gregobase:16301", "why": "Triplex edition, not this book"},
+              {"chant_uuid": "gregobase:1779", "why": "mode 5 introit, not the alleluia"},
+              {"chant_uuid": "gregobase:1248", "why": "mode 5 introit (Solesmes)"}],
+ "index_fix": null,
+ "question": null}

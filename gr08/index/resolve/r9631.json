@@ -1,0 +1,9 @@
+{"row_id": 9631, "verdict": "link",
+ "chant_uuid": "gregobase:1725",
+ "evidence": "page 2 (Dom. I Adventus), continuing to p. 3: Alleluia VIII, V. 'Ostende nobis Domine misericordiam tuam: et salutare tuum da nobis'; gabc (c3) def fe/f!gwhg ... and V. 'h hv//gih h hg g' and the closing 'da no- bis' match the engraving; Vatican alleluia tied to source 1 p. 2 (chant_group_id 1115). Index prints mode 2 but the engraving has VIII: index misprint, printed value kept (already in row notes).",
+ "rejected": [{"chant_uuid": "gregobase:1115", "why": "Solesmes edition of the same alleluia; the Vatican 1725 is tied to this book page"},
+  {"chant_uuid": "gregobase:4904", "why": "Dominican version"},
+  {"chant_uuid": "gregobase:7440", "why": "Salmodia simple melody, different music"},
+  {"chant_uuid": "gregobase:1708", "why": "mode 2 gradual with the same words, not the alleluia (wrong genre and melody)"}],
+ "index_fix": null,
+ "question": null}

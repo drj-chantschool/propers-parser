@@ -1,0 +1,7 @@
+{"row_id": 9692, "verdict": "link",
+ "chant_uuid": "gregobase:1097",
+ "evidence": "p321 (Dom. XVIII post Pentecosten): mode I Alleluia, V. 'Timebunt gentes nomen tuum, Domine: et omnes reges terrae gloriam tuam'. gabc of 1097 (Solesmes, al, mode 1) matches the opening (dfddc fgf ghggf f), verse opening 'Timebunt gentes' (dfddc fgf ghg/hgg) and the closing jubilus. No source-1 edition found; index page and mode agree with the page.",
+ "rejected": [{"chant_uuid": "gregobase:7135", "why": "Dominican version, different neumes"},
+              {"chant_uuid": "gregobase:13973", "why": "Palmer & Burgess English adaptation ('The heathen shall fear thy holy Name')"}],
+ "index_fix": null,
+ "question": null}

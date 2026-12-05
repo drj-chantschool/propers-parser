@@ -1,0 +1,9 @@
+{"row_id": 9687, "verdict": "link",
+ "chant_uuid": "gregobase:1101",
+ "evidence": "GR08 p425 (Festa Maii 1): VIII. Alleluia, V. 'Tanto témpore vobíscum sum, et non cognovístis me? Philíppe, qui videt me, * videt et Patrem.' gregobase:1101 (al, mode 8, Solesmes, chant_group 1101, no duplicateof) has the same full text; its gabc (c3, AL e ef fg e ...) matches the page on the alleluia opening, jubilus, verse opening 'Tan(eee)to(eh)', the 'me?' cadence and the final melisma. No source-1 edition of this chant is on pp424-426; 1101 is sourced to GR (source 2 p493) and LU 1961 p1465C. Index page and mode agree with the engraving.",
+ "rejected": [
+  {"chant_uuid": "gregobase:13619", "why": "Palmer & Burgess English adaptation ('Have I been so long time'), not the Latin text"},
+  {"chant_uuid": "gregobase:921", "why": "the Communion (mode 4) printed below on p425, not the Alleluia"}
+ ],
+ "index_fix": null,
+ "question": null}

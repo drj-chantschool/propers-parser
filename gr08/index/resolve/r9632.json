@@ -1,0 +1,7 @@
+{"row_id": 9632, "verdict": "link", "chant_uuid": "gregobase:745",
+ "evidence": "INDEX PAGE MISPRINT: p137* prints '3 Paratum cor meum ... 352' (row parsed correctly; keep printed), but p352 is S. Thomae Apostoli (All. IV Gaudete justi). The chant is on p325-326, Dom. XX post Pentecosten: mode III Alleluia, V. 'Paratum cor meum, Deus, paratum cor meum: cantabo, et psallam tibi, gloria mea'. gregobase:745 (Solesmes, al, mode 3, chant_group_id 745) matches on full text, opening Alleluia neumes (eef dg ... h-i-j-k i) and the closing 'mea' melisma. gregobase source 1 has no chant on pp324-326, so the Solesmes edition is linked.",
+ "rejected": [{"chant_uuid": "gregobase:17992", "why": "Triplex edition of the same melody (chant_group_id 745); Solesmes preferred"},
+  {"chant_uuid": "gregobase:13435", "why": "Palmer & Burgess English adaptation (group 745)"},
+  {"chant_uuid": "gregobase:6033", "why": "Dominican version, mode 1, different melody"}],
+ "index_fix": null,
+ "question": null}

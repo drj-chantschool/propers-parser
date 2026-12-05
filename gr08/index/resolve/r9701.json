@@ -1,0 +1,11 @@
+{"row_id": 9701, "verdict": "link",
+ "chant_uuid": "gregobase:1442",
+ "evidence": "page 249 (Dominica Pentecostes): mode II Alleluia, rubric 'Hic genuflectitur', V. 'Veni Sancte Spiritus, reple tuorum corda fidelium: et tui amoris in eis ignem * accende'; gregobase:1442 (Vatican, mode 2, office-part al, tied to source 1 p249, chant_group_id 181) has the same text, f3 clef, matching opening neumes and 'fidelium' cadence g gf ef f. Index page and mode are correct. Not the mode I sequence 'Veni Sancte Spiritus et emitte' lower on the same page (row 9718).",
+ "rejected": [
+  {"chant_uuid": "gregobase:181", "why": "same Alleluia in the Solesmes edition; the Vatican edition tied to this book's page is preferred"},
+  {"chant_uuid": "gregobase:16300", "why": "Triplex edition, not this book"},
+  {"chant_uuid": "gregobase:6443", "why": "Dominican version, different neumes"},
+  {"chant_uuid": "gregobase:1402", "why": "the sequence (mode 1) on the same page, belongs to row 9718"}
+ ],
+ "index_fix": null,
+ "question": null}

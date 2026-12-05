@@ -1,0 +1,8 @@
+{"row_id": 9654, "verdict": "link",
+ "chant_uuid": "gregobase:1352",
+ "evidence": "GR08 p310 (Dominica XV post Pentecosten): mode VII Alleluia, V. 'Quoniam Deus magnus Dominus, et Rex magnus super omnem * terram'; index mode 7, incipit and page agree. gregobase:1352 (Solesmes, al, mode 7, chant_group 1352) has the same full text, and its c3 gabc matches the engraved Alleluia opening, the verse opening 'Quoniam Deus', and the 'terram' cadence. No gregobase source 1 edition on pp309-311; 1352 is tied to source 2 p361 and source 3 p1042.",
+ "rejected": [{"chant_uuid": "gregobase:16319", "why": "Same chant in the Triplex edition with added adiastematic signs; the plain Solesmes edition is preferred"},
+  {"chant_uuid": "gregobase:6868", "why": "Dominican version: different melodic readings and text ('super omnes deos')"},
+  {"chant_uuid": "gregobase:13674", "why": "English adaptation (Palmer & Burgess)"}],
+ "index_fix": null,
+ "question": null}

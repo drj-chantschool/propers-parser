@@ -1,0 +1,14 @@
+{
+  "row_id": 9942,
+  "verdict": "link",
+  "chant_uuid": "gregobase:838",
+  "evidence": "p321-322: Offert. V 'Sanctificavit * Moyses altare Domino, offerens super illud holocausta, et immolans victimas: fecit sacrificium vespertinum in odorem suavitatis Domino Deo, in conspectu filiorum Israel.' (Dom. XVIII post Pent.). gregobase 838 (Solesmes, mode 5, of) has the same full text; opening fg f ghg and the climacus figures on 'ca-vit', 'Moyses' and the end of the first line match the engraving by visual comparison. Mode, incipit and page agree with the index. No gregobase source 1 page row exists for pp320-322; 838 is cited in sources 2 (p374) and 3 (p1057). chant_group_id 838.",
+  "rejected": [
+    {"chant_uuid": "gregobase:18131", "why": "Solesmes 1935 Offertoriale form with added verses 1-2, which p321-322 does not print (same group 838)"},
+    {"chant_uuid": "gregobase:16348", "why": "Triplex edition with adiastematic neumes (same group 838); plain Solesmes preferred"},
+    {"chant_uuid": "gregobase:5082", "why": "Dominican, mode 6, a different edition and tradition"},
+    {"chant_uuid": "gregobase:14058", "why": "English adaptation ('Then consecrated Moses', Palmer & Burgess)"}
+  ],
+  "index_fix": null,
+  "question": null
+}

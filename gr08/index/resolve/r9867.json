@@ -1,0 +1,9 @@
+{"row_id": 9867, "verdict": "link",
+ "chant_uuid": "gregobase:182",
+ "evidence": "GR08 p310 (Dom. XV post Pent.) 'Offert. V' 'Exspectans * exspectavi Dominum, et respexit me: et exaudivit deprecationem', ending on p311 'meam, et immisit in os meum canticum novum, hymnum Deo nostro'. Index mode and page are correct. gregobase:182 (Solesmes, mode 5, offertory, c3 clef) has the same full text; its opening neumes (f f!hhhi hi) and final cadence on 'Deo nostro' agree with the engraving by visual comparison. No gregobase source 1 edition was found for this chant (182 is tied to sources 2 and 3), so the Solesmes edition is linked. chant_group_id 182.",
+ "rejected": [{"chant_uuid": "gregobase:16338", "why": "Triplex edition of the same chant (group 182); Solesmes preferred"},
+  {"chant_uuid": "gregobase:19513", "why": "Offertoriale 1935 edition of the same chant (group 182); Solesmes preferred"},
+  {"chant_uuid": "gregobase:5958", "why": "Dominican version, different readings"},
+  {"chant_uuid": "gregobase:13717", "why": "English adaptation (Palmer & Burgess)"}],
+ "index_fix": null,
+ "question": null}

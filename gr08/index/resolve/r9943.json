@@ -1,0 +1,9 @@
+{"row_id": 9943, "verdict": "link",
+ "chant_uuid": "gregobase:1482",
+ "evidence": "page 81 (Dominica I in Quadragesima): 'Offert. VIII. Scapulis suis * obumbrabit tibi Dominus, et sub pennis ejus sperabis: scuto circumdabit te veritas ejus.' gregobase:1482 (Vatican, offertory, mode 8) is tied to source 1 p81, with the same full text; opening (su-is gih h, obumbrabit gh/ji) and final cadence (veritas e-jus ghg g) agree with the engraving by visual comparison. chants row present, group 294, duplicateof null. No index misprint.",
+ "rejected": [{"chant_uuid": "gregobase:294", "why": "same melody, Solesmes edition; not the edition tied to this book"},
+              {"chant_uuid": "gregobase:14200", "why": "same melody, Offertoriale 1935 with added verses"},
+              {"chant_uuid": "gregobase:16349", "why": "same melody, Graduale Triplex edition"},
+              {"chant_uuid": "gregobase:1723", "why": "communion of the same incipit, mode 3, also on p81; wrong part and mode"}],
+ "index_fix": null,
+ "question": null}

@@ -1,0 +1,8 @@
+{"row_id": 9905, "verdict": "link",
+ "chant_uuid": "gregobase:3897",
+ "evidence": "page [18] (De Pluribus Martyribus Tempore Paschali): 'Offert. I. Laetamini * in Domino, et exsultate justi: et gloriamini omnes recti corde, alleluia, alleluia.' gregobase:3897 (Vatican, offertory, mode 1, 'OFF. cum Alleluia') is tied to source 1 p[18] with the same full text; opening neumes (LAE d, TA d!ewf!gvFD, in fg, Dó gj..) and the closing double alleluia agree with the engraving by visual comparison. chants row present, group 786, duplicateof null. No index misprint: '... alleluia' in the index marks the form with alleluia.",
+ "rejected": [{"chant_uuid": "gregobase:3749", "why": "Vatican form without the alleluias, tied to source 1 p365 (index row 9904's page)"},
+              {"chant_uuid": "gregobase:870", "why": "Solesmes edition of the cum Alleluia form; not the edition tied to this book"},
+              {"chant_uuid": "gregobase:786", "why": "Solesmes edition without alleluia in its heading; not the edition tied to this book"}],
+ "index_fix": null,
+ "question": null}

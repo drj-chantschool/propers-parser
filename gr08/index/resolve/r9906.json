@@ -1,0 +1,8 @@
+{"row_id": 9906, "verdict": "link",
+ "chant_uuid": "gregobase:1625",
+ "evidence": "page 27 (In Nativitate Domini): Offert. IV 'LAETENTUR * coeli, et exsultet terra ante faciem Domini: quoniam venit.' gregobase:1625 (of, mode 4, Vatican, tied to source 1 p27) has the same text and mode; its opening (c!df / e!fg / 'coeli' descent) and final cadence on 'venit' agree with the engraving by visual comparison. gregobase spells 'caeli' where the page and index print 'coeli' (orthography only). chants row present, group 811, duplicateof null. No index error.",
+ "rejected": [{"chant_uuid": "gregobase:811", "why": "same offertory in the Solesmes edition (group 811); the Vatican transcription tied to this book is preferred"},
+              {"chant_uuid": "gregobase:2463", "why": "antiphon, short different melody"},
+              {"chant_uuid": "gregobase:7062", "why": "Dominican version of the melody"}],
+ "index_fix": null,
+ "question": null}

@@ -1,0 +1,9 @@
+{"row_id": 9901, "verdict": "link",
+ "chant_uuid": "gregobase:1565",
+ "evidence": "page 107 (Dom. III in Quadragesima): Offert. IV 'Justitiae Domini * rectae, laetificantes corda, et dulciora super mel et favum: nam et servus tuus custodiet ea.' gabc of 1565 (Vatican, of, source 1 p107; chant_group_id 591) matches in text, opening (c4 d f fff f!gwhg/hg) and the 'favum' cadence. Index misprint: index p140* clearly prints mode 6 for 'Justitiae Domini ... 107' but the chant page prints IV; keep the printed index value 6 and record the misprint in the row notes.",
+ "rejected": [{"chant_uuid": "gregobase:591", "why": "same chant, Solesmes edition; the Vatican 1565 is tied to this book page"},
+  {"chant_uuid": "gregobase:14985", "why": "same chant, Offertoriale 1935 edition"},
+  {"chant_uuid": "gregobase:6109", "why": "mode 6 but Dominican melody with different neumes and added words 'et judicia ejus'; not what p107 engraves"},
+  {"chant_uuid": "gregobase:13560", "why": "English adaptation (Palmer & Burgess)"}],
+ "index_fix": null,
+ "question": null}

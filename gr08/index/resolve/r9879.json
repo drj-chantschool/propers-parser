@@ -1,0 +1,8 @@
+{"row_id": 9879, "verdict": "link", "chant_uuid": "gregobase:747",
+ "evidence": "page 307 (Dominica XIV post Pentecosten): Offert. VIII 'Immittet * Angelus Domini in cir-', continuing on p308 '-cuitu timentium eum, et eripiet eos: gustate et videte, quoniam suavis est Dominus.' Index page and mode are correct. gregobase:747 (Solesmes, mode 8, office-part of, chant_group_id 747; sources 2 p359 and 3 p1039) has the same full text; its c4 opening and the final cadence on 'Dominus' agree with the engraving by visual comparison. No gregobase source 1 edition on pp306-308 or among the 'Immittet%' chants.",
+ "rejected": [{"chant_uuid": "gregobase:16340", "why": "Triplex edition of the same melody (duplicateof 747); the Solesmes edition is preferred"},
+  {"chant_uuid": "gregobase:6481", "why": "Dominican version (duplicateof 747), c3 with different neumes"},
+  {"chant_uuid": "gregobase:13986", "why": "English adaptation (Palmer & Burgess)"},
+  {"chant_uuid": "gregobase:2609", "why": "antiphon, mode 3; different office-part and melody (likewise 6087, 12429, 17509, 20544)"}],
+ "index_fix": null,
+ "question": null}

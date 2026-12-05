@@ -12,28 +12,28 @@
   "strict_lanes": false
  },
  "state": {
-  "batch_id": 7,
+  "batch_id": 8,
   "batch_open": false,
-  "batch_started": "2026-12-05T02:17:58",
-  "batch_finished": "2026-12-05T02:21:06",
-  "next_due": "2026-12-05T02:23:06",
+  "batch_started": "2026-12-05T04:45:15",
+  "batch_finished": "2026-12-05T04:47:26",
+  "next_due": "2026-12-05T04:49:26",
   "limit_hits": 0,
   "batch_units": [
-   "r9726",
-   "r9732",
-   "r9748",
-   "r9754",
-   "r9766",
-   "r9781",
-   "r9785",
-   "r9795",
-   "r9799",
-   "r9806",
-   "r9807",
-   "r9818",
-   "r9833",
-   "r9842",
-   "r9855"
+   "r9862",
+   "r9863",
+   "r9867",
+   "r9879",
+   "r9896",
+   "r9901",
+   "r9905",
+   "r9906",
+   "r9908",
+   "r9923",
+   "r9932",
+   "r9935",
+   "r9942",
+   "r9943",
+   "r9944"
   ]
  },
  "lanes": {
@@ -1211,63 +1211,183 @@
   },
   "r9862": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:05",
+   "summary": {
+    "row_id": 9862,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9863": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:07",
+   "summary": {
+    "row_id": 9863,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9867": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:08",
+   "summary": {
+    "row_id": 9867,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9879": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:10",
+   "summary": {
+    "row_id": 9879,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9896": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:11",
+   "summary": {
+    "row_id": 9896,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9901": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:13",
+   "summary": {
+    "row_id": 9901,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9905": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:14",
+   "summary": {
+    "row_id": 9905,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9906": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:16",
+   "summary": {
+    "row_id": 9906,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9908": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:17",
+   "summary": {
+    "row_id": 9908,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9923": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:19",
+   "summary": {
+    "row_id": 9923,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9932": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:20",
+   "summary": {
+    "row_id": 9932,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9935": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:22",
+   "summary": {
+    "row_id": 9935,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9942": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:23",
+   "summary": {
+    "row_id": 9942,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9943": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:24",
+   "summary": {
+    "row_id": 9943,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9944": {
    "lane": "A",
-   "status": "pending"
+   "status": "loaded",
+   "batch": 8,
+   "claimed_at": "2026-12-05T04:45:15",
+   "finished_at": "2026-12-05T04:47:26",
+   "summary": {
+    "row_id": 9944,
+    "verdict": "link",
+    "commit": true
+   }
   },
   "r9949": {
    "lane": "A",

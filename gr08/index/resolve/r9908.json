@@ -1,0 +1,9 @@
+{"row_id": 9908, "verdict": "link",
+ "chant_uuid": "gregobase:845",
+ "evidence": "page 423 (Patrocinii S. Joseph): 'Offert. III. Lauda * Jerusalem Dominum: quoniam confortavit seras portarum tuarum, benedixit filiis tuis in te, alleluia', with an 'Extra T.P. in te' ending. gregobase:845 (of, mode 3, Solesmes) has the same text and both endings; its opening on 'Lauda Jerusalem' and the closing 'in te' melisma agree with the engraving by visual comparison. Solesmes adds rhythmic signs and prints the non-paschal ending first, with the alleluias under T.P. No source-1 edition exists at p422-424; 845 is tied to sources 2 ([89A]) and 3 (p1277). chants row present, group 845, duplicateof null. Index page and mode are correct.",
+ "rejected": [{"chant_uuid": "gregobase:5712", "why": "Dominican melody, mode 4"},
+              {"chant_uuid": "gregobase:13807", "why": "English-text adaptation (Palmer & Burgess), group 845"},
+              {"chant_uuid": "gregobase:641", "why": "alleluia, mode 4, not the offertory"},
+              {"chant_uuid": "gregobase:3589", "why": "alleluia, mode 4, not the offertory"}],
+ "index_fix": null,
+ "question": null}

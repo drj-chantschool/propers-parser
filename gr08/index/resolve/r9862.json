@@ -1,0 +1,9 @@
+{"row_id": 9862, "verdict": "link",
+ "chant_uuid": "gregobase:1463",
+ "evidence": "page 139 (Feria IV post Dom. Passionis), 'Offert. VII.' c3 'Eripe me * de inimicis meis, Deus meus: et ab insurgentibus in me libera me, Domine.' gregobase:1463 (Vatican, of, mode 7) is tied to source 1 p139; its text matches, and its c3 opening (ef e fe...) and final cadence on 'Domine' agree with the engraving by visual comparison. chants row present, group 245, duplicateof null. No index misprint.",
+ "rejected": [{"chant_uuid": "gregobase:245", "why": "same melody and group, Solesmes edition with rhythmic signs; 1463 is this book's edition"},
+              {"chant_uuid": "gregobase:18157", "why": "Offertoriale 1935 edition, not this book"},
+              {"chant_uuid": "gregobase:5570", "why": "Dominican melody"},
+              {"chant_uuid": "gregobase:1515", "why": "different chant: '... Domine', mode 3, p161"}],
+ "index_fix": null,
+ "question": null}

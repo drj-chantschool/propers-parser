@@ -1,0 +1,6 @@
+{"row_id": 9896, "verdict": "link", "chant_uuid": "gregobase:3394",
+ "evidence": "Page [31] (Commune Confessoris Pontificis) prints Offert. VIII 'Inveni * David servum meum, oleo sancto unxi eum ... confortabit eum. T.P. Alleluia.' gregobase:3394 (Vatican, of, mode 8, chant_group 3394) has the same text; c3 opening c e!fg f, Da(f)vid(fhffe) and the cadence e(efe)um.(e) match the engraving. It is tied to source 1 at [8] and at ' [31]' (stored with a leading space, which an exact page match misses). Its gabc lacks the T.P. Alleluia printed on this page. No index misprint.",
+ "rejected": [{"chant_uuid": "gregobase:779", "why": "Solesmes edition of the same melody; the Vatican edition tied to this book is preferred"},
+              {"chant_uuid": "gregobase:5070", "why": "Dominican version with different neumes"}],
+ "index_fix": null,
+ "question": null}

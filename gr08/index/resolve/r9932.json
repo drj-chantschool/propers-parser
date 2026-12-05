@@ -1,0 +1,6 @@
+{"row_id": 9932, "verdict": "link",
+ "chant_uuid": "gregobase:3484",
+ "evidence": "page [171]: Offert. VI 'QUIA fecisti * viriliter, et confortatum est cor tuum... in aeternum'. gabc of 3484 (Vatican, of, mode 6, source 1 page [171], chant_group_id 3484) opens c4 c df gf fd!ewf..dc, matching the engraving, as do the text and the final cadence on f. INDEX MISPRINT: index p140* prints mode 7 for 'Quia fecisti ... [171]' (checked on the page image; parser read it correctly), but the chant page prints VI. Keep the printed 7 in the row; suggested row note: 'index prints mode 7; page [171] has VI'.",
+ "rejected": [],
+ "index_fix": null,
+ "question": null}

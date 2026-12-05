@@ -1,0 +1,5 @@
+{"row_id": 9935, "verdict": "link", "chant_uuid": "gregobase:3741",
+ "evidence": "page 407 (Septem Dolorum B.M.V.): 'Offert. I. Recordare, * Virgo Mater, in conspectu Dei, ut loquaris pro nobis bona', ending 'a nobis.' on p408. gregobase:3741 (Vatican, mode 1, office-part of, chant_group_id 787) has the same text; its opening on Recordare and Virgo, 'Dei' with the repeated d notes, the cadence on 'bona' and the final 'nobis' agree with the engraving, with no T.P. alleluia, as printed. 3741 is tied to source 1, but at page '600', not 407 (probably a gregobase page error: 787 has source 2 page 600). Index row (mode 1, page 407) is correct.",
+ "rejected": [{"chant_uuid": "gregobase:787", "why": "Solesmes edition of the same melody (same chant group); adds a T.P. alleluia not printed here, and the Vatican edition 3741 is tied to this book"}, {"chant_uuid": "gregobase:5119", "why": "Dominican version, different readings"}, {"chant_uuid": "gregobase:15892", "why": "Cistercian version, different readings"}],
+ "index_fix": null,
+ "question": null}

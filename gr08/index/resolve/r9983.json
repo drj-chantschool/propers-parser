@@ -1,0 +1,4 @@
+{"row_id": 9983, "verdict": "link", "chant_uuid": "gregobase:496",
+ "evidence": "page 318: Comm. VIII 'Comedite * pinguia, et bibite mulsum ... est fortitudo nostra'; gregobase:496 (Solesmes, mode 8, co) has the same full text, and opening c4 d fhg g g / hgh gf f plus the cadences sibi (fgF'E e) and fortitudo (hiG'Egv hig) match the engraving apart from Solesmes rhythmic signs. chant_group 496, no duplicateof. No source-1 tie on pp317-319; 496 is tied to source 2 p370. Index mode and page are correct.",
+ "rejected": [{"chant_uuid": "gregobase:6323", "why": "Dominican version; differs in neumes (e.g. mulsum, sanctus enim, fortitudo)"}],
+ "index_fix": null, "question": null}

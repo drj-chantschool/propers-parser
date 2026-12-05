@@ -1,0 +1,9 @@
+{"row_id": 9952, "verdict": "link",
+ "chant_uuid": "gregobase:3910",
+ "evidence": "page 362: Offert. I 'Tu es * Petrus, et super hanc petram ... claves regni coelorum', complete on this page; opening melisma on 'Tu es Petrus' and final cadence on 'coelorum ... rum' agree with gregobase 3910 gabc (visual comparison); offertory, mode 1, Vatican edition, tied to source 1 p362, chant_group_id 1234.",
+ "rejected": [{"chant_uuid": "gregobase:1234", "why": "same chant and melody in the Solesmes edition (same chant_group 1234); 3910 is preferred as the edition tied to this book's page"},
+  {"chant_uuid": "gregobase:3922", "why": "communion 'Tu es Petrus', mode 6, printed lower on the same page"},
+  {"chant_uuid": "gregobase:3926", "why": "tract, mode 2, p360"},
+  {"chant_uuid": "gregobase:3657", "why": "alleluia, mode 2, pp360 and 469"}],
+ "index_fix": null,
+ "question": null}

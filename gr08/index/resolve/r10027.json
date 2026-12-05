@@ -1,0 +1,8 @@
+{"row_id": 10027, "verdict": "link", "chant_uuid": "gregobase:1729",
+ "evidence": "page p30: Comm. IV 'Exsulta * filia Sion, lauda filia Jerusalem: ecce Rex tuus venit sanctus, et Salvator mundi'; gabc 1729 (Vatican, mode 4, co, tied to source 1 p30, chant_group 1125) matches the opening neumes and final cadence. Index misprint: p141* really prints 'Exsulta satis' (checked on the index scan) but p30 has 'Exsulta filia (Sion)'; mode 4 and page 30 are correct. 'Exsulta satis' in this book is the mode 3 offertory on p19.",
+ "rejected": [{"chant_uuid": "gregobase:1125", "why": "Solesmes edition of the same chant (group 1125); 1729 is the Vatican version tied to this book's page"},
+   {"chant_uuid": "gregobase:6171", "why": "Dominican version, mode 3"},
+   {"chant_uuid": "gregobase:11605", "why": "Verona antiphon, mode 8, different office-part"},
+   {"chant_uuid": "gregobase:1671", "why": "'Exsulta satis' offertory, mode 3, p19; not the chant on p30"}],
+ "index_fix": null,
+ "question": null}

@@ -1,0 +1,8 @@
+{"row_id": 10018, "verdict": "link",
+ "chant_uuid": "gregobase:1549",
+ "evidence": "page p41: Comm. II. 'Ego sum * pastor bonus, et cognosco oves meas, et cognoscunt me meae' (no alleluia); gregobase 1549 (Vatican, co, mode 2, source 1 p41) has the same text; opening f3 E(ggh)GO(f!gwh) sum(he~) pa(ggh)stor(hf~) and final cadence me(e!fggf) me(efECef) ae(f/ggf) match the engraving. Index page, mode and incipit are correct. chant_group_id 1549.",
+ "rejected": [{"chant_uuid": "gregobase:556", "why": "same chant, Solesmes (sine Alleluia) edition, same group 1549; the Vatican edition tied to GR08 p41 is preferred"},
+              {"chant_uuid": "gregobase:1412", "why": "with alleluias (Paschaltide form, GR08 p225, row 10019)"},
+              {"chant_uuid": "gregobase:95", "why": "Solesmes with alleluias; p41 prints none"}],
+ "index_fix": null,
+ "question": null}

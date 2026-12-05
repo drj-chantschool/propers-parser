@@ -1,0 +1,11 @@
+{"row_id": 9954, "verdict": "link",
+ "chant_uuid": "gregobase:1786",
+ "evidence": "GR08 p32 (In Nativitate Domini): 'Offert. IV.' 'Tui sunt * coeli, et tua est terra: ... sedis tuae.' gregobase:1786 (Vatican, mode 4, offertory, tied to source 1 p32) has the same text; opening c4 f ded f, 'justitia' and 'sedis tuae' cadences agree with the engraving. Index 'coeli' is the printed spelling (gregobase writes 'caeli'); no misprint in mode, incipit or page.",
+ "rejected": [
+  {"chant_uuid": "gregobase:1274", "why": "Solesmes edition of the same melody with rhythmic signs; not the edition tied to this book"},
+  {"chant_uuid": "gregobase:17695", "why": "Offertoriale 1935 edition with added verses"},
+  {"chant_uuid": "gregobase:5530", "why": "Dominican melody variant"},
+  {"chant_uuid": "gregobase:13911", "why": "English adaptation (Palmer & Burgess)"}
+ ],
+ "index_fix": null,
+ "question": null}

@@ -1,0 +1,9 @@
+{"row_id": 9988, "verdict": "link",
+ "chant_uuid": "gregobase:1367",
+ "evidence": "page 436: Comm. I 'Cor meum * et caro mea exsultaverunt in Deum vivum. T. P. Alleluia', printed in full on this page. gregobase 1367 (Solesmes, co, mode 1, chant_group_id 1367) has the same full text with the T. P. alleluia; opening (c4 fg gff d, cd ...) and the cadence on 'Deum vivum' agree with the engraving (visual comparison). No gregobase source 1 entry exists for it (1367 is tied to sources 2 p503 and 3 p1474), so the Solesmes edition is linked. Index mode and page are correct.",
+ "rejected": [{"chant_uuid": "gregobase:4848", "why": "Dominican edition (same chant_group_id 1367)"},
+  {"chant_uuid": "gregobase:63", "why": "tract, mode 8, a different chant"},
+  {"chant_uuid": "gregobase:1256", "why": "introit, mode 5 ('Cor meum conturbatum est'), a different chant"},
+  {"chant_uuid": "gregobase:3509", "why": "introit, mode 5, a different chant"}],
+ "index_fix": null,
+ "question": null}

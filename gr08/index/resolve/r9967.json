@@ -1,0 +1,8 @@
+{"row_id": 9967, "verdict": "link",
+ "chant_uuid": "gregobase:828",
+ "evidence": "page p318 (ends p319), Feria VI Q.T. Septembris, Comm. II 'Aufer a me * oppróbrium et contémptum, quia mandáta tua exquisívi, Dómine: nam et testimónia tua meditátio mea est'. Same text, mode 2 and communion; gregobase:828 (Solesmes, group 828) f3 hi ij i hi!jvji. opening and f. cadences at 'Dómine' and 'est' agree with the engraving. No source-1 row on pp317-319. Index page and mode are correct.",
+ "rejected": [{"chant_uuid": "gregobase:16362", "why": "Triplex edition of the same melody (same group 828), with neume signs and added psalm verses; the plain Solesmes 828 is closer to the 1908 print"},
+  {"chant_uuid": "gregobase:6054", "why": "Dominican version, mode 1, c4, different neumes"},
+  {"chant_uuid": "gregobase:19058", "why": "English adaptation, different words"}],
+ "index_fix": null,
+ "question": null}

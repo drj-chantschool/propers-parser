@@ -1,0 +1,8 @@
+{"row_id": 10029, "verdict": "link", "chant_uuid": "gregobase:3528",
+ "evidence": "page [74] Comm. VII 'FACTUS est * repente de coelo sonus', ending on [75] 'magnalia Dei.' with no alleluia ('Tempore Paschali, 251'). gregobase:3528 (Vatican, co, mode 7, 'Factus est sine alleluia') is tied to source 1 p[74]; its c3 gabc opening (e ei i, i i e i i h kjki i) and the no-alleluia cadences 'sedentes:' and 'Dei.' match. chant_group_id 3528.",
+ "rejected": [
+  {"chant_uuid": "gregobase:3792", "why": "Vatican, with alleluias; tied to p251, not this page"},
+  {"chant_uuid": "gregobase:2028", "why": "Vatican '... alleluia' form tied to p251; belongs to the Paschal line (row 10030)"},
+  {"chant_uuid": "gregobase:972", "why": "Solesmes edition of the sine Alleluia form (same chant group 3528); the Vatican edition tied to this page is preferred"}
+ ],
+ "index_fix": null, "question": null}

@@ -1,0 +1,9 @@
+{"row_id": 10036, "verdict": "link",
+ "chant_uuid": "gregobase:3401",
+ "evidence": "page 540 (Ss. Rosarii B.M.V.): Comm. I 'Florete flores * quasi lilium, et date odorem, et frondete in gratiam: collaudate canticum, et benedicite Dominum in operibus suis' (ends p541). Opening (c4 fe gh fe, flores dc/d!ewfef ed) and the cadences on 'lilium' and 'gratiam' (ixhg/hih) agree with gregobase 3401 gabc (visual comparison); communion, mode 1, Vatican version, tied to source 1 p540; chant_group_id 104. Index mode, incipit and page are correct.",
+ "rejected": [{"chant_uuid": "gregobase:104", "why": "same chant in the Solesmes edition (same chant_group_id 104); 3401 is the edition tied to this book's page"},
+  {"chant_uuid": "gregobase:995", "why": "'Florete... et collaudate': omits 'et date odorem, et frondete in gratiam', which this page prints"},
+  {"chant_uuid": "gregobase:7919", "why": "Dominican edition"},
+  {"chant_uuid": "gregobase:20301", "why": "Carmelite antiphon, mode 8, different melody"}],
+ "index_fix": null,
+ "question": null}

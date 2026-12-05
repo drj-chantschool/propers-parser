@@ -1,0 +1,8 @@
+{"row_id": 9949, "verdict": "link",
+ "chant_uuid": "gregobase:812",
+ "evidence": "page 326 (Dom. XX post Pent.): Offert. I 'Super flumina * Babylonis, illic sedimus, et flevimus, dum recordaremur tui, Sion.' Opening (c4 f, flat ghi, h, hgh on 'flumina') and the closing melisma after 'Sion' agree with gregobase 812 gabc (visual comparison); offertory, mode 1, chant_group_id 812. No gregobase source 1 entry for this chant on pp325-327, so the Solesmes edition is linked.",
+ "rejected": [{"chant_uuid": "gregobase:18133", "why": "Solesmes 1935 edition with added offertory verses, which this page does not print"},
+  {"chant_uuid": "gregobase:5353", "why": "Dominican edition"},
+  {"chant_uuid": "gregobase:13539", "why": "English text (Palmer & Burgess)"}],
+ "index_fix": null,
+ "question": null}

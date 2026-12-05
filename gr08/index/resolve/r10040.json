@@ -1,0 +1,8 @@
+{"row_id": 10040, "verdict": "link",
+ "chant_uuid": "gregobase:3787",
+ "evidence": "page [19] top (Commune Plurimorum Martyrum): Comm. I 'Gaudete * justi in Domino, alleluia: rectos decet collaudatio, alleluia.' Gregobase 3787 'Gaudete cum alleluia' (mode 1, co, Vatican) is tied to source 1 p. [19]; gabc opening c4 dc cd-fvED d-ewf, internal alleluia after Domino and closing alleluia with cadence ed match the engraving. chant_group_id 772. Index mode, incipit and page are correct.",
+ "rejected": [{"chant_uuid": "gregobase:772", "why": "same chant in the later Solesmes edition (rhythmic signs); not the edition tied to this book"},
+  {"chant_uuid": "gregobase:3584", "why": "'sine alleluia' form, no alleluias; tied to p. [203] (row 10039)"},
+  {"chant_uuid": "gregobase:1109", "why": "Solesmes 'sine Alleluia' form"}],
+ "index_fix": null,
+ "question": null}

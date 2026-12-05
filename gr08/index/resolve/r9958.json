@@ -1,0 +1,6 @@
+{"row_id": 9958, "verdict": "link",
+ "chant_uuid": "gregobase:1253",
+ "evidence": "GR08 p435 (foot) 'Offert. VIII. Viam * mandatorum tuorum cu-', continuing p436 'curri, cum dilatasti cor meum. T. P. Alleluia'. gregobase:1253 (mode 8, Solesmes, of, chant_group 1253, no duplicateof) has the same full text; opening c4 (ghg)(fg) (gjji/jk)(ji)(jv.ijhi)(hhg), the 'meum' cadence and the T.P. alleluia agree with the engraving by visual comparison. Not tied to source 1 (its source rows are source 2 p502 and source 3 p1474). Index mode, incipit and page are correct.",
+ "rejected": [{"chant_uuid": "gregobase:5852", "why": "Dominican, mode 6, different melody (c4 (ixfh)...) from the page's mode 8 setting"}],
+ "index_fix": null,
+ "question": null}

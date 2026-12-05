@@ -1,0 +1,8 @@
+{"row_id": 10004, "verdict": "link",
+ "chant_uuid": "gregobase:1318",
+ "evidence": "page 313 (Dom. XVI post Pent., before the Dom. XVII heading): Comm. VIII 'Domine, * memorabor justitiae tuae solius: Deus, docuisti me a juventute mea, et usque in senectam et senium, Deus, ne derelinquas me'; opening and the closing cadences (visual comparison) agree with gregobase 1318 gabc; communion, mode 8, chant_group_id 1318. The index line's page, mode and incipit are correct. No gregobase source 1 entry turned up for this chant, so the Solesmes edition is linked.",
+ "rejected": [{"chant_uuid": "gregobase:16369", "why": "Triplex edition with added neumes and psalm verses"},
+  {"chant_uuid": "gregobase:6241", "why": "Dominican edition, different neume readings"},
+  {"chant_uuid": "gregobase:13676", "why": "English text (Palmer & Burgess)"}],
+ "index_fix": null,
+ "question": null}

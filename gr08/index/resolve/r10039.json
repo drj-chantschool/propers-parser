@@ -1,0 +1,8 @@
+{"row_id": 10039, "verdict": "link", "chant_uuid": "gregobase:3584",
+ "evidence": "page [203], Missa in Commemoratione Sanctorum: Comm. I 'Gaudete * justi in Domino: rectos decet collaudatio.' (no alleluia printed; Paschaltide referred to [19]). gregobase:3584 (Vatican, co, mode 1, source 1 p [203], chant_group 772) has the same text; opening neumes and final cadence agree with the engraving on visual comparison. Index mode, incipit and page are correct.",
+ "rejected": [{"chant_uuid": "gregobase:3787", "why": "'cum alleluia' form; this page prints no alleluia"},
+              {"chant_uuid": "gregobase:1109", "why": "Solesmes edition of the sine alleluia form; 3584 is the Vatican one tied to this page"},
+              {"chant_uuid": "gregobase:772", "why": "Solesmes 'cum alleluia' form"},
+              {"chant_uuid": "gregobase:3813", "why": "alleluia verse, mode 4"}],
+ "index_fix": null,
+ "question": null}
